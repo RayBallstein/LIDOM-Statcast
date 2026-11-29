@@ -27,7 +27,7 @@ BALL_COLS = ["date", "game_pk", "batter_id", "player", "team", "pitcher_id",
 PITCH_COLS = ["date", "game_pk", "pitcher_id", "pitcher", "pitcher_team",
               "batter_id", "batter", "batter_team", "pitch_type", "pitch_name",
               "call", "velo", "spin", "swing", "whiff",
-              "batter_age", "pitcher_age"]
+              "batter_age", "pitcher_age", "zone", "out_zone"]
 
 
 def is_barrel(ev, la):
@@ -70,6 +70,8 @@ for c in ("velo", "spin", "swing", "whiff", "batter_age", "pitcher_age"):
     pit[c] = pd.to_numeric(pit[c], errors="coerce")
 pit["swing"] = pit["swing"].fillna(0)
 pit["whiff"] = pit["whiff"].fillna(0)
+for c in ("zone", "out_zone"):
+    pit[c] = pd.to_numeric(pit[c], errors="coerce")
 
 # Batted balls with both exit velo and launch angle, so every rate
 # uses the same denominator (BBE).
@@ -106,6 +108,7 @@ HIT_BOARDS = {
     "avg_ev": "Average Exit Velocity",
     "ev90": "EV90",
     "whiff": "Whiff%",
+    "chase": "Chase%",
     "hard_hit": "Hard-Hit%",
     "barrel": "Barrel%",
     "avg_la": "Average Launch Angle",
@@ -116,6 +119,7 @@ PIT_BOARDS = {
     "max_velo": "Max Pitch Velocity",
     "avg_velo": "Average Pitch Velocity",
     "whiff": "Whiff%",
+    "chase": "Chase%",
     "hard_hit": "Hard-Hit%",
     "avg_ev": "Average Exit Velocity",
     "barrel": "Barrel%",
@@ -135,10 +139,12 @@ PIT_BBE_SORT = {"hard_hit": "Hard-Hit%", "avg_ev": "Avg EV", "barrel": "Barrel%"
 MIN_CTL = {
     ("hit", "hardest"): None, ("hit", "longest_hr"): None,
     ("hit", "whiff"): ("Minimum swings", 300, 30),
+    ("hit", "chase"): ("Minimum pitches outside the zone", 500, 50),
     ("pit", "fast_pitches"): None,
     ("pit", "max_velo"): ("Minimum pitches", 500, 50),
     ("pit", "avg_velo"): ("Minimum pitches", 500, 50),
     ("pit", "whiff"): ("Minimum swings against", 300, 30),
+    ("pit", "chase"): ("Minimum pitches outside the zone", 500, 50),
     ("pit", "hard_hit"): ("Minimum batted balls allowed", 100, 15),
     ("pit", "avg_ev"): ("Minimum batted balls allowed", 100, 15),
     ("pit", "barrel"): ("Minimum batted balls allowed", 100, 15),
@@ -224,6 +230,7 @@ app_ui = ui.page_sidebar(
 - **Barrel%**: share of BBE in the barrel zone (98+ mph with a matching launch angle window, an approximation of the Statcast definition).
 - **Sweet-Spot%**: share of BBE with a launch angle between {SWEET_LO} and {SWEET_HI} degrees.
 - **Whiff%**: swings and misses divided by swings. Swings include whiffs, foul balls and balls in play.
+- **Chase%**: swings at pitches outside the strike zone divided by all pitches outside the zone (intentional balls and pitchouts are excluded). For pitchers it is the chase rate they induce, so higher is better for them.
 - **Pitching Hard-Hit%, Barrel% and Average Exit Velocity** are for batted balls allowed. Lower is better, so they default to lowest first.
 - **Fastball spin** uses four-seam, sinker, two-seam and unclassified fastballs, in rpm.
 - **Age** is each player's age as of the last data update. The **Age range** filter applies to the hitter on hitting boards and the pitcher on pitching boards. Players with no age data only appear when the full range is selected.
@@ -318,6 +325,23 @@ def server(input, output, session):
             out = out.sort_values("Whiff%", ascending=asc)
             return add_rank(out.round(1))
 
+        if board == "chase":
+            p = pit if team == "All teams" else pit[pit["batter_team"] == team]
+            p = age_filter(p, "batter_age")
+            p = p[p["out_zone"] == 1]
+            out = p.groupby("batter_id").agg(
+                Player=("batter", "first"),
+                Age=("batter_age", "first"),
+                Team=("batter_team", mode_or_first),
+                OutZone=("swing", "size"),
+                Chases=("swing", "sum"),
+            ).reset_index(drop=True)
+            out = out[out["OutZone"] >= min_n].copy()
+            out["Chase%"] = out["Chases"] / out["OutZone"] * 100
+            out = out.rename(columns={"OutZone": "Pitches Outside Zone"})
+            out = out.sort_values("Chase%", ascending=asc)
+            return add_rank(out.round(1))
+
         out = balls.groupby("batter_id").agg(
             Player=("player", "first"),
             Age=("age", "first"),
@@ -389,6 +413,21 @@ def server(input, output, session):
             out = out[out["Swings"] >= min_n].copy()
             out["Whiff%"] = out["Whiffs"] / out["Swings"] * 100
             out = out.sort_values("Whiff%", ascending=asc)
+            return add_rank(out.round(1))
+
+        if board == "chase":
+            z = p[p["out_zone"] == 1]
+            out = z.groupby("pitcher_id").agg(
+                Pitcher=("pitcher", "first"),
+                Age=("pitcher_age", "first"),
+                Team=("pitcher_team", mode_or_first),
+                OutZone=("swing", "size"),
+                Chases=("swing", "sum"),
+            ).reset_index(drop=True)
+            out = out[out["OutZone"] >= min_n].copy()
+            out["Chase%"] = out["Chases"] / out["OutZone"] * 100
+            out = out.rename(columns={"OutZone": "Pitches Outside Zone"})
+            out = out.sort_values("Chase%", ascending=asc)
             return add_rank(out.round(1))
 
         if board in ("max_spin", "avg_spin"):
