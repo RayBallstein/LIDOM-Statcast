@@ -1,0 +1,1624 @@
+date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
+2026-10-16,851509,669993,Raul Brito,Aguilas Cibaenas,2,0,29
+2026-10-16,851509,672767,Deury Carrasco,Aguilas Cibaenas,2,0,27
+2026-10-16,851509,660896,Jorge Alcala,Aguilas Cibaenas,3,0,31
+2026-10-16,851509,672851,Joan Adon,Aguilas Cibaenas,12,2,28
+2026-10-16,851509,660623,Huascar Ynoa,Aguilas Cibaenas,4,2,28
+2026-10-16,851509,650893,Génesis Cabrera,Aguilas Cibaenas,1,0,30
+2026-10-16,851509,684871,Enmanuel Mejia,Gigantes del Cibao,1,0,27
+2026-10-16,851509,666768,Anderson Pilar,Gigantes del Cibao,3,0,28
+2026-10-16,851509,503449,Wily Peralta,Gigantes del Cibao,15,1,37
+2026-10-16,851509,622772,Jimmy Cordero,Gigantes del Cibao,3,0,35
+2026-10-16,851509,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-10-16,851509,673111,José Lopez,Gigantes del Cibao,2,0,27
+2026-10-16,851491,694057,Yordanny Monegro,Tigres del Licey,3,1,24
+2026-10-16,851491,683522,Michael Arias,Tigres del Licey,3,0,25
+2026-10-16,851491,679025,Jordi Martinez,Tigres del Licey,3,0,26
+2026-10-16,851491,658431,Adonis Medina,Tigres del Licey,15,1,29
+2026-10-16,851491,678821,Luis Peralta,Tigres del Licey,3,0,25
+2026-10-16,851491,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-10-16,851491,602993,Eduardo Rivera,Leones del Escogido,5,4,34
+2026-10-16,851491,664744,Jose Espada,Leones del Escogido,4,0,29
+2026-10-16,851491,678371,Ivan Armstrong,Leones del Escogido,5,1,26
+2026-10-16,851491,656889,Jeremy Rhoades,Leones del Escogido,7,5,33
+2026-10-16,851491,692285,Luis Guerrero,Leones del Escogido,3,1,26
+2026-10-16,851435,666619,Gregory Santos,Estrellas Orientales,3,0,27
+2026-10-16,851435,642601,Oscar De La Cruz,Estrellas Orientales,15,0,31
+2026-10-16,851435,684516,Hancel Rincon,Estrellas Orientales,6,0,24
+2026-10-16,851435,650895,Diego Castillo,Estrellas Orientales,3,0,32
+2026-10-16,851435,600853,Jose Adames,Toros del Este,4,0,33
+2026-10-16,851435,693781,Wilian Bormie,Toros del Este,1,3,25
+2026-10-16,851435,666668,Hector Yan,Toros del Este,3,0,27
+2026-10-16,851435,573589,Michael Ynoa,Toros del Este,2,3,35
+2026-10-16,851435,605156,Aaron Brooks,Toros del Este,9,1,36
+2026-10-16,851435,594056,Reymin Guduan,Toros del Este,3,0,34
+2026-10-16,851435,692983,Emailin Montilla,Toros del Este,2,2,31
+2026-10-16,851435,642759,Julian Fernández,Toros del Este,3,0,31
+2026-10-17,851464,593144,Richard Rodríguez,Gigantes del Cibao,3,0,36
+2026-10-17,851464,671109,Jake Eder,Gigantes del Cibao,9,0,28
+2026-10-17,851464,622772,Jimmy Cordero,Gigantes del Cibao,3,0,35
+2026-10-17,851464,814305,Yunior Tur,Gigantes del Cibao,2,1,27
+2026-10-17,851464,801216,Christian Montes De Oca,Gigantes del Cibao,1,0,27
+2026-10-17,851464,660600,Enoli Paredes,Gigantes del Cibao,1,0,31
+2026-10-17,851464,650654,Cristopher Molina,Gigantes del Cibao,6,0,29
+2026-10-17,851464,672487,Helcris Olivárez,Gigantes del Cibao,2,0,26
+2026-10-17,851464,642770,Javy Guerra,Tigres del Licey,3,0,31
+2026-10-17,851464,628709,Ofreidy Gómez,Tigres del Licey,3,0,31
+2026-10-17,851464,695003,Randel Clemente,Tigres del Licey,2,0,25
+2026-10-17,851464,666818,Luis Frías,Tigres del Licey,3,1,28
+2026-10-17,851464,676012,Gerald Ogando,Tigres del Licey,1,0,26
+2026-10-17,851464,661383,Oliver Ortega,Tigres del Licey,2,3,30
+2026-10-17,851464,661269,Vladimir Gutierrez,Tigres del Licey,13,3,31
+2026-10-17,851558,665734,Angel Felipe,Toros del Este,2,0,29
+2026-10-17,851558,682489,Joe Record,Toros del Este,3,0,31
+2026-10-17,851558,608371,Lucas Sims,Toros del Este,3,0,32
+2026-10-17,851558,663782,Joe Corbett,Toros del Este,3,0,30
+2026-10-17,851558,570488,Phillips Valdez,Toros del Este,6,0,35
+2026-10-17,851558,592361,Evan Grills,Toros del Este,10,3,34
+2026-10-17,851558,642530,Luis Reyes,Aguilas Cibaenas,0,0,32
+2026-10-17,851558,699214,Leandro Lopez,Aguilas Cibaenas,6,0,24
+2026-10-17,851558,642520,Gerson Garabito,Aguilas Cibaenas,10,5,31
+2026-10-17,851558,685329,Carlos Peña,Aguilas Cibaenas,8,0,28
+2026-10-17,851558,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-10-17,851536,701856,Patrick Halligan,Leones del Escogido,2,1,27
+2026-10-17,851536,606424,Jarlín García,Leones del Escogido,1,2,33
+2026-10-17,851536,467785,Radhames Liz,Leones del Escogido,4,3,43
+2026-10-17,851536,804577,Reid VanScoter,Leones del Escogido,8,0,28
+2026-10-17,851536,660431,Hector Perez,Leones del Escogido,6,0,30
+2026-10-17,851536,824714,Spencer Bauer,Leones del Escogido,3,0,26
+2026-10-17,851536,691032,Luis Moreno,Estrellas Orientales,5,1,27
+2026-10-17,851536,622256,Patrick Weigel,Estrellas Orientales,3,2,32
+2026-10-17,851536,642545,Jaime Barria,Estrellas Orientales,15,0,30
+2026-10-17,851536,664573,Oddy Nunez,Estrellas Orientales,1,0,29
+2026-10-17,851536,472610,Luis García,Estrellas Orientales,3,0,39
+2026-10-18,851537,693781,Wilian Bormie,Toros del Este,3,0,25
+2026-10-18,851537,665734,Angel Felipe,Toros del Este,3,0,29
+2026-10-18,851537,642575,Gerson Moreno,Toros del Este,2,0,31
+2026-10-18,851537,594056,Reymin Guduan,Toros del Este,0,1,34
+2026-10-18,851537,605513,Spencer Turnbull,Toros del Este,9,0,34
+2026-10-18,851537,692983,Emailin Montilla,Toros del Este,1,2,31
+2026-10-18,851537,622774,José Manuel Fernández,Toros del Este,3,0,33
+2026-10-18,851537,608371,Lucas Sims,Toros del Este,3,1,32
+2026-10-18,851537,642759,Julian Fernández,Toros del Este,3,0,31
+2026-10-18,851537,660781,Domingo Robles,Estrellas Orientales,4,0,28
+2026-10-18,851537,627893,Carlos Belen,Estrellas Orientales,2,0,30
+2026-10-18,851537,666619,Gregory Santos,Estrellas Orientales,3,0,27
+2026-10-18,851537,544836,Enny Romero,Estrellas Orientales,5,5,35
+2026-10-18,851537,696064,Geison Urbaez,Estrellas Orientales,6,0,26
+2026-10-18,851537,681744,Junior Santos,Estrellas Orientales,3,0,25
+2026-10-18,851537,683014,Richard Guasch,Estrellas Orientales,1,0,28
+2026-10-18,851537,501697,Jhan Mariñez,Estrellas Orientales,3,0,38
+2026-10-18,851537,650895,Diego Castillo,Estrellas Orientales,0,1,32
+2026-10-18,851560,695244,Jared Wetherbee,Gigantes del Cibao,6,0,28
+2026-10-18,851560,684871,Enmanuel Mejia,Gigantes del Cibao,4,0,27
+2026-10-18,851560,594029,Bryan Rodriguez,Gigantes del Cibao,4,2,35
+2026-10-18,851560,666720,Yerry Rodríguez,Gigantes del Cibao,3,0,29
+2026-10-18,851560,693713,Emiliano Teodo,Gigantes del Cibao,1,0,25
+2026-10-18,851560,702874,Jose Ledesma,Gigantes del Cibao,1,1,23
+2026-10-18,851560,660600,Enoli Paredes,Gigantes del Cibao,3,0,31
+2026-10-18,851560,673111,José Lopez,Gigantes del Cibao,2,0,27
+2026-10-18,851560,672767,Deury Carrasco,Aguilas Cibaenas,1,0,27
+2026-10-18,851560,608167,Jonathan Aro,Aguilas Cibaenas,6,0,36
+2026-10-18,851560,679885,Justin Martinez,Aguilas Cibaenas,3,0,25
+2026-10-18,851560,660623,Huascar Ynoa,Aguilas Cibaenas,2,0,28
+2026-10-18,851560,801219,Alfred Morillo,Aguilas Cibaenas,3,0,25
+2026-10-18,851560,674245,Jhordany Mezquita,Aguilas Cibaenas,12,1,28
+2026-10-18,851463,517008,Alex Colomé,Leones del Escogido,1,1,37
+2026-10-18,851463,672405,Leonardo Taveras,Leones del Escogido,0,0,28
+2026-10-18,851463,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-10-18,851463,701856,Patrick Halligan,Leones del Escogido,3,0,27
+2026-10-18,851463,663723,Derek West,Leones del Escogido,2,0,30
+2026-10-18,851463,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-10-18,851463,692285,Luis Guerrero,Leones del Escogido,3,0,26
+2026-10-18,851463,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-10-18,851463,675195,Juan Mercedes,Leones del Escogido,6,0,26
+2026-10-18,851463,673257,Victor Santos,Leones del Escogido,3,3,26
+2026-10-18,851463,669796,Jose E. Hernandez,Tigres del Licey,3,0,28
+2026-10-18,851463,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-10-18,851463,683522,Michael Arias,Tigres del Licey,4,0,25
+2026-10-18,851463,680970,Andrew Pérez,Tigres del Licey,2,0,29
+2026-10-18,851463,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-10-18,851463,679025,Jordi Martinez,Tigres del Licey,3,0,26
+2026-10-18,851463,500779,Jose Quintana,Tigres del Licey,9,2,37
+2026-10-18,851463,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-10-20,851514,642770,Javy Guerra,Tigres del Licey,3,0,31
+2026-10-20,851514,628709,Ofreidy Gómez,Tigres del Licey,3,0,31
+2026-10-20,851514,681979,Daniel Martinez,Tigres del Licey,15,1,28
+2026-10-20,851514,680970,Andrew Pérez,Tigres del Licey,3,0,29
+2026-10-20,851514,661383,Oliver Ortega,Tigres del Licey,3,0,30
+2026-10-20,851514,680725,Jackson Goddard,Gigantes del Cibao,9,2,29
+2026-10-20,851514,571057,Frank Garces,Gigantes del Cibao,1,3,36
+2026-10-20,851514,814305,Yunior Tur,Gigantes del Cibao,3,0,27
+2026-10-20,851514,684871,Enmanuel Mejia,Gigantes del Cibao,4,0,27
+2026-10-20,851514,664301,Wandisson Charles,Gigantes del Cibao,4,2,30
+2026-10-20,851514,622065,Alex Young,Gigantes del Cibao,3,1,33
+2026-10-20,851514,593144,Richard Rodríguez,Gigantes del Cibao,2,1,36
+2026-10-20,851514,672487,Helcris Olivárez,Gigantes del Cibao,1,2,26
+2026-10-20,851490,702352,Spencer Bivens,Estrellas Orientales,8,2,32
+2026-10-20,851490,664573,Oddy Nunez,Estrellas Orientales,1,0,29
+2026-10-20,851490,642563,Raffi Vizcaíno,Estrellas Orientales,3,0,31
+2026-10-20,851490,501697,Jhan Mariñez,Estrellas Orientales,3,0,38
+2026-10-20,851490,684516,Hancel Rincon,Estrellas Orientales,5,2,24
+2026-10-20,851490,472610,Luis García,Estrellas Orientales,3,0,39
+2026-10-20,851490,671111,Sammy Peralta,Estrellas Orientales,1,0,28
+2026-10-20,851490,605795,Angel Sánchez,Leones del Escogido,12,0,37
+2026-10-20,851490,593576,Héctor Neris,Leones del Escogido,1,0,37
+2026-10-20,851490,656008,Aneurys Zabala,Leones del Escogido,3,0,29
+2026-10-20,851490,804577,Reid VanScoter,Leones del Escogido,6,0,28
+2026-10-20,851490,692285,Luis Guerrero,Leones del Escogido,2,2,26
+2026-10-20,851490,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-10-20,851434,544727,Jeurys Familia,Aguilas Cibaenas,3,0,37
+2026-10-20,851434,669993,Raul Brito,Aguilas Cibaenas,3,0,29
+2026-10-20,851434,672767,Deury Carrasco,Aguilas Cibaenas,2,0,27
+2026-10-20,851434,660896,Jorge Alcala,Aguilas Cibaenas,4,0,31
+2026-10-20,851434,677667,Luis Pena,Aguilas Cibaenas,6,1,28
+2026-10-20,851434,699214,Leandro Lopez,Aguilas Cibaenas,3,0,24
+2026-10-20,851434,685329,Carlos Peña,Aguilas Cibaenas,2,4,28
+2026-10-20,851434,650893,Génesis Cabrera,Aguilas Cibaenas,1,1,30
+2026-10-20,851434,666668,Hector Yan,Toros del Este,4,0,27
+2026-10-20,851434,659418,Noah Skirrow,Toros del Este,8,2,28
+2026-10-20,851434,622774,José Manuel Fernández,Toros del Este,2,0,33
+2026-10-20,851434,696059,Johan Simon,Toros del Este,5,0,25
+2026-10-20,851434,682489,Joe Record,Toros del Este,3,1,31
+2026-10-20,851434,663782,Joe Corbett,Toros del Este,3,0,30
+2026-10-20,851434,570488,Phillips Valdez,Toros del Este,2,0,35
+2026-10-21,851559,700370,Felipe De La Cruz,Estrellas Orientales,3,0,25
+2026-10-21,851559,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-10-21,851559,692404,Darlin Saladin,Estrellas Orientales,3,0,23
+2026-10-21,851559,691032,Luis Moreno,Estrellas Orientales,13,2,27
+2026-10-21,851559,501697,Jhan Mariñez,Estrellas Orientales,0,0,38
+2026-10-21,851559,469134,Esmil Rogers,Estrellas Orientales,3,0,41
+2026-10-21,851559,671111,Sammy Peralta,Estrellas Orientales,2,0,28
+2026-10-21,851559,669993,Raul Brito,Aguilas Cibaenas,2,0,29
+2026-10-21,851559,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-10-21,851559,605218,Carl Edwards Jr.,Aguilas Cibaenas,13,3,35
+2026-10-21,851559,679885,Justin Martinez,Aguilas Cibaenas,3,0,25
+2026-10-21,851559,642546,Jonathan Hernández,Aguilas Cibaenas,3,0,30
+2026-10-21,851559,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-10-21,851489,622772,Jimmy Cordero,Gigantes del Cibao,3,0,35
+2026-10-21,851489,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-10-21,851489,660600,Enoli Paredes,Gigantes del Cibao,1,0,31
+2026-10-21,851489,641703,Brent Honeywell,Gigantes del Cibao,3,0,31
+2026-10-21,851489,650654,Cristopher Molina,Gigantes del Cibao,6,4,29
+2026-10-21,851489,666768,Anderson Pilar,Gigantes del Cibao,3,0,28
+2026-10-21,851489,594029,Bryan Rodriguez,Gigantes del Cibao,6,1,35
+2026-10-21,851489,622065,Alex Young,Gigantes del Cibao,0,0,33
+2026-10-21,851489,801216,Christian Montes De Oca,Gigantes del Cibao,2,2,27
+2026-10-21,851489,517008,Alex Colomé,Leones del Escogido,3,0,37
+2026-10-21,851489,678371,Ivan Armstrong,Leones del Escogido,0,3,26
+2026-10-21,851489,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-10-21,851489,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-10-21,851489,664744,Jose Espada,Leones del Escogido,2,2,29
+2026-10-21,851489,701856,Patrick Halligan,Leones del Escogido,3,1,27
+2026-10-21,851489,656889,Jeremy Rhoades,Leones del Escogido,9,1,33
+2026-10-21,851489,656008,Aneurys Zabala,Leones del Escogido,1,2,29
+2026-10-21,851489,691869,Brian McKenna,Leones del Escogido,3,0,34
+2026-10-21,851489,824714,Spencer Bauer,Leones del Escogido,0,3,26
+2026-10-21,851440,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-10-21,851440,683522,Michael Arias,Tigres del Licey,3,0,25
+2026-10-21,851440,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-10-21,851440,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-10-21,851440,695003,Randel Clemente,Tigres del Licey,2,0,25
+2026-10-21,851440,529017,Alexander Cornielle,Tigres del Licey,6,0,25
+2026-10-21,851440,661563,Luis Gil,Tigres del Licey,7,0,28
+2026-10-21,851440,665734,Angel Felipe,Toros del Este,2,0,29
+2026-10-21,851440,642575,Gerson Moreno,Toros del Este,3,0,31
+2026-10-21,851440,622774,José Manuel Fernández,Toros del Este,1,0,33
+2026-10-21,851440,642759,Julian Fernández,Toros del Este,3,0,31
+2026-10-21,851440,676785,Bryce Conley,Toros del Este,14,0,32
+2026-10-21,851440,693781,Wilian Bormie,Toros del Este,1,1,25
+2026-10-21,851440,608371,Lucas Sims,Toros del Este,3,1,32
+2026-10-22,851515,600853,Jose Adames,Toros del Este,1,0,33
+2026-10-22,851515,666668,Hector Yan,Toros del Este,0,3,27
+2026-10-22,851515,665734,Angel Felipe,Toros del Este,1,1,29
+2026-10-22,851515,605156,Aaron Brooks,Toros del Este,15,0,36
+2026-10-22,851515,594056,Reymin Guduan,Toros del Este,2,0,34
+2026-10-22,851515,692983,Emailin Montilla,Toros del Este,1,0,31
+2026-10-22,851515,682489,Joe Record,Toros del Este,3,0,31
+2026-10-22,851515,663782,Joe Corbett,Toros del Este,1,0,30
+2026-10-22,851515,570488,Phillips Valdez,Toros del Este,4,1,35
+2026-10-22,851515,503449,Wily Peralta,Gigantes del Cibao,6,0,37
+2026-10-22,851515,693713,Emiliano Teodo,Gigantes del Cibao,3,0,25
+2026-10-22,851515,622772,Jimmy Cordero,Gigantes del Cibao,3,2,35
+2026-10-22,851515,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-10-22,851515,814305,Yunior Tur,Gigantes del Cibao,3,2,27
+2026-10-22,851515,673111,José Lopez,Gigantes del Cibao,1,0,27
+2026-10-22,851515,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-10-22,851515,666768,Anderson Pilar,Gigantes del Cibao,2,1,28
+2026-10-22,851515,666720,Yerry Rodríguez,Gigantes del Cibao,3,0,29
+2026-10-22,851515,593144,Richard Rodríguez,Gigantes del Cibao,3,0,36
+2026-10-23,851488,641682,Ryan Hendrix,Aguilas Cibaenas,1,3,31
+2026-10-23,851488,678975,Nathanael Heredia,Aguilas Cibaenas,2,0,26
+2026-10-23,851488,642520,Gerson Garabito,Aguilas Cibaenas,0,2,31
+2026-10-23,851488,593574,Luis González,Aguilas Cibaenas,3,0,34
+2026-10-23,851488,664590,Jorge Tavarez,Aguilas Cibaenas,9,3,31
+2026-10-23,851488,660623,Huascar Ynoa,Aguilas Cibaenas,6,0,28
+2026-10-23,851488,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-10-23,851488,675502,Kelly Austin,Leones del Escogido,2,0,25
+2026-10-23,851488,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-10-23,851488,656008,Aneurys Zabala,Leones del Escogido,3,0,29
+2026-10-23,851488,804577,Reid VanScoter,Leones del Escogido,3,0,28
+2026-10-23,851488,660822,Robinson Martínez,Leones del Escogido,3,1,28
+2026-10-23,851488,675195,Juan Mercedes,Leones del Escogido,3,0,26
+2026-10-23,851488,679712,Lael Lockhart,Leones del Escogido,10,3,28
+2026-10-23,851538,642770,Javy Guerra,Tigres del Licey,3,0,31
+2026-10-23,851538,680970,Andrew Pérez,Tigres del Licey,1,0,29
+2026-10-23,851538,679025,Jordi Martinez,Tigres del Licey,3,0,26
+2026-10-23,851538,661383,Oliver Ortega,Tigres del Licey,2,2,30
+2026-10-23,851538,669796,Jose E. Hernandez,Tigres del Licey,3,0,28
+2026-10-23,851538,658431,Adonis Medina,Tigres del Licey,12,5,29
+2026-10-23,851538,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-10-23,851538,642601,Oscar De La Cruz,Estrellas Orientales,12,2,31
+2026-10-23,851538,684516,Hancel Rincon,Estrellas Orientales,3,0,24
+2026-10-23,851538,501697,Jhan Mariñez,Estrellas Orientales,3,0,38
+2026-10-23,851538,472610,Luis García,Estrellas Orientales,3,0,39
+2026-10-23,851538,678868,Eddy Yean,Estrellas Orientales,3,0,25
+2026-10-24,851487,665734,Angel Felipe,Toros del Este,2,0,29
+2026-10-24,851487,594056,Reymin Guduan,Toros del Este,1,0,34
+2026-10-24,851487,692983,Emailin Montilla,Toros del Este,2,0,31
+2026-10-24,851487,592361,Evan Grills,Toros del Este,18,0,34
+2026-10-24,851487,570488,Phillips Valdez,Toros del Este,1,2,35
+2026-10-24,851487,517008,Alex Colomé,Leones del Escogido,3,0,37
+2026-10-24,851487,467785,Radhames Liz,Leones del Escogido,12,0,43
+2026-10-24,851487,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-10-24,851487,701856,Patrick Halligan,Leones del Escogido,3,0,27
+2026-10-24,851487,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-10-24,851487,675195,Juan Mercedes,Leones del Escogido,3,0,26
+2026-10-24,851557,642770,Javy Guerra,Tigres del Licey,3,0,31
+2026-10-24,851557,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-10-24,851557,683522,Michael Arias,Tigres del Licey,2,0,25
+2026-10-24,851557,666818,Luis Frías,Tigres del Licey,2,0,28
+2026-10-24,851557,661269,Vladimir Gutierrez,Tigres del Licey,14,2,31
+2026-10-24,851557,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-10-24,851557,678975,Nathanael Heredia,Aguilas Cibaenas,2,0,26
+2026-10-24,851557,650893,Génesis Cabrera,Aguilas Cibaenas,2,2,30
+2026-10-24,851557,672767,Deury Carrasco,Aguilas Cibaenas,1,0,27
+2026-10-24,851557,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-10-24,851557,660896,Jorge Alcala,Aguilas Cibaenas,1,2,31
+2026-10-24,851557,699214,Leandro Lopez,Aguilas Cibaenas,2,0,24
+2026-10-24,851557,679885,Justin Martinez,Aguilas Cibaenas,3,0,25
+2026-10-24,851557,672851,Joan Adon,Aguilas Cibaenas,9,1,28
+2026-10-24,851557,642546,Jonathan Hernández,Aguilas Cibaenas,3,0,30
+2026-10-24,851557,801219,Alfred Morillo,Aguilas Cibaenas,1,1,25
+2026-10-24,851539,622772,Jimmy Cordero,Gigantes del Cibao,2,0,35
+2026-10-24,851539,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-10-24,851539,660600,Enoli Paredes,Gigantes del Cibao,2,1,31
+2026-10-24,851539,673111,José Lopez,Gigantes del Cibao,1,1,27
+2026-10-24,851539,666802,Joel Cesar,Gigantes del Cibao,2,0,30
+2026-10-24,851539,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-10-24,851539,622065,Alex Young,Gigantes del Cibao,3,0,33
+2026-10-24,851539,593144,Richard Rodríguez,Gigantes del Cibao,2,3,36
+2026-10-24,851539,671109,Jake Eder,Gigantes del Cibao,8,2,28
+2026-10-24,851539,627893,Carlos Belen,Estrellas Orientales,2,0,30
+2026-10-24,851539,666619,Gregory Santos,Estrellas Orientales,3,0,27
+2026-10-24,851539,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-10-24,851539,664573,Oddy Nunez,Estrellas Orientales,1,0,29
+2026-10-24,851539,642563,Raffi Vizcaíno,Estrellas Orientales,0,3,31
+2026-10-24,851539,660781,Domingo Robles,Estrellas Orientales,3,2,28
+2026-10-24,851539,691032,Luis Moreno,Estrellas Orientales,7,0,27
+2026-10-24,851539,642545,Jaime Barria,Estrellas Orientales,5,0,30
+2026-10-24,851539,681744,Junior Santos,Estrellas Orientales,2,2,25
+2026-10-24,851539,501697,Jhan Mariñez,Estrellas Orientales,1,0,38
+2026-10-25,851516,627893,Carlos Belen,Estrellas Orientales,1,0,30
+2026-10-25,851516,544836,Enny Romero,Estrellas Orientales,2,3,35
+2026-10-25,851516,696064,Geison Urbaez,Estrellas Orientales,12,0,26
+2026-10-25,851516,664573,Oddy Nunez,Estrellas Orientales,1,0,29
+2026-10-25,851516,684516,Hancel Rincon,Estrellas Orientales,2,2,24
+2026-10-25,851516,467008,Pedro Strop,Estrellas Orientales,3,0,41
+2026-10-25,851516,472610,Luis García,Estrellas Orientales,3,0,39
+2026-10-25,851516,678868,Eddy Yean,Estrellas Orientales,3,0,25
+2026-10-25,851516,642496,Emilio Vargas,Gigantes del Cibao,8,1,30
+2026-10-25,851516,693713,Emiliano Teodo,Gigantes del Cibao,3,0,25
+2026-10-25,851516,570663,Hansel Robles,Gigantes del Cibao,2,4,36
+2026-10-25,851516,814305,Yunior Tur,Gigantes del Cibao,3,0,27
+2026-10-25,851516,650654,Cristopher Molina,Gigantes del Cibao,3,0,29
+2026-10-25,851516,695244,Jared Wetherbee,Gigantes del Cibao,4,4,28
+2026-10-25,851516,680983,Kelvin Cáceres,Gigantes del Cibao,3,0,26
+2026-10-25,851516,805774,Gregori Louis,Gigantes del Cibao,1,2,24
+2026-10-25,851438,517008,Alex Colomé,Leones del Escogido,3,0,37
+2026-10-25,851438,605795,Angel Sánchez,Leones del Escogido,7,2,37
+2026-10-25,851438,675502,Kelly Austin,Leones del Escogido,1,0,25
+2026-10-25,851438,665789,Kenny Hernandez,Leones del Escogido,1,4,28
+2026-10-25,851438,593576,Héctor Neris,Leones del Escogido,3,2,37
+2026-10-25,851438,701856,Patrick Halligan,Leones del Escogido,2,2,27
+2026-10-25,851438,804577,Reid VanScoter,Leones del Escogido,5,0,28
+2026-10-25,851438,692285,Luis Guerrero,Leones del Escogido,3,1,26
+2026-10-25,851438,691869,Brian McKenna,Leones del Escogido,2,0,34
+2026-10-25,851438,600853,Jose Adames,Toros del Este,2,2,33
+2026-10-25,851438,642575,Gerson Moreno,Toros del Este,0,3,31
+2026-10-25,851438,683636,Juan Carela,Toros del Este,1,4,24
+2026-10-25,851438,605513,Spencer Turnbull,Toros del Este,9,4,34
+2026-10-25,851438,622774,José Manuel Fernández,Toros del Este,2,1,33
+2026-10-25,851438,642759,Julian Fernández,Toros del Este,3,0,31
+2026-10-25,851438,696059,Johan Simon,Toros del Este,2,0,25
+2026-10-25,851438,682489,Joe Record,Toros del Este,3,0,31
+2026-10-25,851438,608371,Lucas Sims,Toros del Este,3,0,32
+2026-10-25,851438,570488,Phillips Valdez,Toros del Este,2,1,35
+2026-10-25,851465,641682,Ryan Hendrix,Aguilas Cibaenas,3,0,31
+2026-10-25,851465,593574,Luis González,Aguilas Cibaenas,1,0,34
+2026-10-25,851465,674245,Jhordany Mezquita,Aguilas Cibaenas,12,2,28
+2026-10-25,851465,544727,Jeurys Familia,Aguilas Cibaenas,2,2,37
+2026-10-25,851465,669993,Raul Brito,Aguilas Cibaenas,3,0,29
+2026-10-25,851465,608167,Jonathan Aro,Aguilas Cibaenas,5,0,36
+2026-10-25,851465,658551,Junior Fernández,Aguilas Cibaenas,1,1,29
+2026-10-25,851465,628709,Ofreidy Gómez,Tigres del Licey,2,1,31
+2026-10-25,851465,656061,Albert Abreu,Tigres del Licey,15,0,31
+2026-10-25,851465,679025,Jordi Martinez,Tigres del Licey,1,1,26
+2026-10-25,851465,685377,Misael Tamarez,Tigres del Licey,3,0,26
+2026-10-25,851465,661383,Oliver Ortega,Tigres del Licey,1,0,30
+2026-10-25,851465,695003,Randel Clemente,Tigres del Licey,1,0,25
+2026-10-25,851465,622556,Elniery García,Tigres del Licey,1,2,31
+2026-10-25,851465,671305,Michel Otañez,Tigres del Licey,3,1,29
+2026-10-28,851437,680725,Jackson Goddard,Gigantes del Cibao,8,2,29
+2026-10-28,851437,641703,Brent Honeywell,Gigantes del Cibao,3,0,31
+2026-10-28,851437,666802,Joel Cesar,Gigantes del Cibao,4,2,30
+2026-10-28,851437,594029,Bryan Rodriguez,Gigantes del Cibao,6,0,35
+2026-10-28,851437,622065,Alex Young,Gigantes del Cibao,3,0,33
+2026-10-28,851437,665734,Angel Felipe,Toros del Este,3,0,29
+2026-10-28,851437,659418,Noah Skirrow,Toros del Este,9,0,28
+2026-10-28,851437,642759,Julian Fernández,Toros del Este,3,0,31
+2026-10-28,851437,644413,Francys Peguero,Toros del Este,3,0,31
+2026-10-28,851437,696059,Johan Simon,Toros del Este,3,0,25
+2026-10-28,851437,693781,Wilian Bormie,Toros del Este,3,0,25
+2026-10-28,851437,570488,Phillips Valdez,Toros del Este,3,0,35
+2026-10-28,851556,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-10-28,851556,665625,Elvis Peguero,Leones del Escogido,3,0,29
+2026-10-28,851556,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-10-28,851556,656889,Jeremy Rhoades,Leones del Escogido,12,3,33
+2026-10-28,851556,804577,Reid VanScoter,Leones del Escogido,3,0,28
+2026-10-28,851556,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-10-28,851556,625510,Erick Mejia,Aguilas Cibaenas,2,0,32
+2026-10-28,851556,641682,Ryan Hendrix,Aguilas Cibaenas,1,1,31
+2026-10-28,851556,593574,Luis González,Aguilas Cibaenas,1,1,34
+2026-10-28,851556,650893,Génesis Cabrera,Aguilas Cibaenas,2,0,30
+2026-10-28,851556,600917,José Leclerc,Aguilas Cibaenas,3,0,32
+2026-10-28,851556,669993,Raul Brito,Aguilas Cibaenas,2,0,29
+2026-10-28,851556,605218,Carl Edwards Jr.,Aguilas Cibaenas,10,2,35
+2026-10-28,851556,642546,Jonathan Hernández,Aguilas Cibaenas,3,0,30
+2026-10-28,851556,660623,Huascar Ynoa,Aguilas Cibaenas,3,2,28
+2026-10-28,851457,702352,Spencer Bivens,Estrellas Orientales,15,0,32
+2026-10-28,851457,800292,Melkis Hernández,Estrellas Orientales,3,0,21
+2026-10-28,851457,469134,Esmil Rogers,Estrellas Orientales,4,3,41
+2026-10-28,851457,671111,Sammy Peralta,Estrellas Orientales,2,0,28
+2026-10-28,851457,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-10-28,851457,683522,Michael Arias,Tigres del Licey,3,0,25
+2026-10-28,851457,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-10-28,851457,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-10-28,851457,529017,Alexander Cornielle,Tigres del Licey,7,0,25
+2026-10-28,851457,661563,Luis Gil,Tigres del Licey,8,0,28
+2026-10-29,851519,665789,Kenny Hernandez,Leones del Escogido,1,0,28
+2026-10-29,851519,701856,Patrick Halligan,Leones del Escogido,2,1,27
+2026-10-29,851519,800539,Emmanuel Reyes,Leones del Escogido,2,4,22
+2026-10-29,851519,692285,Luis Guerrero,Leones del Escogido,1,0,26
+2026-10-29,851519,666659,Sauryn Lao,Leones del Escogido,15,0,27
+2026-10-29,851519,660431,Hector Perez,Leones del Escogido,3,1,30
+2026-10-29,851519,800442,Mauricio Estrella,Leones del Escogido,0,2,22
+2026-10-29,851519,691869,Brian McKenna,Leones del Escogido,3,0,34
+2026-10-29,851519,665733,Antonio Santos,Gigantes del Cibao,7,4,30
+2026-10-29,851519,686433,Luis Velasquez,Gigantes del Cibao,3,3,25
+2026-10-29,851519,660600,Enoli Paredes,Gigantes del Cibao,2,3,31
+2026-10-29,851519,650654,Cristopher Molina,Gigantes del Cibao,9,0,29
+2026-10-29,851519,684871,Enmanuel Mejia,Gigantes del Cibao,1,0,27
+2026-10-29,851519,666720,Yerry Rodríguez,Gigantes del Cibao,2,1,29
+2026-10-29,851519,622065,Alex Young,Gigantes del Cibao,0,3,33
+2026-10-29,851519,672487,Helcris Olivárez,Gigantes del Cibao,3,0,26
+2026-10-29,851540,606160,Rafael Montero,Aguilas Cibaenas,3,0,36
+2026-10-29,851540,668766,Dylan File,Aguilas Cibaenas,15,0,30
+2026-10-29,851540,678576,Wilkin Ramos,Aguilas Cibaenas,3,1,26
+2026-10-29,851540,608167,Jonathan Aro,Aguilas Cibaenas,6,0,36
+2026-10-29,851540,699214,Leandro Lopez,Aguilas Cibaenas,3,0,24
+2026-10-29,851540,679885,Justin Martinez,Aguilas Cibaenas,3,0,25
+2026-10-29,851540,700370,Felipe De La Cruz,Estrellas Orientales,1,0,25
+2026-10-29,851540,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-10-29,851540,664573,Oddy Nunez,Estrellas Orientales,3,0,29
+2026-10-29,851540,684516,Hancel Rincon,Estrellas Orientales,3,0,24
+2026-10-29,851540,545333,Trevor Bauer,Estrellas Orientales,15,0,35
+2026-10-29,851540,501697,Jhan Mariñez,Estrellas Orientales,3,0,38
+2026-10-29,851540,472610,Luis García,Estrellas Orientales,3,0,39
+2026-10-29,851540,678868,Eddy Yean,Estrellas Orientales,2,0,25
+2026-10-29,851459,665734,Angel Felipe,Toros del Este,1,2,29
+2026-10-29,851459,682551,Ronaldo Alesandro,Toros del Este,3,0,28
+2026-10-29,851459,594056,Reymin Guduan,Toros del Este,2,1,34
+2026-10-29,851459,692983,Emailin Montilla,Toros del Este,2,0,31
+2026-10-29,851459,676785,Bryce Conley,Toros del Este,6,3,32
+2026-10-29,851459,644413,Francys Peguero,Toros del Este,1,1,31
+2026-10-29,851459,682607,Antonio Jimenez,Toros del Este,3,0,25
+2026-10-29,851459,650869,Rodolfo Martinez,Toros del Este,2,0,32
+2026-10-29,851459,570488,Phillips Valdez,Toros del Este,4,0,35
+2026-10-29,851459,642770,Javy Guerra,Tigres del Licey,3,0,31
+2026-10-29,851459,622766,Miguel Díaz,Tigres del Licey,0,1,32
+2026-10-29,851459,681979,Daniel Martinez,Tigres del Licey,8,2,28
+2026-10-29,851459,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-10-29,851459,683522,Michael Arias,Tigres del Licey,3,0,25
+2026-10-29,851459,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-10-29,851459,661383,Oliver Ortega,Tigres del Licey,3,0,30
+2026-10-29,851459,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-10-29,851459,695003,Randel Clemente,Tigres del Licey,1,0,25
+2026-10-30,851486,666619,Gregory Santos,Estrellas Orientales,3,0,27
+2026-10-30,851486,642601,Oscar De La Cruz,Estrellas Orientales,15,0,31
+2026-10-30,851486,472610,Luis García,Estrellas Orientales,3,0,39
+2026-10-30,851486,671111,Sammy Peralta,Estrellas Orientales,3,1,28
+2026-10-30,851486,675502,Kelly Austin,Leones del Escogido,1,0,25
+2026-10-30,851486,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-10-30,851486,656008,Aneurys Zabala,Leones del Escogido,3,0,29
+2026-10-30,851486,804577,Reid VanScoter,Leones del Escogido,3,0,28
+2026-10-30,851486,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-10-30,851486,675195,Juan Mercedes,Leones del Escogido,4,0,26
+2026-10-30,851486,679712,Lael Lockhart,Leones del Escogido,10,0,28
+2026-10-30,851432,641682,Ryan Hendrix,Aguilas Cibaenas,3,0,31
+2026-10-30,851432,678975,Nathanael Heredia,Aguilas Cibaenas,1,0,26
+2026-10-30,851432,672767,Deury Carrasco,Aguilas Cibaenas,2,0,27
+2026-10-30,851432,664590,Jorge Tavarez,Aguilas Cibaenas,10,3,31
+2026-10-30,851432,801219,Alfred Morillo,Aguilas Cibaenas,2,0,25
+2026-10-30,851432,677614,Sadrac Franco,Aguilas Cibaenas,3,0,26
+2026-10-30,851432,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-10-30,851432,692230,Carlos Rodriguez,Toros del Este,9,0,25
+2026-10-30,851432,592361,Evan Grills,Toros del Este,15,0,34
+2026-10-30,851432,696059,Johan Simon,Toros del Este,1,0,25
+2026-10-30,851432,682489,Joe Record,Toros del Este,2,0,31
+2026-10-31,851456,601980,Geronimo Franzua,Estrellas Orientales,3,0,33
+2026-10-31,851456,627893,Carlos Belen,Estrellas Orientales,1,0,30
+2026-10-31,851456,684516,Hancel Rincon,Estrellas Orientales,3,0,24
+2026-10-31,851456,691032,Luis Moreno,Estrellas Orientales,12,1,27
+2026-10-31,851456,642545,Jaime Barria,Estrellas Orientales,2,2,30
+2026-10-31,851456,678868,Eddy Yean,Estrellas Orientales,3,1,25
+2026-10-31,851456,642770,Javy Guerra,Tigres del Licey,1,3,31
+2026-10-31,851456,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-10-31,851456,661383,Oliver Ortega,Tigres del Licey,3,0,30
+2026-10-31,851456,661269,Vladimir Gutierrez,Tigres del Licey,15,0,31
+2026-10-31,851456,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-10-31,851456,695003,Randel Clemente,Tigres del Licey,2,0,25
+2026-10-31,851565,517008,Alex Colomé,Leones del Escogido,3,0,37
+2026-10-31,851565,467785,Radhames Liz,Leones del Escogido,13,1,43
+2026-10-31,851565,665625,Elvis Peguero,Leones del Escogido,3,0,29
+2026-10-31,851565,665789,Kenny Hernandez,Leones del Escogido,2,0,28
+2026-10-31,851565,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-10-31,851565,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-10-31,851565,625510,Erick Mejia,Aguilas Cibaenas,2,0,32
+2026-10-31,851565,606160,Rafael Montero,Aguilas Cibaenas,3,0,36
+2026-10-31,851565,678576,Wilkin Ramos,Aguilas Cibaenas,1,0,26
+2026-10-31,851565,593574,Luis González,Aguilas Cibaenas,2,0,34
+2026-10-31,851565,650893,Génesis Cabrera,Aguilas Cibaenas,1,1,30
+2026-10-31,851565,600917,José Leclerc,Aguilas Cibaenas,3,0,32
+2026-10-31,851565,660896,Jorge Alcala,Aguilas Cibaenas,3,0,31
+2026-10-31,851565,672851,Joan Adon,Aguilas Cibaenas,12,3,28
+2026-10-31,851431,642496,Emilio Vargas,Gigantes del Cibao,7,2,30
+2026-10-31,851431,693713,Emiliano Teodo,Gigantes del Cibao,0,0,25
+2026-10-31,851431,622772,Jimmy Cordero,Gigantes del Cibao,3,0,35
+2026-10-31,851431,570663,Hansel Robles,Gigantes del Cibao,3,1,36
+2026-10-31,851431,814305,Yunior Tur,Gigantes del Cibao,3,0,27
+2026-10-31,851431,641703,Brent Honeywell,Gigantes del Cibao,3,0,31
+2026-10-31,851431,668869,Tyler Thomas,Gigantes del Cibao,3,0,30
+2026-10-31,851431,622065,Alex Young,Gigantes del Cibao,2,0,33
+2026-10-31,851431,683014,Richard Guasch,Gigantes del Cibao,3,0,28
+2026-10-31,851431,605156,Aaron Brooks,Toros del Este,15,3,36
+2026-10-31,851431,594056,Reymin Guduan,Toros del Este,1,0,34
+2026-10-31,851431,642759,Julian Fernández,Toros del Este,3,0,31
+2026-10-31,851431,693781,Wilian Bormie,Toros del Este,3,0,25
+2026-10-31,851431,682489,Joe Record,Toros del Este,2,2,31
+2026-10-31,851431,608371,Lucas Sims,Toros del Este,3,0,32
+2026-11-01,851517,600853,Jose Adames,Toros del Este,1,1,33
+2026-11-01,851517,665734,Angel Felipe,Toros del Este,3,0,29
+2026-11-01,851517,682551,Ronaldo Alesandro,Toros del Este,4,0,28
+2026-11-01,851517,594694,Wilmer Difo,Toros del Este,1,0,34
+2026-11-01,851517,605513,Spencer Turnbull,Toros del Este,7,3,34
+2026-11-01,851517,692983,Emailin Montilla,Toros del Este,1,0,31
+2026-11-01,851517,696059,Johan Simon,Toros del Este,0,1,25
+2026-11-01,851517,650869,Rodolfo Martinez,Toros del Este,1,1,32
+2026-11-01,851517,570488,Phillips Valdez,Toros del Este,5,0,35
+2026-11-01,851517,612434,Miguel Castro,Toros del Este,1,2,31
+2026-11-01,851517,694372,Adam Seminaris,Gigantes del Cibao,6,2,28
+2026-11-01,851517,702874,Jose Ledesma,Gigantes del Cibao,2,2,23
+2026-11-01,851517,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-11-01,851517,668869,Tyler Thomas,Gigantes del Cibao,2,0,30
+2026-11-01,851517,666802,Joel Cesar,Gigantes del Cibao,3,0,30
+2026-11-01,851517,670905,Wellington Diaz,Gigantes del Cibao,3,2,29
+2026-11-01,851517,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-01,851517,594029,Bryan Rodriguez,Gigantes del Cibao,2,1,35
+2026-11-01,851517,622065,Alex Young,Gigantes del Cibao,3,0,33
+2026-11-01,851477,641682,Ryan Hendrix,Aguilas Cibaenas,1,0,31
+2026-11-01,851477,678975,Nathanael Heredia,Aguilas Cibaenas,2,0,26
+2026-11-01,851477,674245,Jhordany Mezquita,Aguilas Cibaenas,11,2,28
+2026-11-01,851477,669993,Raul Brito,Aguilas Cibaenas,1,0,29
+2026-11-01,851477,699214,Leandro Lopez,Aguilas Cibaenas,6,0,24
+2026-11-01,851477,642546,Jonathan Hernández,Aguilas Cibaenas,3,0,30
+2026-11-01,851477,517008,Alex Colomé,Leones del Escogido,2,1,37
+2026-11-01,851477,605795,Angel Sánchez,Leones del Escogido,14,0,37
+2026-11-01,851477,675502,Kelly Austin,Leones del Escogido,4,0,25
+2026-11-01,851477,665789,Kenny Hernandez,Leones del Escogido,2,0,28
+2026-11-01,851477,675195,Juan Mercedes,Leones del Escogido,5,0,26
+2026-11-01,851541,656061,Albert Abreu,Tigres del Licey,15,1,31
+2026-11-01,851541,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-11-01,851541,683522,Michael Arias,Tigres del Licey,3,0,25
+2026-11-01,851541,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-11-01,851541,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-11-01,851541,642376,Jefry Yan,Estrellas Orientales,2,1,30
+2026-11-01,851541,627893,Carlos Belen,Estrellas Orientales,1,0,30
+2026-11-01,851541,544836,Enny Romero,Estrellas Orientales,15,0,35
+2026-11-01,851541,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-11-01,851541,501697,Jhan Mariñez,Estrellas Orientales,3,0,38
+2026-11-01,851541,472610,Luis García,Estrellas Orientales,3,0,39
+2026-11-03,851478,665734,Angel Felipe,Toros del Este,3,0,29
+2026-11-03,851478,692983,Emailin Montilla,Toros del Este,2,0,31
+2026-11-03,851478,642759,Julian Fernández,Toros del Este,0,1,31
+2026-11-03,851478,676785,Bryce Conley,Toros del Este,12,2,32
+2026-11-03,851478,682489,Joe Record,Toros del Este,4,0,31
+2026-11-03,851478,608371,Lucas Sims,Toros del Este,1,3,32
+2026-11-03,851478,570488,Phillips Valdez,Toros del Este,3,0,35
+2026-11-03,851478,665625,Elvis Peguero,Leones del Escogido,3,0,29
+2026-11-03,851478,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-11-03,851478,701856,Patrick Halligan,Leones del Escogido,3,0,27
+2026-11-03,851478,656889,Jeremy Rhoades,Leones del Escogido,0,4,33
+2026-11-03,851478,656008,Aneurys Zabala,Leones del Escogido,3,0,29
+2026-11-03,851478,804577,Reid VanScoter,Leones del Escogido,4,0,28
+2026-11-03,851478,692285,Luis Guerrero,Leones del Escogido,2,0,26
+2026-11-03,851478,660431,Hector Perez,Leones del Escogido,6,0,30
+2026-11-03,851478,675195,Juan Mercedes,Leones del Escogido,3,0,26
+2026-11-03,851532,680725,Jackson Goddard,Gigantes del Cibao,8,3,29
+2026-11-03,851532,702874,Jose Ledesma,Gigantes del Cibao,2,0,23
+2026-11-03,851532,814305,Yunior Tur,Gigantes del Cibao,3,0,27
+2026-11-03,851532,660600,Enoli Paredes,Gigantes del Cibao,1,0,31
+2026-11-03,851532,668869,Tyler Thomas,Gigantes del Cibao,1,0,30
+2026-11-03,851532,666802,Joel Cesar,Gigantes del Cibao,3,0,30
+2026-11-03,851532,666720,Yerry Rodríguez,Gigantes del Cibao,3,0,29
+2026-11-03,851532,683014,Richard Guasch,Gigantes del Cibao,3,1,28
+2026-11-03,851532,666619,Gregory Santos,Estrellas Orientales,3,0,27
+2026-11-03,851532,702352,Spencer Bivens,Estrellas Orientales,12,1,32
+2026-11-03,851532,684516,Hancel Rincon,Estrellas Orientales,3,0,24
+2026-11-03,851532,501697,Jhan Mariñez,Estrellas Orientales,3,0,38
+2026-11-03,851532,472610,Luis García,Estrellas Orientales,3,1,39
+2026-11-03,851532,678868,Eddy Yean,Estrellas Orientales,3,0,25
+2026-11-03,851555,642770,Javy Guerra,Tigres del Licey,3,0,31
+2026-11-03,851555,680970,Andrew Pérez,Tigres del Licey,6,0,29
+2026-11-03,851555,679025,Jordi Martinez,Tigres del Licey,5,1,26
+2026-11-03,851555,685377,Misael Tamarez,Tigres del Licey,0,2,26
+2026-11-03,851555,529017,Alexander Cornielle,Tigres del Licey,4,3,25
+2026-11-03,851555,671305,Michel Otañez,Tigres del Licey,3,0,29
+2026-11-03,851555,661563,Luis Gil,Tigres del Licey,3,1,28
+2026-11-03,851555,625510,Erick Mejia,Aguilas Cibaenas,3,0,32
+2026-11-03,851555,606160,Rafael Montero,Aguilas Cibaenas,3,0,36
+2026-11-03,851555,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-11-03,851555,605218,Carl Edwards Jr.,Aguilas Cibaenas,9,1,35
+2026-11-03,851555,679885,Justin Martinez,Aguilas Cibaenas,3,0,25
+2026-11-03,851555,642546,Jonathan Hernández,Aguilas Cibaenas,3,2,30
+2026-11-03,851555,677614,Sadrac Franco,Aguilas Cibaenas,3,0,26
+2026-11-04,851476,665733,Antonio Santos,Gigantes del Cibao,11,2,30
+2026-11-04,851476,693713,Emiliano Teodo,Gigantes del Cibao,3,0,25
+2026-11-04,851476,650654,Cristopher Molina,Gigantes del Cibao,6,0,29
+2026-11-04,851476,666802,Joel Cesar,Gigantes del Cibao,2,0,30
+2026-11-04,851476,684871,Enmanuel Mejia,Gigantes del Cibao,1,0,27
+2026-11-04,851476,622065,Alex Young,Gigantes del Cibao,1,0,33
+2026-11-04,851476,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-11-04,851476,666659,Sauryn Lao,Leones del Escogido,18,0,27
+2026-11-04,851476,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-11-04,851476,691548,Rolddy Muñoz,Leones del Escogido,3,1,26
+2026-11-04,851564,601980,Geronimo Franzua,Estrellas Orientales,1,0,33
+2026-11-04,851564,642376,Jefry Yan,Estrellas Orientales,3,1,30
+2026-11-04,851564,627893,Carlos Belen,Estrellas Orientales,2,0,30
+2026-11-04,851564,622256,Patrick Weigel,Estrellas Orientales,2,1,32
+2026-11-04,851564,696064,Geison Urbaez,Estrellas Orientales,3,0,26
+2026-11-04,851564,664573,Oddy Nunez,Estrellas Orientales,3,0,29
+2026-11-04,851564,545333,Trevor Bauer,Estrellas Orientales,6,2,35
+2026-11-04,851564,467008,Pedro Strop,Estrellas Orientales,3,0,41
+2026-11-04,851564,681744,Junior Santos,Estrellas Orientales,3,0,25
+2026-11-04,851564,472610,Luis García,Estrellas Orientales,3,1,39
+2026-11-04,851564,671111,Sammy Peralta,Estrellas Orientales,1,0,28
+2026-11-04,851564,668766,Dylan File,Aguilas Cibaenas,9,3,30
+2026-11-04,851564,641682,Ryan Hendrix,Aguilas Cibaenas,1,0,31
+2026-11-04,851564,678576,Wilkin Ramos,Aguilas Cibaenas,2,2,26
+2026-11-04,851564,678975,Nathanael Heredia,Aguilas Cibaenas,2,1,26
+2026-11-04,851564,682610,Roddery Muñoz,Aguilas Cibaenas,3,0,26
+2026-11-04,851564,593574,Luis González,Aguilas Cibaenas,1,0,34
+2026-11-04,851564,600917,José Leclerc,Aguilas Cibaenas,0,1,32
+2026-11-04,851564,669993,Raul Brito,Aguilas Cibaenas,3,0,29
+2026-11-04,851564,672767,Deury Carrasco,Aguilas Cibaenas,2,0,27
+2026-11-04,851564,677667,Luis Pena,Aguilas Cibaenas,5,0,28
+2026-11-04,851564,801219,Alfred Morillo,Aguilas Cibaenas,2,4,25
+2026-11-04,851436,681979,Daniel Martinez,Tigres del Licey,8,4,28
+2026-11-04,851436,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-11-04,851436,683522,Michael Arias,Tigres del Licey,3,0,25
+2026-11-04,851436,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-11-04,851436,661383,Oliver Ortega,Tigres del Licey,3,1,30
+2026-11-04,851436,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-11-04,851436,695003,Randel Clemente,Tigres del Licey,1,0,25
+2026-11-04,851436,672841,Carlos Vargas,Tigres del Licey,3,0,27
+2026-11-04,851436,665734,Angel Felipe,Toros del Este,1,1,29
+2026-11-04,851436,682551,Ronaldo Alesandro,Toros del Este,4,0,28
+2026-11-04,851436,594056,Reymin Guduan,Toros del Este,3,1,34
+2026-11-04,851436,692983,Emailin Montilla,Toros del Este,1,0,31
+2026-11-04,851436,592361,Evan Grills,Toros del Este,15,1,34
+2026-11-04,851436,693781,Wilian Bormie,Toros del Este,1,4,25
+2026-11-04,851436,570488,Phillips Valdez,Toros del Este,2,2,35
+2026-11-06,851504,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-11-06,851504,701856,Patrick Halligan,Leones del Escogido,5,0,27
+2026-11-06,851504,656008,Aneurys Zabala,Leones del Escogido,3,0,29
+2026-11-06,851504,675195,Juan Mercedes,Leones del Escogido,7,2,26
+2026-11-06,851504,679712,Lael Lockhart,Leones del Escogido,6,3,28
+2026-11-06,851504,699044,Miguel Ullola,Gigantes del Cibao,3,0,24
+2026-11-06,851504,641703,Brent Honeywell,Gigantes del Cibao,3,1,31
+2026-11-06,851504,695001,Alimber Santa,Gigantes del Cibao,3,0,23
+2026-11-06,851504,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-06,851504,671109,Jake Eder,Gigantes del Cibao,12,1,28
+2026-11-06,851504,672442,Yovanny Cruz,Gigantes del Cibao,3,0,27
+2026-11-06,851542,544727,Jeurys Familia,Aguilas Cibaenas,3,0,37
+2026-11-06,851542,679885,Justin Martinez,Aguilas Cibaenas,3,0,25
+2026-11-06,851542,672851,Joan Adon,Aguilas Cibaenas,15,2,28
+2026-11-06,851542,660623,Huascar Ynoa,Aguilas Cibaenas,3,0,28
+2026-11-06,851542,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-11-06,851542,666619,Gregory Santos,Estrellas Orientales,1,0,27
+2026-11-06,851542,700370,Felipe De La Cruz,Estrellas Orientales,7,0,25
+2026-11-06,851542,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-11-06,851542,642601,Oscar De La Cruz,Estrellas Orientales,5,3,31
+2026-11-06,851542,800292,Melkis Hernández,Estrellas Orientales,3,1,21
+2026-11-06,851542,691032,Luis Moreno,Estrellas Orientales,8,3,27
+2026-11-06,851455,692230,Carlos Rodriguez,Toros del Este,12,2,25
+2026-11-06,851455,682551,Ronaldo Alesandro,Toros del Este,5,0,28
+2026-11-06,851455,594056,Reymin Guduan,Toros del Este,1,0,34
+2026-11-06,851455,663321,Nick Hernandez,Toros del Este,2,2,31
+2026-11-06,851455,682489,Joe Record,Toros del Este,2,1,31
+2026-11-06,851455,656647,Taylor Lehman,Toros del Este,3,0,30
+2026-11-06,851455,570488,Phillips Valdez,Toros del Este,2,0,35
+2026-11-06,851455,642770,Javy Guerra,Tigres del Licey,3,0,31
+2026-11-06,851455,628709,Ofreidy Gómez,Tigres del Licey,6,2,31
+2026-11-06,851455,661383,Oliver Ortega,Tigres del Licey,3,0,30
+2026-11-06,851455,695003,Randel Clemente,Tigres del Licey,2,0,25
+2026-11-06,851455,679922,Carlos Duran,Tigres del Licey,3,0,25
+2026-11-06,851455,658431,Adonis Medina,Tigres del Licey,7,5,29
+2026-11-06,851455,678821,Luis Peralta,Tigres del Licey,3,0,25
+2026-11-07,851454,694372,Adam Seminaris,Gigantes del Cibao,6,2,28
+2026-11-07,851454,702874,Jose Ledesma,Gigantes del Cibao,1,1,23
+2026-11-07,851454,570663,Hansel Robles,Gigantes del Cibao,1,5,36
+2026-11-07,851454,668869,Tyler Thomas,Gigantes del Cibao,3,0,30
+2026-11-07,851454,666802,Joel Cesar,Gigantes del Cibao,2,0,30
+2026-11-07,851454,594029,Bryan Rodriguez,Gigantes del Cibao,6,0,35
+2026-11-07,851454,622065,Alex Young,Gigantes del Cibao,2,0,33
+2026-11-07,851454,683014,Richard Guasch,Gigantes del Cibao,3,0,28
+2026-11-07,851454,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-11-07,851454,683522,Michael Arias,Tigres del Licey,3,1,25
+2026-11-07,851454,666818,Luis Frías,Tigres del Licey,3,1,28
+2026-11-07,851454,661269,Vladimir Gutierrez,Tigres del Licey,15,1,31
+2026-11-07,851454,672841,Carlos Vargas,Tigres del Licey,3,0,27
+2026-11-07,851563,665734,Angel Felipe,Toros del Este,1,4,29
+2026-11-07,851563,642575,Gerson Moreno,Toros del Este,3,0,31
+2026-11-07,851563,605156,Aaron Brooks,Toros del Este,5,2,36
+2026-11-07,851563,692983,Emailin Montilla,Toros del Este,2,1,31
+2026-11-07,851563,622774,José Manuel Fernández,Toros del Este,3,0,33
+2026-11-07,851563,642758,Domingo Acevedo,Toros del Este,5,1,32
+2026-11-07,851563,644413,Francys Peguero,Toros del Este,2,2,31
+2026-11-07,851563,696059,Johan Simon,Toros del Este,1,2,25
+2026-11-07,851563,693781,Wilian Bormie,Toros del Este,2,0,25
+2026-11-07,851563,606160,Rafael Montero,Aguilas Cibaenas,2,1,36
+2026-11-07,851563,593574,Luis González,Aguilas Cibaenas,1,0,34
+2026-11-07,851563,669993,Raul Brito,Aguilas Cibaenas,3,1,29
+2026-11-07,851563,660896,Jorge Alcala,Aguilas Cibaenas,3,1,31
+2026-11-07,851563,642546,Jonathan Hernández,Aguilas Cibaenas,3,2,30
+2026-11-07,851563,677614,Sadrac Franco,Aguilas Cibaenas,3,1,26
+2026-11-07,851563,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-11-07,851563,681190,Randy Vásquez,Aguilas Cibaenas,9,0,28
+2026-11-07,851543,467785,Radhames Liz,Leones del Escogido,7,4,43
+2026-11-07,851543,675502,Kelly Austin,Leones del Escogido,4,0,25
+2026-11-07,851543,665625,Elvis Peguero,Leones del Escogido,3,0,29
+2026-11-07,851543,804577,Reid VanScoter,Leones del Escogido,7,0,28
+2026-11-07,851543,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-11-07,851543,691548,Rolddy Muñoz,Leones del Escogido,3,0,26
+2026-11-07,851543,601980,Geronimo Franzua,Estrellas Orientales,1,0,33
+2026-11-07,851543,642376,Jefry Yan,Estrellas Orientales,3,0,30
+2026-11-07,851543,627893,Carlos Belen,Estrellas Orientales,1,0,30
+2026-11-07,851543,664573,Oddy Nunez,Estrellas Orientales,1,0,29
+2026-11-07,851543,684516,Hancel Rincon,Estrellas Orientales,3,1,24
+2026-11-07,851543,692404,Darlin Saladin,Estrellas Orientales,3,0,23
+2026-11-07,851543,642545,Jaime Barria,Estrellas Orientales,8,3,30
+2026-11-07,851543,501697,Jhan Mariñez,Estrellas Orientales,2,1,38
+2026-11-07,851543,678868,Eddy Yean,Estrellas Orientales,2,1,25
+2026-11-07,851543,671111,Sammy Peralta,Estrellas Orientales,3,0,28
+2026-11-08,851439,666619,Gregory Santos,Estrellas Orientales,3,0,27
+2026-11-08,851439,544836,Enny Romero,Estrellas Orientales,12,3,35
+2026-11-08,851439,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-11-08,851439,664573,Oddy Nunez,Estrellas Orientales,3,0,29
+2026-11-08,851439,593619,Domingo Tapia,Estrellas Orientales,3,0,35
+2026-11-08,851439,501697,Jhan Mariñez,Estrellas Orientales,1,1,38
+2026-11-08,851439,472610,Luis García,Estrellas Orientales,3,0,39
+2026-11-08,851439,682551,Ronaldo Alesandro,Toros del Este,3,0,28
+2026-11-08,851439,594056,Reymin Guduan,Toros del Este,3,0,34
+2026-11-08,851439,666007,Deyni Olivero,Toros del Este,12,0,28
+2026-11-08,851439,682489,Joe Record,Toros del Este,3,0,31
+2026-11-08,851439,656647,Taylor Lehman,Toros del Este,1,0,30
+2026-11-08,851439,608371,Lucas Sims,Toros del Este,3,0,32
+2026-11-08,851439,570488,Phillips Valdez,Toros del Este,5,0,35
+2026-11-08,851475,642770,Javy Guerra,Tigres del Licey,3,0,31
+2026-11-08,851475,656061,Albert Abreu,Tigres del Licey,15,2,31
+2026-11-08,851475,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-11-08,851475,680970,Andrew Pérez,Tigres del Licey,2,0,29
+2026-11-08,851475,666818,Luis Frías,Tigres del Licey,2,0,28
+2026-11-08,851475,661383,Oliver Ortega,Tigres del Licey,0,1,30
+2026-11-08,851475,669796,Jose E. Hernandez,Tigres del Licey,1,0,28
+2026-11-08,851475,679922,Carlos Duran,Tigres del Licey,1,0,25
+2026-11-08,851475,605795,Angel Sánchez,Leones del Escogido,10,2,37
+2026-11-08,851475,665789,Kenny Hernandez,Leones del Escogido,2,2,28
+2026-11-08,851475,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-11-08,851475,701856,Patrick Halligan,Leones del Escogido,2,1,27
+2026-11-08,851475,606424,Jarlín García,Leones del Escogido,1,0,33
+2026-11-08,851475,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-11-08,851475,691869,Brian McKenna,Leones del Escogido,3,0,34
+2026-11-08,851475,691548,Rolddy Muñoz,Leones del Escogido,3,0,26
+2026-11-09,851508,627893,Carlos Belen,Estrellas Orientales,3,0,30
+2026-11-09,851508,702352,Spencer Bivens,Estrellas Orientales,2,0,32
+2026-11-09,851508,696064,Geison Urbaez,Estrellas Orientales,7,1,26
+2026-11-09,851508,642563,Raffi Vizcaíno,Estrellas Orientales,2,1,31
+2026-11-09,851508,684516,Hancel Rincon,Estrellas Orientales,3,0,24
+2026-11-09,851508,467008,Pedro Strop,Estrellas Orientales,1,0,41
+2026-11-09,851508,692404,Darlin Saladin,Estrellas Orientales,3,0,23
+2026-11-09,851508,472610,Luis García,Estrellas Orientales,3,0,39
+2026-11-09,851508,678868,Eddy Yean,Estrellas Orientales,3,1,25
+2026-11-09,851508,680725,Jackson Goddard,Gigantes del Cibao,3,4,29
+2026-11-09,851508,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-11-09,851508,660600,Enoli Paredes,Gigantes del Cibao,6,2,31
+2026-11-09,851508,641703,Brent Honeywell,Gigantes del Cibao,3,0,31
+2026-11-09,851508,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-09,851508,666720,Yerry Rodríguez,Gigantes del Cibao,6,0,29
+2026-11-09,851508,683014,Richard Guasch,Gigantes del Cibao,3,0,28
+2026-11-09,851433,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-11-09,851433,691322,Hansel Marcelino,Leones del Escogido,3,0,24
+2026-11-09,851433,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-11-09,851433,668665,Stephen Nogosek,Leones del Escogido,15,2,31
+2026-11-09,851433,656008,Aneurys Zabala,Leones del Escogido,3,0,29
+2026-11-09,851433,594056,Reymin Guduan,Toros del Este,0,2,34
+2026-11-09,851433,692983,Emailin Montilla,Toros del Este,3,0,31
+2026-11-09,851433,642759,Julian Fernández,Toros del Este,3,0,31
+2026-11-09,851433,845212,Luis Rodriguez,Toros del Este,3,0,25
+2026-11-09,851433,676785,Bryce Conley,Toros del Este,8,3,32
+2026-11-09,851433,682489,Joe Record,Toros del Este,3,0,31
+2026-11-09,851433,656647,Taylor Lehman,Toros del Este,2,0,30
+2026-11-09,851433,570488,Phillips Valdez,Toros del Este,3,0,35
+2026-11-09,851433,679033,Juan Zapata,Toros del Este,2,0,28
+2026-11-09,851453,625510,Erick Mejia,Aguilas Cibaenas,2,3,32
+2026-11-09,851453,641682,Ryan Hendrix,Aguilas Cibaenas,3,0,31
+2026-11-09,851453,678975,Nathanael Heredia,Aguilas Cibaenas,2,0,26
+2026-11-09,851453,650893,Génesis Cabrera,Aguilas Cibaenas,2,0,30
+2026-11-09,851453,674245,Jhordany Mezquita,Aguilas Cibaenas,4,1,28
+2026-11-09,851453,669993,Raul Brito,Aguilas Cibaenas,1,1,29
+2026-11-09,851453,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-11-09,851453,699214,Leandro Lopez,Aguilas Cibaenas,3,0,24
+2026-11-09,851453,679885,Justin Martinez,Aguilas Cibaenas,3,0,25
+2026-11-09,851453,642546,Jonathan Hernández,Aguilas Cibaenas,1,0,30
+2026-11-09,851453,642770,Javy Guerra,Tigres del Licey,3,0,31
+2026-11-09,851453,628709,Ofreidy Gómez,Tigres del Licey,3,0,31
+2026-11-09,851453,683522,Michael Arias,Tigres del Licey,1,3,25
+2026-11-09,851453,680970,Andrew Pérez,Tigres del Licey,3,0,29
+2026-11-09,851453,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-11-09,851453,529017,Alexander Cornielle,Tigres del Licey,2,0,25
+2026-11-09,851453,671305,Michel Otañez,Tigres del Licey,3,0,29
+2026-11-09,851453,661563,Luis Gil,Tigres del Licey,9,0,28
+2026-11-10,851527,517008,Alex Colomé,Leones del Escogido,3,0,37
+2026-11-10,851527,692285,Luis Guerrero,Leones del Escogido,3,1,26
+2026-11-10,851527,666659,Sauryn Lao,Leones del Escogido,15,0,27
+2026-11-10,851527,692437,Winston Santos,Leones del Escogido,3,0,24
+2026-11-10,851527,800723,Trevin Michael,Leones del Escogido,3,0,29
+2026-11-10,851527,601980,Geronimo Franzua,Estrellas Orientales,6,0,33
+2026-11-10,851527,545333,Trevor Bauer,Estrellas Orientales,2,2,35
+2026-11-10,851527,467008,Pedro Strop,Estrellas Orientales,3,0,41
+2026-11-10,851527,691032,Luis Moreno,Estrellas Orientales,7,2,27
+2026-11-10,851527,681744,Junior Santos,Estrellas Orientales,3,0,25
+2026-11-10,851527,671111,Sammy Peralta,Estrellas Orientales,6,0,28
+2026-11-10,851452,665733,Antonio Santos,Gigantes del Cibao,15,1,30
+2026-11-10,851452,699044,Miguel Ullola,Gigantes del Cibao,3,0,24
+2026-11-10,851452,641703,Brent Honeywell,Gigantes del Cibao,3,0,31
+2026-11-10,851452,695001,Alimber Santa,Gigantes del Cibao,3,1,23
+2026-11-10,851452,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-10,851452,683014,Richard Guasch,Gigantes del Cibao,3,0,28
+2026-11-10,851452,672442,Yovanny Cruz,Gigantes del Cibao,3,0,27
+2026-11-10,851452,628709,Ofreidy Gómez,Tigres del Licey,2,0,31
+2026-11-10,851452,681979,Daniel Martinez,Tigres del Licey,6,1,28
+2026-11-10,851452,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-11-10,851452,661383,Oliver Ortega,Tigres del Licey,3,1,30
+2026-11-10,851452,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-11-10,851452,679922,Carlos Duran,Tigres del Licey,3,0,25
+2026-11-10,851452,605182,Mike Clevinger,Tigres del Licey,9,1,35
+2026-11-10,851452,688548,Nico Tellache,Tigres del Licey,1,0,28
+2026-11-10,851452,672841,Carlos Vargas,Tigres del Licey,3,0,27
+2026-11-11,851474,666745,Jhony Brito,Toros del Este,4,2,28
+2026-11-11,851474,682551,Ronaldo Alesandro,Toros del Este,1,0,28
+2026-11-11,851474,682274,Yaramil Hiraldo,Toros del Este,3,0,30
+2026-11-11,851474,592361,Evan Grills,Toros del Este,11,1,34
+2026-11-11,851474,682489,Joe Record,Toros del Este,3,1,31
+2026-11-11,851474,656647,Taylor Lehman,Toros del Este,3,0,30
+2026-11-11,851474,570488,Phillips Valdez,Toros del Este,2,0,35
+2026-11-11,851474,675502,Kelly Austin,Leones del Escogido,2,2,25
+2026-11-11,851474,665625,Elvis Peguero,Leones del Escogido,3,0,29
+2026-11-11,851474,691322,Hansel Marcelino,Leones del Escogido,3,0,24
+2026-11-11,851474,593334,Domingo Germán,Leones del Escogido,0,3,34
+2026-11-11,851474,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-11-11,851474,656008,Aneurys Zabala,Leones del Escogido,1,0,29
+2026-11-11,851474,660431,Hector Perez,Leones del Escogido,3,0,30
+2026-11-11,851474,691869,Brian McKenna,Leones del Escogido,3,0,34
+2026-11-11,851474,675195,Juan Mercedes,Leones del Escogido,6,0,26
+2026-11-11,851474,691548,Rolddy Muñoz,Leones del Escogido,3,0,26
+2026-11-11,851528,686433,Luis Velasquez,Gigantes del Cibao,0,2,25
+2026-11-11,851528,693713,Emiliano Teodo,Gigantes del Cibao,3,0,25
+2026-11-11,851528,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-11-11,851528,814305,Yunior Tur,Gigantes del Cibao,3,0,27
+2026-11-11,851528,650654,Cristopher Molina,Gigantes del Cibao,4,2,29
+2026-11-11,851528,666802,Joel Cesar,Gigantes del Cibao,3,0,30
+2026-11-11,851528,594029,Bryan Rodriguez,Gigantes del Cibao,8,2,35
+2026-11-11,851528,642376,Jefry Yan,Estrellas Orientales,3,0,30
+2026-11-11,851528,627893,Carlos Belen,Estrellas Orientales,2,0,30
+2026-11-11,851528,666619,Gregory Santos,Estrellas Orientales,3,0,27
+2026-11-11,851528,664573,Oddy Nunez,Estrellas Orientales,3,0,29
+2026-11-11,851528,684516,Hancel Rincon,Estrellas Orientales,3,0,24
+2026-11-11,851528,472610,Luis García,Estrellas Orientales,3,0,39
+2026-11-11,851528,678868,Eddy Yean,Estrellas Orientales,3,0,25
+2026-11-11,851528,469134,Esmil Rogers,Estrellas Orientales,7,5,41
+2026-11-11,851561,666818,Luis Frías,Tigres del Licey,4,0,28
+2026-11-11,851561,650668,Humberto Mejía,Tigres del Licey,5,1,29
+2026-11-11,851561,658431,Adonis Medina,Tigres del Licey,15,2,29
+2026-11-11,851561,641682,Ryan Hendrix,Aguilas Cibaenas,1,1,31
+2026-11-11,851561,650893,Génesis Cabrera,Aguilas Cibaenas,2,0,30
+2026-11-11,851561,669993,Raul Brito,Aguilas Cibaenas,3,0,29
+2026-11-11,851561,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-11-11,851561,605218,Carl Edwards Jr.,Aguilas Cibaenas,15,1,35
+2026-11-11,851561,699214,Leandro Lopez,Aguilas Cibaenas,3,0,24
+2026-11-12,851562,666668,Hector Yan,Toros del Este,1,0,27
+2026-11-12,851562,665734,Angel Felipe,Toros del Este,6,0,29
+2026-11-12,851562,594056,Reymin Guduan,Toros del Este,3,0,34
+2026-11-12,851562,692983,Emailin Montilla,Toros del Este,2,1,31
+2026-11-12,851562,642759,Julian Fernández,Toros del Este,2,0,31
+2026-11-12,851562,642758,Domingo Acevedo,Toros del Este,8,1,32
+2026-11-12,851562,845212,Luis Rodriguez,Toros del Este,1,0,25
+2026-11-12,851562,608371,Lucas Sims,Toros del Este,1,1,32
+2026-11-12,851562,676362,Gabriel Ponce,Toros del Este,0,4,27
+2026-11-12,851562,668766,Dylan File,Aguilas Cibaenas,15,2,30
+2026-11-12,851562,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-11-12,851562,642546,Jonathan Hernández,Aguilas Cibaenas,3,0,30
+2026-11-12,851562,677614,Sadrac Franco,Aguilas Cibaenas,3,2,26
+2026-11-12,851562,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-11-13,851507,678576,Wilkin Ramos,Aguilas Cibaenas,3,0,26
+2026-11-13,851507,678975,Nathanael Heredia,Aguilas Cibaenas,2,0,26
+2026-11-13,851507,600917,José Leclerc,Aguilas Cibaenas,3,0,32
+2026-11-13,851507,672767,Deury Carrasco,Aguilas Cibaenas,0,3,27
+2026-11-13,851507,679885,Justin Martinez,Aguilas Cibaenas,3,1,25
+2026-11-13,851507,658551,Junior Fernández,Aguilas Cibaenas,1,1,29
+2026-11-13,851507,681190,Randy Vásquez,Aguilas Cibaenas,12,4,28
+2026-11-13,851507,641703,Brent Honeywell,Gigantes del Cibao,3,0,31
+2026-11-13,851507,695001,Alimber Santa,Gigantes del Cibao,1,3,23
+2026-11-13,851507,668869,Tyler Thomas,Gigantes del Cibao,1,1,30
+2026-11-13,851507,666802,Joel Cesar,Gigantes del Cibao,2,0,30
+2026-11-13,851507,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-13,851507,666768,Anderson Pilar,Gigantes del Cibao,3,0,28
+2026-11-13,851507,666720,Yerry Rodríguez,Gigantes del Cibao,3,1,29
+2026-11-13,851507,671109,Jake Eder,Gigantes del Cibao,6,0,28
+2026-11-13,851507,683014,Richard Guasch,Gigantes del Cibao,2,0,28
+2026-11-13,851507,672442,Yovanny Cruz,Gigantes del Cibao,3,0,27
+2026-11-13,851526,692230,Carlos Rodriguez,Toros del Este,10,1,25
+2026-11-13,851526,682551,Ronaldo Alesandro,Toros del Este,3,0,28
+2026-11-13,851526,682274,Yaramil Hiraldo,Toros del Este,3,2,30
+2026-11-13,851526,642759,Julian Fernández,Toros del Este,3,0,31
+2026-11-13,851526,665878,Janser Lara,Toros del Este,3,2,30
+2026-11-13,851526,608371,Lucas Sims,Toros del Este,3,0,32
+2026-11-13,851526,570488,Phillips Valdez,Toros del Este,5,0,35
+2026-11-13,851526,627893,Carlos Belen,Estrellas Orientales,2,0,30
+2026-11-13,851526,642601,Oscar De La Cruz,Estrellas Orientales,14,1,31
+2026-11-13,851526,664573,Oddy Nunez,Estrellas Orientales,1,0,29
+2026-11-13,851526,684516,Hancel Rincon,Estrellas Orientales,3,2,24
+2026-11-13,851526,692404,Darlin Saladin,Estrellas Orientales,6,1,23
+2026-11-13,851526,501697,Jhan Mariñez,Estrellas Orientales,3,0,38
+2026-11-13,851526,472610,Luis García,Estrellas Orientales,0,3,39
+2026-11-13,851526,678868,Eddy Yean,Estrellas Orientales,1,2,25
+2026-11-13,851462,675502,Kelly Austin,Leones del Escogido,4,0,25
+2026-11-13,851462,691322,Hansel Marcelino,Leones del Escogido,2,0,24
+2026-11-13,851462,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-11-13,851462,804577,Reid VanScoter,Leones del Escogido,7,2,28
+2026-11-13,851462,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-11-13,851462,675195,Juan Mercedes,Leones del Escogido,4,0,26
+2026-11-13,851462,691548,Rolddy Muñoz,Leones del Escogido,2,0,26
+2026-11-13,851462,679712,Lael Lockhart,Leones del Escogido,2,1,28
+2026-11-13,851462,642770,Javy Guerra,Tigres del Licey,2,0,31
+2026-11-13,851462,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-11-13,851462,683522,Michael Arias,Tigres del Licey,1,0,25
+2026-11-13,851462,680970,Andrew Pérez,Tigres del Licey,2,0,29
+2026-11-13,851462,661269,Vladimir Gutierrez,Tigres del Licey,13,3,31
+2026-11-13,851462,650496,J.C. Mejía,Tigres del Licey,3,1,30
+2026-11-13,851462,672841,Carlos Vargas,Tigres del Licey,3,0,27
+2026-11-14,851473,642376,Jefry Yan,Estrellas Orientales,3,0,30
+2026-11-14,851473,666619,Gregory Santos,Estrellas Orientales,3,0,27
+2026-11-14,851473,544836,Enny Romero,Estrellas Orientales,18,2,35
+2026-11-14,851473,472610,Luis García,Estrellas Orientales,3,0,39
+2026-11-14,851473,517008,Alex Colomé,Leones del Escogido,1,3,37
+2026-11-14,851473,605795,Angel Sánchez,Leones del Escogido,12,1,37
+2026-11-14,851473,665789,Kenny Hernandez,Leones del Escogido,2,0,28
+2026-11-14,851473,656008,Aneurys Zabala,Leones del Escogido,3,0,29
+2026-11-14,851473,691869,Brian McKenna,Leones del Escogido,3,0,34
+2026-11-14,851473,692437,Winston Santos,Leones del Escogido,6,0,24
+2026-11-14,851506,642770,Javy Guerra,Tigres del Licey,3,0,31
+2026-11-14,851506,656061,Albert Abreu,Tigres del Licey,18,1,31
+2026-11-14,851506,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-11-14,851506,666818,Luis Frías,Tigres del Licey,1,0,28
+2026-11-14,851506,679922,Carlos Duran,Tigres del Licey,2,0,25
+2026-11-14,851506,503449,Wily Peralta,Gigantes del Cibao,15,1,37
+2026-11-14,851506,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-11-14,851506,699044,Miguel Ullola,Gigantes del Cibao,0,3,24
+2026-11-14,851506,641703,Brent Honeywell,Gigantes del Cibao,3,2,31
+2026-11-14,851506,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-14,851506,683014,Richard Guasch,Gigantes del Cibao,3,0,28
+2026-11-14,851430,625510,Erick Mejia,Aguilas Cibaenas,3,0,32
+2026-11-14,851430,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-11-14,851430,699214,Leandro Lopez,Aguilas Cibaenas,6,0,24
+2026-11-14,851430,672851,Joan Adon,Aguilas Cibaenas,15,2,28
+2026-11-14,851430,665734,Angel Felipe,Toros del Este,4,1,29
+2026-11-14,851430,594056,Reymin Guduan,Toros del Este,2,0,34
+2026-11-14,851430,692983,Emailin Montilla,Toros del Este,0,1,31
+2026-11-14,851430,663321,Nick Hernandez,Toros del Este,2,0,31
+2026-11-14,851430,845212,Luis Rodriguez,Toros del Este,3,0,25
+2026-11-14,851430,696059,Johan Simon,Toros del Este,1,1,25
+2026-11-14,851430,693781,Wilian Bormie,Toros del Este,1,0,25
+2026-11-14,851430,666007,Deyni Olivero,Toros del Este,9,1,28
+2026-11-14,851430,656647,Taylor Lehman,Toros del Este,3,0,30
+2026-11-14,851430,570488,Phillips Valdez,Toros del Este,2,0,35
+2026-11-15,851421,642376,Jefry Yan,Estrellas Orientales,1,0,30
+2026-11-15,851421,627893,Carlos Belen,Estrellas Orientales,0,3,30
+2026-11-15,851421,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-11-15,851421,664573,Oddy Nunez,Estrellas Orientales,2,0,29
+2026-11-15,851421,684516,Hancel Rincon,Estrellas Orientales,2,0,24
+2026-11-15,851421,545333,Trevor Bauer,Estrellas Orientales,19,2,35
+2026-11-15,851421,682551,Ronaldo Alesandro,Toros del Este,3,0,28
+2026-11-15,851421,682274,Yaramil Hiraldo,Toros del Este,2,2,30
+2026-11-15,851421,642759,Julian Fernández,Toros del Este,3,0,31
+2026-11-15,851421,642758,Domingo Acevedo,Toros del Este,5,1,32
+2026-11-15,851421,676785,Bryce Conley,Toros del Este,7,3,32
+2026-11-15,851421,665878,Janser Lara,Toros del Este,3,0,30
+2026-11-15,851421,608371,Lucas Sims,Toros del Este,3,0,32
+2026-11-15,851421,570488,Phillips Valdez,Toros del Este,1,0,35
+2026-11-15,851549,669854,Ronel Blanco,Gigantes del Cibao,15,4,33
+2026-11-15,851549,650654,Cristopher Molina,Gigantes del Cibao,6,0,29
+2026-11-15,851549,668869,Tyler Thomas,Gigantes del Cibao,3,0,30
+2026-11-15,851549,666768,Anderson Pilar,Gigantes del Cibao,3,0,28
+2026-11-15,851549,678576,Wilkin Ramos,Aguilas Cibaenas,5,0,26
+2026-11-15,851549,678975,Nathanael Heredia,Aguilas Cibaenas,0,0,26
+2026-11-15,851549,669993,Raul Brito,Aguilas Cibaenas,3,0,29
+2026-11-15,851549,677667,Luis Pena,Aguilas Cibaenas,9,0,28
+2026-11-15,851549,664590,Jorge Tavarez,Aguilas Cibaenas,7,4,31
+2026-11-15,851549,642546,Jonathan Hernández,Aguilas Cibaenas,3,1,30
+2026-11-15,851549,677614,Sadrac Franco,Aguilas Cibaenas,0,3,26
+2026-11-15,851461,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-11-15,851461,665625,Elvis Peguero,Leones del Escogido,3,0,29
+2026-11-15,851461,691322,Hansel Marcelino,Leones del Escogido,2,0,24
+2026-11-15,851461,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-11-15,851461,668665,Stephen Nogosek,Leones del Escogido,10,2,31
+2026-11-15,851461,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-11-15,851461,675195,Juan Mercedes,Leones del Escogido,3,0,26
+2026-11-15,851461,683522,Michael Arias,Tigres del Licey,3,0,25
+2026-11-15,851461,680970,Andrew Pérez,Tigres del Licey,1,0,29
+2026-11-15,851461,666818,Luis Frías,Tigres del Licey,3,1,28
+2026-11-15,851461,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-11-15,851461,650668,Humberto Mejía,Tigres del Licey,6,2,29
+2026-11-15,851461,661563,Luis Gil,Tigres del Licey,11,1,28
+2026-11-16,851559,700370,Felipe De La Cruz,Estrellas Orientales,3,0,25
+2026-11-16,851559,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-11-16,851559,692404,Darlin Saladin,Estrellas Orientales,3,0,23
+2026-11-16,851559,691032,Luis Moreno,Estrellas Orientales,13,2,27
+2026-11-16,851559,501697,Jhan Mariñez,Estrellas Orientales,0,0,38
+2026-11-16,851559,469134,Esmil Rogers,Estrellas Orientales,3,0,41
+2026-11-16,851559,671111,Sammy Peralta,Estrellas Orientales,2,0,28
+2026-11-16,851559,669993,Raul Brito,Aguilas Cibaenas,2,0,29
+2026-11-16,851559,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-11-16,851559,605218,Carl Edwards Jr.,Aguilas Cibaenas,13,3,35
+2026-11-16,851559,679885,Justin Martinez,Aguilas Cibaenas,3,0,25
+2026-11-16,851559,642546,Jonathan Hernández,Aguilas Cibaenas,3,0,30
+2026-11-16,851559,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-11-17,851505,668766,Dylan File,Aguilas Cibaenas,13,4,30
+2026-11-17,851505,678975,Nathanael Heredia,Aguilas Cibaenas,2,1,26
+2026-11-17,851505,643494,A.J. Puckett,Aguilas Cibaenas,3,0,31
+2026-11-17,851505,650893,Génesis Cabrera,Aguilas Cibaenas,0,2,30
+2026-11-17,851505,600917,José Leclerc,Aguilas Cibaenas,3,0,32
+2026-11-17,851505,669993,Raul Brito,Aguilas Cibaenas,2,0,29
+2026-11-17,851505,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-11-17,851505,677667,Luis Pena,Aguilas Cibaenas,1,0,28
+2026-11-17,851505,677614,Sadrac Franco,Aguilas Cibaenas,1,0,26
+2026-11-17,851505,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-11-17,851505,665733,Antonio Santos,Gigantes del Cibao,11,4,30
+2026-11-17,851505,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-11-17,851505,641703,Brent Honeywell,Gigantes del Cibao,3,1,31
+2026-11-17,851505,668869,Tyler Thomas,Gigantes del Cibao,1,0,30
+2026-11-17,851505,666802,Joel Cesar,Gigantes del Cibao,0,2,30
+2026-11-17,851505,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-17,851505,666768,Anderson Pilar,Gigantes del Cibao,3,0,28
+2026-11-17,851505,594029,Bryan Rodriguez,Gigantes del Cibao,3,0,35
+2026-11-17,851505,683014,Richard Guasch,Gigantes del Cibao,3,1,28
+2026-11-17,851505,672442,Yovanny Cruz,Gigantes del Cibao,3,0,27
+2026-11-17,851484,665734,Angel Felipe,Toros del Este,6,0,29
+2026-11-17,851484,682551,Ronaldo Alesandro,Toros del Este,3,2,28
+2026-11-17,851484,594056,Reymin Guduan,Toros del Este,1,0,34
+2026-11-17,851484,592361,Evan Grills,Toros del Este,0,3,34
+2026-11-17,851484,642759,Julian Fernández,Toros del Este,3,0,31
+2026-11-17,851484,845212,Luis Rodriguez,Toros del Este,2,0,25
+2026-11-17,851484,665878,Janser Lara,Toros del Este,2,0,30
+2026-11-17,851484,656647,Taylor Lehman,Toros del Este,1,1,30
+2026-11-17,851484,670990,Yohan Ramírez,Toros del Este,3,0,31
+2026-11-17,851484,608371,Lucas Sims,Toros del Este,2,2,32
+2026-11-17,851484,570488,Phillips Valdez,Toros del Este,3,2,35
+2026-11-17,851484,467785,Radhames Liz,Leones del Escogido,10,3,43
+2026-11-17,851484,691322,Hansel Marcelino,Leones del Escogido,3,0,24
+2026-11-17,851484,593576,Héctor Neris,Leones del Escogido,3,1,37
+2026-11-17,851484,656008,Aneurys Zabala,Leones del Escogido,3,0,29
+2026-11-17,851484,804577,Reid VanScoter,Leones del Escogido,1,2,28
+2026-11-17,851484,660822,Robinson Martínez,Leones del Escogido,3,0,28
+2026-11-17,851484,691869,Brian McKenna,Leones del Escogido,1,0,34
+2026-11-17,851484,675195,Juan Mercedes,Leones del Escogido,2,1,26
+2026-11-17,851484,691548,Rolddy Muñoz,Leones del Escogido,1,0,26
+2026-11-17,851525,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-11-17,851525,683522,Michael Arias,Tigres del Licey,3,0,25
+2026-11-17,851525,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-11-17,851525,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-11-17,851525,671305,Michel Otañez,Tigres del Licey,1,0,29
+2026-11-17,851525,605182,Mike Clevinger,Tigres del Licey,12,1,35
+2026-11-17,851525,672841,Carlos Vargas,Tigres del Licey,3,0,27
+2026-11-17,851525,601980,Geronimo Franzua,Estrellas Orientales,3,0,33
+2026-11-17,851525,702352,Spencer Bivens,Estrellas Orientales,15,0,32
+2026-11-17,851525,593619,Domingo Tapia,Estrellas Orientales,3,0,35
+2026-11-17,851525,800292,Melkis Hernández,Estrellas Orientales,3,0,21
+2026-11-17,851525,472610,Luis García,Estrellas Orientales,3,1,39
+2026-11-17,851525,678868,Eddy Yean,Estrellas Orientales,3,0,25
+2026-11-18,851503,642376,Jefry Yan,Estrellas Orientales,3,0,30
+2026-11-18,851503,627893,Carlos Belen,Estrellas Orientales,2,0,30
+2026-11-18,851503,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-11-18,851503,642601,Oscar De La Cruz,Estrellas Orientales,13,1,31
+2026-11-18,851503,692404,Darlin Saladin,Estrellas Orientales,3,0,23
+2026-11-18,851503,472610,Luis García,Estrellas Orientales,3,0,39
+2026-11-18,851503,689703,Quinton Martinez,Gigantes del Cibao,6,0,27
+2026-11-18,851503,699044,Miguel Ullola,Gigantes del Cibao,2,0,24
+2026-11-18,851503,650654,Cristopher Molina,Gigantes del Cibao,8,1,29
+2026-11-18,851503,695001,Alimber Santa,Gigantes del Cibao,3,0,23
+2026-11-18,851503,668869,Tyler Thomas,Gigantes del Cibao,1,0,30
+2026-11-18,851503,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-18,851503,605301,Williams Jerez,Gigantes del Cibao,1,0,34
+2026-11-18,851503,672442,Yovanny Cruz,Gigantes del Cibao,3,0,27
+2026-11-18,851422,675502,Kelly Austin,Leones del Escogido,1,2,25
+2026-11-18,851422,665625,Elvis Peguero,Leones del Escogido,0,4,29
+2026-11-18,851422,656008,Aneurys Zabala,Leones del Escogido,3,0,29
+2026-11-18,851422,692285,Luis Guerrero,Leones del Escogido,2,0,26
+2026-11-18,851422,666659,Sauryn Lao,Leones del Escogido,18,1,27
+2026-11-18,851422,666745,Jhony Brito,Toros del Este,11,2,28
+2026-11-18,851422,682274,Yaramil Hiraldo,Toros del Este,3,0,30
+2026-11-18,851422,676515,Cam Robinson,Toros del Este,3,0,27
+2026-11-18,851422,642759,Julian Fernández,Toros del Este,3,0,31
+2026-11-18,851422,642758,Domingo Acevedo,Toros del Este,6,0,32
+2026-11-18,851422,656647,Taylor Lehman,Toros del Este,1,0,30
+2026-11-18,851460,625510,Erick Mejia,Aguilas Cibaenas,3,0,32
+2026-11-18,851460,678975,Nathanael Heredia,Aguilas Cibaenas,1,0,26
+2026-11-18,851460,608167,Jonathan Aro,Aguilas Cibaenas,1,2,36
+2026-11-18,851460,699214,Leandro Lopez,Aguilas Cibaenas,2,2,24
+2026-11-18,851460,679885,Justin Martinez,Aguilas Cibaenas,3,0,25
+2026-11-18,851460,681190,Randy Vásquez,Aguilas Cibaenas,15,0,28
+2026-11-18,851460,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-11-18,851460,680970,Andrew Pérez,Tigres del Licey,1,0,29
+2026-11-18,851460,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-11-18,851460,845219,Koh Nakagawa,Tigres del Licey,2,3,27
+2026-11-18,851460,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-11-18,851460,650668,Humberto Mejía,Tigres del Licey,1,0,29
+2026-11-18,851460,658431,Adonis Medina,Tigres del Licey,12,0,29
+2026-11-18,851460,678821,Luis Peralta,Tigres del Licey,2,0,25
+2026-11-20,851483,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-11-20,851483,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-20,851483,666768,Anderson Pilar,Gigantes del Cibao,3,0,28
+2026-11-20,851483,671109,Jake Eder,Gigantes del Cibao,15,0,28
+2026-11-20,851483,683014,Richard Guasch,Gigantes del Cibao,3,0,28
+2026-11-20,851483,675502,Kelly Austin,Leones del Escogido,1,0,25
+2026-11-20,851483,691322,Hansel Marcelino,Leones del Escogido,3,0,24
+2026-11-20,851483,656008,Aneurys Zabala,Leones del Escogido,2,3,29
+2026-11-20,851483,804577,Reid VanScoter,Leones del Escogido,3,0,28
+2026-11-20,851483,675195,Juan Mercedes,Leones del Escogido,3,0,26
+2026-11-20,851483,692437,Winston Santos,Leones del Escogido,9,0,24
+2026-11-20,851483,691548,Rolddy Muñoz,Leones del Escogido,3,0,26
+2026-11-20,851483,800723,Trevin Michael,Leones del Escogido,3,0,29
+2026-11-20,851554,642376,Jefry Yan,Estrellas Orientales,3,0,30
+2026-11-20,851554,544836,Enny Romero,Estrellas Orientales,15,0,35
+2026-11-20,851554,700370,Felipe De La Cruz,Estrellas Orientales,2,0,25
+2026-11-20,851554,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-11-20,851554,692404,Darlin Saladin,Estrellas Orientales,1,2,23
+2026-11-20,851554,678868,Eddy Yean,Estrellas Orientales,3,0,25
+2026-11-20,851554,606160,Rafael Montero,Aguilas Cibaenas,5,0,36
+2026-11-20,851554,641682,Ryan Hendrix,Aguilas Cibaenas,3,2,31
+2026-11-20,851554,678975,Nathanael Heredia,Aguilas Cibaenas,2,1,26
+2026-11-20,851554,593574,Luis González,Aguilas Cibaenas,4,2,34
+2026-11-20,851554,669993,Raul Brito,Aguilas Cibaenas,4,2,29
+2026-11-20,851554,672851,Joan Adon,Aguilas Cibaenas,9,0,28
+2026-11-20,851429,628709,Ofreidy Gómez,Tigres del Licey,3,0,31
+2026-11-20,851429,683522,Michael Arias,Tigres del Licey,3,1,25
+2026-11-20,851429,680970,Andrew Pérez,Tigres del Licey,3,0,29
+2026-11-20,851429,661269,Vladimir Gutierrez,Tigres del Licey,3,2,31
+2026-11-20,851429,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-11-20,851429,679922,Carlos Duran,Tigres del Licey,3,0,25
+2026-11-20,851429,671305,Michel Otañez,Tigres del Licey,3,0,29
+2026-11-20,851429,672841,Carlos Vargas,Tigres del Licey,3,0,27
+2026-11-20,851429,678821,Luis Peralta,Tigres del Licey,3,0,25
+2026-11-20,851429,692230,Carlos Rodriguez,Toros del Este,9,3,25
+2026-11-20,851429,665734,Angel Felipe,Toros del Este,2,0,29
+2026-11-20,851429,682551,Ronaldo Alesandro,Toros del Este,3,1,28
+2026-11-20,851429,685377,Misael Tamarez,Toros del Este,3,0,26
+2026-11-20,851429,646081,Rodrigo Benoit,Toros del Este,3,0,32
+2026-11-20,851429,845212,Luis Rodriguez,Toros del Este,3,1,25
+2026-11-20,851429,570488,Phillips Valdez,Toros del Este,4,2,35
+2026-11-21,851502,641632,Conner Greene,Leones del Escogido,7,4,31
+2026-11-21,851502,701856,Patrick Halligan,Leones del Escogido,5,0,27
+2026-11-21,851502,656008,Aneurys Zabala,Leones del Escogido,3,1,29
+2026-11-21,851502,692285,Luis Guerrero,Leones del Escogido,2,0,26
+2026-11-21,851502,660431,Hector Perez,Leones del Escogido,4,0,30
+2026-11-21,851502,691869,Brian McKenna,Leones del Escogido,3,1,34
+2026-11-21,851502,503449,Wily Peralta,Gigantes del Cibao,15,0,37
+2026-11-21,851502,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-11-21,851502,668869,Tyler Thomas,Gigantes del Cibao,2,0,30
+2026-11-21,851502,666802,Joel Cesar,Gigantes del Cibao,1,0,30
+2026-11-21,851502,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-21,851502,683014,Richard Guasch,Gigantes del Cibao,1,1,28
+2026-11-21,851502,672442,Yovanny Cruz,Gigantes del Cibao,2,1,27
+2026-11-21,851458,605156,Aaron Brooks,Toros del Este,2,1,36
+2026-11-21,851458,594056,Reymin Guduan,Toros del Este,1,0,34
+2026-11-21,851458,676515,Cam Robinson,Toros del Este,3,0,27
+2026-11-21,851458,685377,Misael Tamarez,Toros del Este,3,0,26
+2026-11-21,851458,642758,Domingo Acevedo,Toros del Este,4,1,32
+2026-11-21,851458,666007,Deyni Olivero,Toros del Este,5,5,28
+2026-11-21,851458,665878,Janser Lara,Toros del Este,3,0,30
+2026-11-21,851458,570488,Phillips Valdez,Toros del Este,3,0,35
+2026-11-21,851458,656061,Albert Abreu,Tigres del Licey,15,0,31
+2026-11-21,851458,661383,Oliver Ortega,Tigres del Licey,2,1,30
+2026-11-21,851458,695003,Randel Clemente,Tigres del Licey,1,0,25
+2026-11-21,851458,529017,Alexander Cornielle,Tigres del Licey,3,0,25
+2026-11-21,851458,650668,Humberto Mejía,Tigres del Licey,3,0,29
+2026-11-21,851458,688548,Nico Tellache,Tigres del Licey,3,0,28
+2026-11-21,851524,643494,A.J. Puckett,Aguilas Cibaenas,2,0,31
+2026-11-21,851524,650893,Génesis Cabrera,Aguilas Cibaenas,3,0,30
+2026-11-21,851524,674245,Jhordany Mezquita,Aguilas Cibaenas,6,2,28
+2026-11-21,851524,672767,Deury Carrasco,Aguilas Cibaenas,3,0,27
+2026-11-21,851524,699214,Leandro Lopez,Aguilas Cibaenas,4,1,24
+2026-11-21,851524,642546,Jonathan Hernández,Aguilas Cibaenas,3,0,30
+2026-11-21,851524,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-11-21,851524,642376,Jefry Yan,Estrellas Orientales,3,0,30
+2026-11-21,851524,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-11-21,851524,664573,Oddy Nunez,Estrellas Orientales,1,0,29
+2026-11-21,851524,545333,Trevor Bauer,Estrellas Orientales,17,0,35
+2026-11-21,851524,472610,Luis García,Estrellas Orientales,3,1,39
+2026-11-22,851549,669854,Ronel Blanco,Gigantes del Cibao,15,4,33
+2026-11-22,851549,650654,Cristopher Molina,Gigantes del Cibao,6,0,29
+2026-11-22,851549,668869,Tyler Thomas,Gigantes del Cibao,3,0,30
+2026-11-22,851549,666768,Anderson Pilar,Gigantes del Cibao,3,0,28
+2026-11-22,851549,678576,Wilkin Ramos,Aguilas Cibaenas,5,0,26
+2026-11-22,851549,678975,Nathanael Heredia,Aguilas Cibaenas,0,0,26
+2026-11-22,851549,669993,Raul Brito,Aguilas Cibaenas,3,0,29
+2026-11-22,851549,677667,Luis Pena,Aguilas Cibaenas,9,0,28
+2026-11-22,851549,664590,Jorge Tavarez,Aguilas Cibaenas,7,4,31
+2026-11-22,851549,642546,Jonathan Hernández,Aguilas Cibaenas,3,1,30
+2026-11-22,851549,677614,Sadrac Franco,Aguilas Cibaenas,0,3,26
+2026-11-22,851523,665734,Angel Felipe,Toros del Este,5,0,29
+2026-11-22,851523,594056,Reymin Guduan,Toros del Este,1,1,34
+2026-11-22,851523,607219,Sal Romano,Toros del Este,3,0,33
+2026-11-22,851523,592361,Evan Grills,Toros del Este,4,5,34
+2026-11-22,851523,646081,Rodrigo Benoit,Toros del Este,2,0,32
+2026-11-22,851523,642759,Julian Fernández,Toros del Este,3,0,31
+2026-11-22,851523,670990,Yohan Ramírez,Toros del Este,3,0,31
+2026-11-22,851523,672710,Roansy Contreras,Toros del Este,3,1,27
+2026-11-22,851523,666619,Gregory Santos,Estrellas Orientales,3,0,27
+2026-11-22,851523,702352,Spencer Bivens,Estrellas Orientales,15,2,32
+2026-11-22,851523,691032,Luis Moreno,Estrellas Orientales,6,1,27
+2026-11-22,851523,678868,Eddy Yean,Estrellas Orientales,3,0,25
+2026-11-22,851451,517008,Alex Colomé,Leones del Escogido,1,0,37
+2026-11-22,851451,675502,Kelly Austin,Leones del Escogido,2,0,25
+2026-11-22,851451,665625,Elvis Peguero,Leones del Escogido,1,0,29
+2026-11-22,851451,691322,Hansel Marcelino,Leones del Escogido,4,0,24
+2026-11-22,851451,668665,Stephen Nogosek,Leones del Escogido,14,2,31
+2026-11-22,851451,804577,Reid VanScoter,Leones del Escogido,1,0,28
+2026-11-22,851451,660822,Robinson Martínez,Leones del Escogido,2,0,28
+2026-11-22,851451,691548,Rolddy Muñoz,Leones del Escogido,3,0,26
+2026-11-22,851451,593833,Wander Suero,Tigres del Licey,3,1,35
+2026-11-22,851451,683522,Michael Arias,Tigres del Licey,1,0,25
+2026-11-22,851451,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-11-22,851451,650496,J.C. Mejía,Tigres del Licey,6,0,30
+2026-11-22,851451,671305,Michel Otañez,Tigres del Licey,2,0,29
+2026-11-22,851451,661563,Luis Gil,Tigres del Licey,15,1,28
+2026-11-22,851553,694372,Adam Seminaris,Gigantes del Cibao,8,2,28
+2026-11-22,851553,693713,Emiliano Teodo,Gigantes del Cibao,0,1,25
+2026-11-22,851553,660600,Enoli Paredes,Gigantes del Cibao,1,0,31
+2026-11-22,851553,641703,Brent Honeywell,Gigantes del Cibao,4,3,31
+2026-11-22,851553,695001,Alimber Santa,Gigantes del Cibao,0,3,23
+2026-11-22,851553,666802,Joel Cesar,Gigantes del Cibao,2,1,30
+2026-11-22,851553,594029,Bryan Rodriguez,Gigantes del Cibao,3,1,35
+2026-11-22,851553,666720,Yerry Rodríguez,Gigantes del Cibao,1,0,29
+2026-11-22,851553,691436,Alberto Pacheco,Gigantes del Cibao,3,0,24
+2026-11-22,851553,605301,Williams Jerez,Gigantes del Cibao,3,0,34
+2026-11-22,851553,625510,Erick Mejia,Aguilas Cibaenas,3,0,32
+2026-11-22,851553,668766,Dylan File,Aguilas Cibaenas,6,4,30
+2026-11-22,851553,643494,A.J. Puckett,Aguilas Cibaenas,2,2,31
+2026-11-22,851553,642520,Gerson Garabito,Aguilas Cibaenas,6,1,31
+2026-11-22,851553,672767,Deury Carrasco,Aguilas Cibaenas,3,0,27
+2026-11-22,851553,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-11-22,851553,679885,Justin Martinez,Aguilas Cibaenas,3,0,25
+2026-11-22,851553,658551,Junior Fernández,Aguilas Cibaenas,1,3,29
+2026-11-24,851426,665733,Antonio Santos,Gigantes del Cibao,12,3,30
+2026-11-24,851426,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-11-24,851426,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-24,851426,666768,Anderson Pilar,Gigantes del Cibao,2,1,28
+2026-11-24,851426,666720,Yerry Rodríguez,Gigantes del Cibao,3,0,29
+2026-11-24,851426,683014,Richard Guasch,Gigantes del Cibao,3,0,28
+2026-11-24,851426,666745,Jhony Brito,Toros del Este,9,2,28
+2026-11-24,851426,665734,Angel Felipe,Toros del Este,1,0,29
+2026-11-24,851426,682274,Yaramil Hiraldo,Toros del Este,3,0,30
+2026-11-24,851426,676515,Cam Robinson,Toros del Este,2,1,27
+2026-11-24,851426,642759,Julian Fernández,Toros del Este,3,0,31
+2026-11-24,851426,665878,Janser Lara,Toros del Este,3,0,30
+2026-11-24,851426,670990,Yohan Ramírez,Toros del Este,3,0,31
+2026-11-24,851426,570488,Phillips Valdez,Toros del Este,3,0,35
+2026-11-24,851552,605795,Angel Sánchez,Leones del Escogido,10,1,37
+2026-11-24,851552,663989,Nick Vespi,Leones del Escogido,2,0,31
+2026-11-24,851552,665789,Kenny Hernandez,Leones del Escogido,5,0,28
+2026-11-24,851552,701856,Patrick Halligan,Leones del Escogido,3,0,27
+2026-11-24,851552,656008,Aneurys Zabala,Leones del Escogido,3,0,29
+2026-11-24,851552,691548,Rolddy Muñoz,Leones del Escogido,1,2,26
+2026-11-24,851552,669993,Raul Brito,Aguilas Cibaenas,3,0,29
+2026-11-24,851552,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-11-24,851552,699214,Leandro Lopez,Aguilas Cibaenas,6,0,24
+2026-11-24,851552,681190,Randy Vásquez,Aguilas Cibaenas,15,1,28
+2026-11-24,851450,642376,Jefry Yan,Estrellas Orientales,2,0,30
+2026-11-24,851450,700370,Felipe De La Cruz,Estrellas Orientales,1,0,25
+2026-11-24,851450,622256,Patrick Weigel,Estrellas Orientales,2,1,32
+2026-11-24,851450,642601,Oscar De La Cruz,Estrellas Orientales,10,2,31
+2026-11-24,851450,664573,Oddy Nunez,Estrellas Orientales,3,0,29
+2026-11-24,851450,501697,Jhan Mariñez,Estrellas Orientales,3,0,38
+2026-11-24,851450,472610,Luis García,Estrellas Orientales,3,0,39
+2026-11-24,851450,678868,Eddy Yean,Estrellas Orientales,3,1,25
+2026-11-24,851450,628709,Ofreidy Gómez,Tigres del Licey,1,0,31
+2026-11-24,851450,593833,Wander Suero,Tigres del Licey,2,3,35
+2026-11-24,851450,683522,Michael Arias,Tigres del Licey,2,0,25
+2026-11-24,851450,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-11-24,851450,845219,Koh Nakagawa,Tigres del Licey,1,0,27
+2026-11-24,851450,679922,Carlos Duran,Tigres del Licey,2,0,25
+2026-11-24,851450,605182,Mike Clevinger,Tigres del Licey,13,2,35
+2026-11-24,851450,672841,Carlos Vargas,Tigres del Licey,3,1,27
+2026-11-25,851501,703655,Dan Kubiuk,Toros del Este,3,0,31
+2026-11-25,851501,692230,Carlos Rodriguez,Toros del Este,9,2,25
+2026-11-25,851501,665734,Angel Felipe,Toros del Este,3,0,29
+2026-11-25,851501,682551,Ronaldo Alesandro,Toros del Este,2,0,28
+2026-11-25,851501,607219,Sal Romano,Toros del Este,1,0,33
+2026-11-25,851501,570488,Phillips Valdez,Toros del Este,6,0,35
+2026-11-25,851501,689703,Quinton Martinez,Gigantes del Cibao,10,1,27
+2026-11-25,851501,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-11-25,851501,660600,Enoli Paredes,Gigantes del Cibao,2,0,31
+2026-11-25,851501,699044,Miguel Ullola,Gigantes del Cibao,3,0,24
+2026-11-25,851501,695001,Alimber Santa,Gigantes del Cibao,1,0,23
+2026-11-25,851501,668869,Tyler Thomas,Gigantes del Cibao,2,0,30
+2026-11-25,851501,666802,Joel Cesar,Gigantes del Cibao,1,0,30
+2026-11-25,851501,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-25,851501,605301,Williams Jerez,Gigantes del Cibao,2,0,34
+2026-11-25,851482,625510,Erick Mejia,Aguilas Cibaenas,4,0,32
+2026-11-25,851482,687074,Tyler Owens,Aguilas Cibaenas,3,0,25
+2026-11-25,851482,650893,Génesis Cabrera,Aguilas Cibaenas,3,0,30
+2026-11-25,851482,674245,Jhordany Mezquita,Aguilas Cibaenas,9,0,28
+2026-11-25,851482,669993,Raul Brito,Aguilas Cibaenas,2,0,29
+2026-11-25,851482,672767,Deury Carrasco,Aguilas Cibaenas,3,1,27
+2026-11-25,851482,642546,Jonathan Hernández,Aguilas Cibaenas,3,1,30
+2026-11-25,851482,675502,Kelly Austin,Leones del Escogido,2,1,25
+2026-11-25,851482,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-11-25,851482,804577,Reid VanScoter,Leones del Escogido,2,2,28
+2026-11-25,851482,692285,Luis Guerrero,Leones del Escogido,0,0,26
+2026-11-25,851482,666659,Sauryn Lao,Leones del Escogido,14,4,27
+2026-11-25,851482,660431,Hector Perez,Leones del Escogido,3,0,30
+2026-11-25,851482,800723,Trevin Michael,Leones del Escogido,3,2,29
+2026-11-25,851522,628709,Ofreidy Gómez,Tigres del Licey,2,0,31
+2026-11-25,851522,694057,Yordanny Monegro,Tigres del Licey,2,4,24
+2026-11-25,851522,680970,Andrew Pérez,Tigres del Licey,1,2,29
+2026-11-25,851522,845219,Koh Nakagawa,Tigres del Licey,4,1,27
+2026-11-25,851522,671305,Michel Otañez,Tigres del Licey,3,0,29
+2026-11-25,851522,650668,Humberto Mejía,Tigres del Licey,6,1,29
+2026-11-25,851522,688548,Nico Tellache,Tigres del Licey,2,2,28
+2026-11-25,851522,658431,Adonis Medina,Tigres del Licey,4,4,29
+2026-11-25,851522,601980,Geronimo Franzua,Estrellas Orientales,2,2,33
+2026-11-25,851522,627893,Carlos Belen,Estrellas Orientales,3,0,30
+2026-11-25,851522,544836,Enny Romero,Estrellas Orientales,15,0,35
+2026-11-25,851522,593619,Domingo Tapia,Estrellas Orientales,3,1,35
+2026-11-25,851522,800292,Melkis Hernández,Estrellas Orientales,3,0,21
+2026-11-25,851522,681744,Junior Santos,Estrellas Orientales,1,0,25
+2026-11-27,851521,703655,Dan Kubiuk,Toros del Este,2,0,31
+2026-11-27,851521,665734,Angel Felipe,Toros del Este,1,0,29
+2026-11-27,851521,642759,Julian Fernández,Toros del Este,3,0,31
+2026-11-27,851521,642758,Domingo Acevedo,Toros del Este,4,0,32
+2026-11-27,851521,682607,Antonio Jimenez,Toros del Este,2,0,25
+2026-11-27,851521,656647,Taylor Lehman,Toros del Este,3,0,30
+2026-11-27,851521,672710,Roansy Contreras,Toros del Este,11,1,27
+2026-11-27,851521,570488,Phillips Valdez,Toros del Este,1,3,35
+2026-11-27,851521,700370,Felipe De La Cruz,Estrellas Orientales,3,0,25
+2026-11-27,851521,622256,Patrick Weigel,Estrellas Orientales,2,1,32
+2026-11-27,851521,664573,Oddy Nunez,Estrellas Orientales,1,0,29
+2026-11-27,851521,660781,Domingo Robles,Estrellas Orientales,9,3,28
+2026-11-27,851521,691032,Luis Moreno,Estrellas Orientales,6,3,27
+2026-11-27,851521,501697,Jhan Mariñez,Estrellas Orientales,3,1,38
+2026-11-27,851521,678868,Eddy Yean,Estrellas Orientales,3,3,25
+2026-11-27,851551,665789,Kenny Hernandez,Leones del Escogido,3,0,28
+2026-11-27,851551,691322,Hansel Marcelino,Leones del Escogido,3,0,24
+2026-11-27,851551,668826,A.J. Candelario,Leones del Escogido,9,3,28
+2026-11-27,851551,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-11-27,851551,656008,Aneurys Zabala,Leones del Escogido,3,0,29
+2026-11-27,851551,660822,Robinson Martínez,Leones del Escogido,3,1,28
+2026-11-27,851551,691548,Rolddy Muñoz,Leones del Escogido,3,0,26
+2026-11-27,851551,606160,Rafael Montero,Aguilas Cibaenas,2,1,36
+2026-11-27,851551,678576,Wilkin Ramos,Aguilas Cibaenas,3,0,26
+2026-11-27,851551,643494,A.J. Puckett,Aguilas Cibaenas,3,0,31
+2026-11-27,851551,642520,Gerson Garabito,Aguilas Cibaenas,3,2,31
+2026-11-27,851551,593574,Luis González,Aguilas Cibaenas,0,2,34
+2026-11-27,851551,650893,Génesis Cabrera,Aguilas Cibaenas,3,1,30
+2026-11-27,851551,672767,Deury Carrasco,Aguilas Cibaenas,4,1,27
+2026-11-27,851551,641540,Dane Dunning,Aguilas Cibaenas,6,0,31
+2026-11-27,851551,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-11-27,851449,571057,Frank Garces,Gigantes del Cibao,3,0,36
+2026-11-27,851449,693713,Emiliano Teodo,Gigantes del Cibao,3,0,25
+2026-11-27,851449,660600,Enoli Paredes,Gigantes del Cibao,3,0,31
+2026-11-27,851449,650654,Cristopher Molina,Gigantes del Cibao,6,1,29
+2026-11-27,851449,594029,Bryan Rodriguez,Gigantes del Cibao,7,2,35
+2026-11-27,851449,666720,Yerry Rodríguez,Gigantes del Cibao,2,3,29
+2026-11-27,851449,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-11-27,851449,666818,Luis Frías,Tigres del Licey,3,1,28
+2026-11-27,851449,661269,Vladimir Gutierrez,Tigres del Licey,15,0,31
+2026-11-27,851449,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-11-27,851449,679922,Carlos Duran,Tigres del Licey,3,0,25
+2026-11-28,851481,625510,Erick Mejia,Aguilas Cibaenas,3,0,32
+2026-11-28,851481,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-11-28,851481,699214,Leandro Lopez,Aguilas Cibaenas,6,0,24
+2026-11-28,851481,672851,Joan Adon,Aguilas Cibaenas,15,2,28
+2026-11-28,851481,663989,Nick Vespi,Leones del Escogido,2,0,31
+2026-11-28,851481,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-11-28,851481,665625,Elvis Peguero,Leones del Escogido,3,0,29
+2026-11-28,851481,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-11-28,851481,668665,Stephen Nogosek,Leones del Escogido,10,3,31
+2026-11-28,851481,701856,Patrick Halligan,Leones del Escogido,2,1,27
+2026-11-28,851481,660431,Hector Perez,Leones del Escogido,3,0,30
+2026-11-28,851481,675195,Juan Mercedes,Leones del Escogido,1,0,26
+2026-11-28,851500,656061,Albert Abreu,Tigres del Licey,18,3,31
+2026-11-28,851500,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-11-28,851500,672841,Carlos Vargas,Tigres del Licey,3,3,27
+2026-11-28,851500,503449,Wily Peralta,Gigantes del Cibao,15,1,37
+2026-11-28,851500,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-11-28,851500,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-11-28,851500,666768,Anderson Pilar,Gigantes del Cibao,3,0,28
+2026-11-28,851500,683014,Richard Guasch,Gigantes del Cibao,3,0,28
+2026-11-28,851424,682825,Luis Mey,Estrellas Orientales,3,0,25
+2026-11-28,851424,642376,Jefry Yan,Estrellas Orientales,3,0,30
+2026-11-28,851424,627893,Carlos Belen,Estrellas Orientales,2,0,30
+2026-11-28,851424,666619,Gregory Santos,Estrellas Orientales,2,0,27
+2026-11-28,851424,696064,Geison Urbaez,Estrellas Orientales,8,0,26
+2026-11-28,851424,664573,Oddy Nunez,Estrellas Orientales,4,0,29
+2026-11-28,851424,682645,Jerming Rosario,Estrellas Orientales,1,1,24
+2026-11-28,851424,692404,Darlin Saladin,Estrellas Orientales,1,2,23
+2026-11-28,851424,703655,Dan Kubiuk,Toros del Este,2,0,31
+2026-11-28,851424,665734,Angel Felipe,Toros del Este,2,0,29
+2026-11-28,851424,605156,Aaron Brooks,Toros del Este,10,2,36
+2026-11-28,851424,682274,Yaramil Hiraldo,Toros del Este,3,0,30
+2026-11-28,851424,607219,Sal Romano,Toros del Este,1,0,33
+2026-11-28,851424,682489,Joe Record,Toros del Este,3,0,31
+2026-11-28,851424,656647,Taylor Lehman,Toros del Este,2,0,30
+2026-11-28,851424,670990,Yohan Ramírez,Toros del Este,3,0,31
+2026-11-28,851424,570488,Phillips Valdez,Toros del Este,1,0,35
+2026-11-29,851550,682551,Ronaldo Alesandro,Toros del Este,1,0,28
+2026-11-29,851550,685377,Misael Tamarez,Toros del Este,3,0,26
+2026-11-29,851550,592361,Evan Grills,Toros del Este,6,1,34
+2026-11-29,851550,666007,Deyni Olivero,Toros del Este,5,2,28
+2026-11-29,851550,665878,Janser Lara,Toros del Este,3,0,30
+2026-11-29,851550,656647,Taylor Lehman,Toros del Este,2,0,30
+2026-11-29,851550,570488,Phillips Valdez,Toros del Este,4,0,35
+2026-11-29,851550,687074,Tyler Owens,Aguilas Cibaenas,3,0,25
+2026-11-29,851550,669993,Raul Brito,Aguilas Cibaenas,3,0,29
+2026-11-29,851550,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-11-29,851550,677667,Luis Pena,Aguilas Cibaenas,15,0,28
+2026-11-29,851550,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-11-29,851520,665733,Antonio Santos,Gigantes del Cibao,13,3,30
+2026-11-29,851520,570663,Hansel Robles,Gigantes del Cibao,1,2,36
+2026-11-29,851520,660600,Enoli Paredes,Gigantes del Cibao,1,0,31
+2026-11-29,851520,641703,Brent Honeywell,Gigantes del Cibao,0,3,31
+2026-11-29,851520,695001,Alimber Santa,Gigantes del Cibao,3,0,23
+2026-11-29,851520,668869,Tyler Thomas,Gigantes del Cibao,2,0,30
+2026-11-29,851520,593144,Richard Rodríguez,Gigantes del Cibao,3,0,36
+2026-11-29,851520,683014,Richard Guasch,Gigantes del Cibao,0,3,28
+2026-11-29,851520,605301,Williams Jerez,Gigantes del Cibao,1,0,34
+2026-11-29,851520,642376,Jefry Yan,Estrellas Orientales,3,0,30
+2026-11-29,851520,702352,Spencer Bivens,Estrellas Orientales,8,5,32
+2026-11-29,851520,700370,Felipe De La Cruz,Estrellas Orientales,1,0,25
+2026-11-29,851520,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-11-29,851520,683988,Railin Perez,Estrellas Orientales,3,0,25
+2026-11-29,851520,674384,Eduarniel Núñez,Estrellas Orientales,3,0,27
+2026-11-29,851520,472610,Luis García,Estrellas Orientales,3,1,39
+2026-11-29,851520,678868,Eddy Yean,Estrellas Orientales,3,0,25
+2026-11-29,851480,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-11-29,851480,683522,Michael Arias,Tigres del Licey,1,1,25
+2026-11-29,851480,680970,Andrew Pérez,Tigres del Licey,1,0,29
+2026-11-29,851480,671305,Michel Otañez,Tigres del Licey,3,1,29
+2026-11-29,851480,605182,Mike Clevinger,Tigres del Licey,14,2,35
+2026-11-29,851480,688548,Nico Tellache,Tigres del Licey,2,0,28
+2026-11-29,851480,691322,Hansel Marcelino,Leones del Escogido,6,0,24
+2026-11-29,851480,660822,Robinson Martínez,Leones del Escogido,5,0,28
+2026-11-29,851480,691869,Brian McKenna,Leones del Escogido,3,0,34
+2026-11-29,851480,692437,Winston Santos,Leones del Escogido,12,1,24
+2026-11-29,851480,691548,Rolddy Muñoz,Leones del Escogido,1,3,26
+2026-12-01,851544,689703,Quinton Martinez,Gigantes del Cibao,5,6,27
+2026-12-01,851544,699044,Miguel Ullola,Gigantes del Cibao,3,0,24
+2026-12-01,851544,650654,Cristopher Molina,Gigantes del Cibao,7,0,29
+2026-12-01,851544,668869,Tyler Thomas,Gigantes del Cibao,3,1,30
+2026-12-01,851544,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-12-01,851544,666768,Anderson Pilar,Gigantes del Cibao,3,0,28
+2026-12-01,851544,672442,Yovanny Cruz,Gigantes del Cibao,3,0,27
+2026-12-01,851544,625510,Erick Mejia,Aguilas Cibaenas,4,3,32
+2026-12-01,851544,678975,Nathanael Heredia,Aguilas Cibaenas,3,0,26
+2026-12-01,851544,674245,Jhordany Mezquita,Aguilas Cibaenas,4,2,28
+2026-12-01,851544,669993,Raul Brito,Aguilas Cibaenas,4,0,29
+2026-12-01,851544,672767,Deury Carrasco,Aguilas Cibaenas,2,0,27
+2026-12-01,851544,622503,Nabil Crismatt,Aguilas Cibaenas,2,1,31
+2026-12-01,851544,608167,Jonathan Aro,Aguilas Cibaenas,2,1,36
+2026-12-01,851544,699214,Leandro Lopez,Aguilas Cibaenas,3,0,24
+2026-12-01,851544,642546,Jonathan Hernández,Aguilas Cibaenas,2,0,30
+2026-12-01,851544,658551,Junior Fernández,Aguilas Cibaenas,1,2,29
+2026-12-01,851425,602993,Eduardo Rivera,Leones del Escogido,1,3,34
+2026-12-01,851425,605795,Angel Sánchez,Leones del Escogido,3,0,37
+2026-12-01,851425,663989,Nick Vespi,Leones del Escogido,3,0,31
+2026-12-01,851425,691172,Yosver Zulueta,Leones del Escogido,3,1,28
+2026-12-01,851425,606424,Jarlín García,Leones del Escogido,1,0,33
+2026-12-01,851425,660431,Hector Perez,Leones del Escogido,5,4,30
+2026-12-01,851425,691869,Brian McKenna,Leones del Escogido,3,0,34
+2026-12-01,851425,675195,Juan Mercedes,Leones del Escogido,5,0,26
+2026-12-01,851425,703655,Dan Kubiuk,Toros del Este,3,0,31
+2026-12-01,851425,665734,Angel Felipe,Toros del Este,2,0,29
+2026-12-01,851425,607219,Sal Romano,Toros del Este,3,0,33
+2026-12-01,851425,676515,Cam Robinson,Toros del Este,2,0,27
+2026-12-01,851425,681808,Chris Vallimont,Toros del Este,9,0,29
+2026-12-01,851425,685377,Misael Tamarez,Toros del Este,3,0,26
+2026-12-01,851425,682607,Antonio Jimenez,Toros del Este,0,1,25
+2026-12-01,851425,663535,Juan Hillman,Toros del Este,4,0,29
+2026-12-01,851425,682489,Joe Record,Toros del Este,1,0,31
+2026-12-01,851448,627893,Carlos Belen,Estrellas Orientales,1,0,30
+2026-12-01,851448,666619,Gregory Santos,Estrellas Orientales,3,0,27
+2026-12-01,851448,664573,Oddy Nunez,Estrellas Orientales,3,0,29
+2026-12-01,851448,683988,Railin Perez,Estrellas Orientales,0,0,25
+2026-12-01,851448,545333,Trevor Bauer,Estrellas Orientales,17,1,35
+2026-12-01,851448,472610,Luis García,Estrellas Orientales,3,0,39
+2026-12-01,851448,628709,Ofreidy Gómez,Tigres del Licey,3,0,31
+2026-12-01,851448,666818,Luis Frías,Tigres del Licey,1,5,28
+2026-12-01,851448,682077,Gabe Mosser,Tigres del Licey,3,2,30
+2026-12-01,851448,600914,Ulises Joaquin,Tigres del Licey,6,0,34
+2026-12-01,851448,679922,Carlos Duran,Tigres del Licey,2,0,25
+2026-12-01,851448,673662,Robinson Ortiz,Tigres del Licey,2,0,26
+2026-12-01,851448,650668,Humberto Mejía,Tigres del Licey,7,0,29
+2026-12-01,851448,672841,Carlos Vargas,Tigres del Licey,3,0,27
+2026-12-02,851479,669854,Ronel Blanco,Gigantes del Cibao,7,6,33
+2026-12-02,851479,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-12-02,851479,660600,Enoli Paredes,Gigantes del Cibao,2,0,31
+2026-12-02,851479,641703,Brent Honeywell,Gigantes del Cibao,2,1,31
+2026-12-02,851479,695001,Alimber Santa,Gigantes del Cibao,3,0,23
+2026-12-02,851479,659275,Dinelson Lamet,Gigantes del Cibao,6,0,34
+2026-12-02,851479,605301,Williams Jerez,Gigantes del Cibao,1,0,34
+2026-12-02,851479,675502,Kelly Austin,Leones del Escogido,2,0,25
+2026-12-02,851479,593576,Héctor Neris,Leones del Escogido,2,1,37
+2026-12-02,851479,656008,Aneurys Zabala,Leones del Escogido,1,3,29
+2026-12-02,851479,666659,Sauryn Lao,Leones del Escogido,18,2,27
+2026-12-02,851479,660822,Robinson Martínez,Leones del Escogido,4,0,28
+2026-12-02,851545,682825,Luis Mey,Estrellas Orientales,2,1,25
+2026-12-02,851545,642376,Jefry Yan,Estrellas Orientales,1,1,30
+2026-12-02,851545,627893,Carlos Belen,Estrellas Orientales,1,0,30
+2026-12-02,851545,700370,Felipe De La Cruz,Estrellas Orientales,3,0,25
+2026-12-02,851545,642601,Oscar De La Cruz,Estrellas Orientales,10,2,31
+2026-12-02,851545,664573,Oddy Nunez,Estrellas Orientales,2,0,29
+2026-12-02,851545,800292,Melkis Hernández,Estrellas Orientales,3,0,21
+2026-12-02,851545,682645,Jerming Rosario,Estrellas Orientales,2,0,24
+2026-12-02,851545,687074,Tyler Owens,Aguilas Cibaenas,6,0,25
+2026-12-02,851545,643494,A.J. Puckett,Aguilas Cibaenas,4,0,31
+2026-12-02,851545,672767,Deury Carrasco,Aguilas Cibaenas,3,0,27
+2026-12-02,851545,608167,Jonathan Aro,Aguilas Cibaenas,3,1,36
+2026-12-02,851545,642546,Jonathan Hernández,Aguilas Cibaenas,3,0,30
+2026-12-02,851545,469134,Esmil Rogers,Aguilas Cibaenas,8,2,41
+2026-12-02,851428,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-12-02,851428,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-12-02,851428,845219,Koh Nakagawa,Tigres del Licey,3,0,27
+2026-12-02,851428,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-12-02,851428,658431,Adonis Medina,Tigres del Licey,15,1,29
+2026-12-02,851428,703655,Dan Kubiuk,Toros del Este,3,0,31
+2026-12-02,851428,665734,Angel Felipe,Toros del Este,1,0,29
+2026-12-02,851428,682489,Joe Record,Toros del Este,3,0,31
+2026-12-02,851428,672710,Roansy Contreras,Toros del Este,11,0,27
+2026-12-02,851428,570488,Phillips Valdez,Toros del Este,4,0,35
+2026-12-02,851428,656970,Devin Smeltzer,Toros del Este,5,2,31
+2026-12-03,851499,605156,Aaron Brooks,Toros del Este,8,4,36
+2026-12-03,851499,682274,Yaramil Hiraldo,Toros del Este,3,0,30
+2026-12-03,851499,607219,Sal Romano,Toros del Este,0,2,33
+2026-12-03,851499,676515,Cam Robinson,Toros del Este,2,2,27
+2026-12-03,851499,685377,Misael Tamarez,Toros del Este,1,0,26
+2026-12-03,851499,845212,Luis Rodriguez,Toros del Este,3,0,25
+2026-12-03,851499,682489,Joe Record,Toros del Este,1,3,31
+2026-12-03,851499,670990,Yohan Ramírez,Toros del Este,3,0,31
+2026-12-03,851499,642545,Jaime Barria,Toros del Este,4,0,30
+2026-12-03,851499,570488,Phillips Valdez,Toros del Este,0,0,35
+2026-12-03,851499,503449,Wily Peralta,Gigantes del Cibao,15,1,37
+2026-12-03,851499,699044,Miguel Ullola,Gigantes del Cibao,3,1,24
+2026-12-03,851499,668869,Tyler Thomas,Gigantes del Cibao,3,0,30
+2026-12-03,851499,684871,Enmanuel Mejia,Gigantes del Cibao,0,4,27
+2026-12-03,851499,666768,Anderson Pilar,Gigantes del Cibao,3,0,28
+2026-12-03,851499,683014,Richard Guasch,Gigantes del Cibao,0,3,28
+2026-12-03,851499,672442,Yovanny Cruz,Gigantes del Cibao,3,0,27
+2026-12-03,851531,517008,Alex Colomé,Leones del Escogido,3,0,37
+2026-12-03,851531,663989,Nick Vespi,Leones del Escogido,1,0,31
+2026-12-03,851531,665625,Elvis Peguero,Leones del Escogido,2,2,29
+2026-12-03,851531,668665,Stephen Nogosek,Leones del Escogido,9,3,31
+2026-12-03,851531,656008,Aneurys Zabala,Leones del Escogido,3,1,29
+2026-12-03,851531,691869,Brian McKenna,Leones del Escogido,3,0,34
+2026-12-03,851531,675195,Juan Mercedes,Leones del Escogido,3,0,26
+2026-12-03,851531,642376,Jefry Yan,Estrellas Orientales,2,1,30
+2026-12-03,851531,666619,Gregory Santos,Estrellas Orientales,3,0,27
+2026-12-03,851531,544836,Enny Romero,Estrellas Orientales,16,3,35
+2026-12-03,851531,681744,Junior Santos,Estrellas Orientales,1,0,25
+2026-12-03,851531,501697,Jhan Mariñez,Estrellas Orientales,2,0,38
+2026-12-03,851531,472610,Luis García,Estrellas Orientales,3,0,39
+2026-12-03,851447,643494,A.J. Puckett,Aguilas Cibaenas,3,0,31
+2026-12-03,851447,570810,Lisalverto Bonilla,Aguilas Cibaenas,3,0,36
+2026-12-03,851447,677667,Luis Pena,Aguilas Cibaenas,18,0,28
+2026-12-03,851447,699214,Leandro Lopez,Aguilas Cibaenas,3,0,24
+2026-12-03,851447,628709,Ofreidy Gómez,Tigres del Licey,3,0,31
+2026-12-03,851447,683522,Michael Arias,Tigres del Licey,3,0,25
+2026-12-03,851447,680970,Andrew Pérez,Tigres del Licey,1,0,29
+2026-12-03,851447,661269,Vladimir Gutierrez,Tigres del Licey,15,4,31
+2026-12-03,851447,679215,Estalin Ortiz,Tigres del Licey,1,0,28
+2026-12-03,851447,845219,Koh Nakagawa,Tigres del Licey,1,2,27
+2026-12-03,851447,529017,Alexander Cornielle,Tigres del Licey,3,1,25
+2026-12-05,874113,672767,Deury Carrasco,LIDOM All-Stars,1,3,27
+2026-12-05,874113,593576,Héctor Neris,LIDOM All-Stars,3,0,37
+2026-12-05,874113,683522,Michael Arias,LIDOM All-Stars,3,0,25
+2026-12-05,874113,680970,Andrew Pérez,LIDOM All-Stars,1,0,29
+2026-12-05,874113,682551,Ronaldo Alesandro,LIDOM All-Stars,3,0,28
+2026-12-05,874113,664573,Oddy Nunez,LIDOM All-Stars,2,0,29
+2026-12-05,874113,570488,Phillips Valdez,LIDOM All-Stars,6,0,35
+2026-12-05,874113,660822,Robinson Martínez,LIDOM All-Stars,2,0,28
+2026-12-05,874113,672442,Yovanny Cruz,LIDOM All-Stars,3,0,27
+2026-12-05,874113,691322,Hansel Marcelino,LIDOM All-Stars,3,0,24
+2026-12-05,874113,681938,Angel Reyes,LBPRC All-Stars,3,1,29
+2026-12-05,874113,664744,Jose Espada,LBPRC All-Stars,2,0,29
+2026-12-05,874113,687879,Luis Quiñones,LBPRC All-Stars,1,0,29
+2026-12-05,874113,678013,Lenny Torres Jr.,LBPRC All-Stars,2,1,26
+2026-12-05,874113,687817,Andrew Marrero,LBPRC All-Stars,3,0,26
+2026-12-05,874113,592254,José De León,LBPRC All-Stars,3,3,34
+2026-12-05,874113,703106,Ricardo Velez,LBPRC All-Stars,2,1,28
+2026-12-05,874113,676221,Jorge Benitez,LBPRC All-Stars,1,0,27
+2026-12-05,874113,605446,Dereck Rodríguez,LBPRC All-Stars,3,0,34
+2026-12-05,874113,502327,Héctor Santiago,LBPRC All-Stars,3,0,38
+2026-12-05,874113,676047,Osvaldo Berrios,LBPRC All-Stars,4,0,27
+2026-12-07,851498,665625,Elvis Peguero,Leones del Escogido,3,0,29
+2026-12-07,851498,691322,Hansel Marcelino,Leones del Escogido,3,0,24
+2026-12-07,851498,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-12-07,851498,691869,Brian McKenna,Leones del Escogido,3,0,34
+2026-12-07,851498,675195,Juan Mercedes,Leones del Escogido,3,0,26
+2026-12-07,851498,692437,Winston Santos,Leones del Escogido,12,0,24
+2026-12-07,851498,665733,Antonio Santos,Gigantes del Cibao,12,1,30
+2026-12-07,851498,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-12-07,851498,660600,Enoli Paredes,Gigantes del Cibao,1,0,31
+2026-12-07,851498,699044,Miguel Ullola,Gigantes del Cibao,3,0,24
+2026-12-07,851498,668869,Tyler Thomas,Gigantes del Cibao,0,2,30
+2026-12-07,851498,666802,Joel Cesar,Gigantes del Cibao,3,0,30
+2026-12-07,851498,659275,Dinelson Lamet,Gigantes del Cibao,2,1,34
+2026-12-07,851498,605301,Williams Jerez,Gigantes del Cibao,3,2,34
+2026-12-07,851530,625510,Erick Mejia,Aguilas Cibaenas,3,2,32
+2026-12-07,851530,650893,Génesis Cabrera,Aguilas Cibaenas,3,0,30
+2026-12-07,851530,669993,Raul Brito,Aguilas Cibaenas,4,0,29
+2026-12-07,851530,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
+2026-12-07,851530,641540,Dane Dunning,Aguilas Cibaenas,8,0,31
+2026-12-07,851530,699214,Leandro Lopez,Aguilas Cibaenas,3,0,24
+2026-12-07,851530,642546,Jonathan Hernández,Aguilas Cibaenas,3,0,30
+2026-12-07,851530,682825,Luis Mey,Estrellas Orientales,3,0,25
+2026-12-07,851530,627893,Carlos Belen,Estrellas Orientales,2,0,30
+2026-12-07,851530,666619,Gregory Santos,Estrellas Orientales,2,0,27
+2026-12-07,851530,702352,Spencer Bivens,Estrellas Orientales,10,2,32
+2026-12-07,851530,700370,Felipe De La Cruz,Estrellas Orientales,3,0,25
+2026-12-07,851530,664573,Oddy Nunez,Estrellas Orientales,3,2,29
+2026-12-07,851530,800292,Melkis Hernández,Estrellas Orientales,4,0,21
+2026-12-07,851530,472610,Luis García,Estrellas Orientales,0,3,39
+2026-12-07,851446,703655,Dan Kubiuk,Toros del Este,2,0,31
+2026-12-07,851446,665734,Angel Felipe,Toros del Este,1,1,29
+2026-12-07,851446,682274,Yaramil Hiraldo,Toros del Este,3,0,30
+2026-12-07,851446,681808,Chris Vallimont,Toros del Este,10,1,29
+2026-12-07,851446,685377,Misael Tamarez,Toros del Este,4,0,26
+2026-12-07,851446,665878,Janser Lara,Toros del Este,3,0,30
+2026-12-07,851446,663535,Juan Hillman,Toros del Este,1,0,29
+2026-12-07,851446,656061,Albert Abreu,Tigres del Licey,13,2,31
+2026-12-07,851446,593833,Wander Suero,Tigres del Licey,3,0,35
+2026-12-07,851446,680970,Andrew Pérez,Tigres del Licey,2,0,29
+2026-12-07,851446,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-12-07,851446,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-12-07,851446,672841,Carlos Vargas,Tigres del Licey,3,0,27
