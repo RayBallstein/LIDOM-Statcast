@@ -16,6 +16,13 @@ DATA = Path(__file__).parent / "data"
 HARD_HIT_MPH = 95           # Hard-Hit%: exit velo >= 95 mph
 SWEET_LO, SWEET_HI = 8, 32  # Sweet-Spot%: launch angle 8 to 32 degrees
 FASTBALL_CODES = {"FF", "SI", "FT", "FA"}
+PULL_DEG = 15               # PullAir%: spray angle beyond 15 degrees to the pull side
+AIR_BALLS = {"fly_ball", "line_drive", "popup"}
+HIT_TB = {"Single": 1, "Double": 2, "Triple": 3, "Home Run": 4}
+# plate appearances that are not official at-bats
+NON_AB = {"Walk", "Intent Walk", "Hit By Pitch", "Sac Fly", "Sac Fly Double Play",
+          "Sac Bunt", "Sac Bunt Double Play", "Catcher Interference",
+          "Batter Interference"}
 TOP_EVENTS = 100            # rows shown on single-event leaderboards
 
 # LIDOM logo, embedded so the app needs no extra files
@@ -23,11 +30,17 @@ LOGO_B64 = "iVBORw0KGgoAAAANSUhEUgAAAIAAAACgCAYAAADEkmT9AABcvklEQVR42u2dd5gkRfnH
 
 BALL_COLS = ["date", "game_pk", "batter_id", "player", "team", "pitcher_id",
              "pitcher", "pitcher_team", "result", "exit_velo",
-             "launch_angle", "distance", "age"]
+             "launch_angle", "distance", "age", "bat_side", "trajectory",
+             "spray_angle"]
 PITCH_COLS = ["date", "game_pk", "pitcher_id", "pitcher", "pitcher_team",
               "batter_id", "batter", "batter_team", "pitch_type", "pitch_name",
               "call", "velo", "spin", "swing", "whiff",
-              "batter_age", "pitcher_age", "zone", "out_zone"]
+              "batter_age", "pitcher_age", "zone", "out_zone", "vaa"]
+PA_COLS = ["date", "game_pk", "batter_id", "batter", "batter_team",
+           "pitcher_id", "pitcher", "pitcher_team", "event", "batter_age",
+           "pitcher_age"]
+PG_COLS = ["date", "game_pk", "pitcher_id", "pitcher", "pitcher_team", "outs",
+           "earned_runs", "pitcher_age"]
 
 
 def is_barrel(ev, la):
@@ -52,10 +65,13 @@ def read_csv(name, cols):
 
 bb, bb_found = read_csv("batted_balls.csv", BALL_COLS)
 pit, pit_found = read_csv("pitches.csv", PITCH_COLS)
+pa, pa_found = read_csv("plate_appearances.csv", PA_COLS)
+pg, pg_found = read_csv("pitcher_games.csv", PG_COLS)
 
-if not (bb_found and pit_found):
+if not (bb_found and pit_found and pa_found and pg_found):
     DATA_MSG = "No data found. Run build_data.py first."
-elif not (set(BALL_COLS) <= set(bb.columns) and set(PITCH_COLS) <= set(pit.columns)):
+elif not (set(BALL_COLS) <= set(bb.columns) and set(PITCH_COLS) <= set(pit.columns)
+          and set(PA_COLS) <= set(pa.columns) and set(PG_COLS) <= set(pg.columns)):
     DATA_MSG = "Data files are from an older version. Re-run build_data.py."
 else:
     DATA_MSG = ""
@@ -63,14 +79,20 @@ else:
 if DATA_MSG:
     bb = pd.DataFrame(columns=BALL_COLS)
     pit = pd.DataFrame(columns=PITCH_COLS)
+    pa = pd.DataFrame(columns=PA_COLS)
+    pg = pd.DataFrame(columns=PG_COLS)
 
-for c in ("exit_velo", "launch_angle", "distance", "age"):
+for c in ("exit_velo", "launch_angle", "distance", "age", "spray_angle"):
     bb[c] = pd.to_numeric(bb[c], errors="coerce")
+for c in ("batter_age", "pitcher_age"):
+    pa[c] = pd.to_numeric(pa[c], errors="coerce")
+for c in ("outs", "earned_runs", "pitcher_age"):
+    pg[c] = pd.to_numeric(pg[c], errors="coerce")
 for c in ("velo", "spin", "swing", "whiff", "batter_age", "pitcher_age"):
     pit[c] = pd.to_numeric(pit[c], errors="coerce")
 pit["swing"] = pit["swing"].fillna(0)
 pit["whiff"] = pit["whiff"].fillna(0)
-for c in ("zone", "out_zone"):
+for c in ("zone", "out_zone", "vaa"):
     pit[c] = pd.to_numeric(pit[c], errors="coerce")
 
 # Batted balls with both exit velo and launch angle, so every rate
@@ -79,6 +101,27 @@ bb = bb.dropna(subset=["exit_velo", "launch_angle"]).copy()
 bb["barrel"] = is_barrel(bb["exit_velo"], bb["launch_angle"]).astype(float)
 bb["hard_hit"] = (bb["exit_velo"] >= HARD_HIT_MPH).astype(float)
 bb["sweet"] = bb["launch_angle"].between(SWEET_LO, SWEET_HI).astype(float)
+
+# Pull-air: a fly ball, line drive or popup hit more than 15 degrees toward the
+# batter's pull side. Balls without a spray angle or batting side are left blank
+# (and left out of the PullAir% denominator).
+_air = bb["trajectory"].isin(AIR_BALLS)
+_air = _air.where(bb["trajectory"].notna(), bb["launch_angle"] >= 10)
+_pull_amt = np.where(bb["bat_side"] == "R", -bb["spray_angle"],
+                     np.where(bb["bat_side"] == "L", bb["spray_angle"], np.nan))
+bb["pull_air"] = np.where(np.isnan(_pull_amt), np.nan,
+                          ((_pull_amt > PULL_DEG) & _air).astype(float))
+
+# plate appearance flags (for the Standard boards)
+_ev = pa["event"]
+pa["h"] = _ev.isin(list(HIT_TB)).astype(int)
+pa["tb"] = _ev.map(HIT_TB).fillna(0)
+pa["hr"] = (_ev == "Home Run").astype(int)
+pa["bb"] = _ev.isin(["Walk", "Intent Walk"]).astype(int)
+pa["hbp"] = (_ev == "Hit By Pitch").astype(int)
+pa["k"] = _ev.isin(["Strikeout", "Strikeout Double Play"]).astype(int)
+pa["sf"] = _ev.isin(["Sac Fly", "Sac Fly Double Play"]).astype(int)
+pa["ab"] = (~_ev.isin(NON_AB)).astype(int)
 
 # pitcher age for the "batted balls allowed" boards (taken from the pitch data)
 _pitcher_age = (pit.dropna(subset=["pitcher_age"])
@@ -103,55 +146,60 @@ TEAMS = ["All teams"] + sorted(
 # ------------------------------------------------------------- leaderboards
 HIT_BOARDS = {
     "hardest": "Hardest Hit Balls",
-    "max_ev": "Max Exit Velocity",
     "longest_hr": "Longest Home Runs",
-    "avg_ev": "Average Exit Velocity",
-    "ev90": "EV90",
-    "whiff": "Whiff%",
-    "chase": "Chase%",
-    "hard_hit": "Hard-Hit%",
-    "barrel": "Barrel%",
-    "avg_la": "Average Launch Angle",
-    "sweet": "Sweet-Spot%",
+    "standard": "Standard",
+    "statcast": "Statcast",
+    "discipline": "Plate Discipline",
 }
 PIT_BOARDS = {
     "fast_pitches": "Fastest Pitches",
-    "max_velo": "Max Pitch Velocity",
-    "avg_velo": "Average Pitch Velocity",
-    "whiff": "Whiff%",
-    "chase": "Chase%",
-    "hard_hit": "Hard-Hit%",
-    "avg_ev": "Average Exit Velocity",
-    "barrel": "Barrel%",
-    "max_spin": "Max Fastball Spin",
-    "avg_spin": "Average Fastball Spin",
+    "standard": "Standard",
+    "statcast": "Statcast",
+    "discipline": "Plate Discipline",
+    "specs": "Pitch Specs",
 }
-LOWER_IS_BETTER = {"hard_hit", "avg_ev", "barrel"}  # pitching boards (allowed)
 
-HIT_SORT = {
-    "max_ev": "Max EV", "avg_ev": "Avg EV", "ev90": "EV90",
-    "hard_hit": "Hard-Hit%", "barrel": "Barrel%", "avg_la": "Avg LA",
-    "sweet": "Sweet-Spot%",
+# Stat columns shown on each multi-stat board (identity columns come first),
+# used for the "Sort by" menu.
+STAT_COLS = {
+    ("hit", "standard"): ["PA", "HR", "BB%", "K%", "ISO", "AVG", "OBP", "SLG", "OPS"],
+    ("hit", "statcast"): ["BBE", "Max EV", "Avg EV", "EV90", "Hard-Hit%", "Barrel%",
+                          "Avg LA", "Sweet-Spot%", "PullAir%"],
+    ("hit", "discipline"): ["Swings", "Whiff%", "Z-Swing%", "Z-Contact%", "Chase%",
+                            "O-Contact%", "Swing%", "K-BB%"],
+    ("pit", "standard"): ["IP", "PA", "ERA", "BB%", "K%", "K-BB%", "ISO", "AVG", "OPS"],
+    ("pit", "statcast"): ["Max EV", "Avg EV", "EV90", "Hard-Hit%", "Barrel%", "Avg LA",
+                          "Sweet-Spot%", "PullAir%"],
+    ("pit", "discipline"): ["Pitches", "Whiff%", "Z-Swing%", "Z-Contact%", "Chase%",
+                            "O-Contact%", "Swing%", "SwStr%", "Ball%"],
+    ("pit", "specs"): ["Max Pitch Velocity", "Average Pitch Velocity",
+                       "Max Fastball Spin", "Average Fastball Spin", "Fastball VAA"],
 }
-PIT_BBE_SORT = {"hard_hit": "Hard-Hit%", "avg_ev": "Avg EV", "barrel": "Barrel%"}
+# default (sort column, sort direction) when a board is opened
+DEFAULT_SORT = {
+    ("hit", "standard"): ("OPS", "desc"),
+    ("hit", "statcast"): ("Avg EV", "desc"),
+    ("hit", "discipline"): ("Whiff%", "desc"),
+    ("pit", "standard"): ("ERA", "asc"),
+    ("pit", "statcast"): ("Avg EV", "asc"),     # batted balls allowed: lower is better
+    ("pit", "discipline"): ("Whiff%", "desc"),
+    ("pit", "specs"): ("Max Pitch Velocity", "desc"),
+}
+MULTI_HIT = ["standard", "statcast", "discipline"]
+MULTI_PIT = ["standard", "statcast", "discipline", "specs"]
 
 # (label, max, default) for the minimum-sample slider; None = no slider
 MIN_CTL = {
     ("hit", "hardest"): None, ("hit", "longest_hr"): None,
-    ("hit", "whiff"): ("Minimum swings", 300, 30),
-    ("hit", "chase"): ("Minimum pitches outside the zone", 500, 50),
+    ("hit", "standard"): ("Minimum plate appearances", 300, 25),
+    ("hit", "statcast"): ("Minimum batted balls (BBE)", 100, 15),
+    ("hit", "discipline"): ("Minimum swings", 300, 30),
     ("pit", "fast_pitches"): None,
-    ("pit", "max_velo"): ("Minimum pitches", 500, 50),
-    ("pit", "avg_velo"): ("Minimum pitches", 500, 50),
-    ("pit", "whiff"): ("Minimum swings against", 300, 30),
-    ("pit", "chase"): ("Minimum pitches outside the zone", 500, 50),
-    ("pit", "hard_hit"): ("Minimum batted balls allowed", 100, 15),
-    ("pit", "avg_ev"): ("Minimum batted balls allowed", 100, 15),
-    ("pit", "barrel"): ("Minimum batted balls allowed", 100, 15),
-    ("pit", "max_spin"): ("Minimum fastballs", 300, 25),
-    ("pit", "avg_spin"): ("Minimum fastballs", 300, 25),
+    ("pit", "standard"): ("Minimum batters faced", 300, 25),
+    ("pit", "statcast"): ("Minimum batted balls allowed", 100, 15),
+    ("pit", "discipline"): ("Minimum pitches", 1500, 100),
+    ("pit", "specs"): ("Minimum pitches", 1500, 50),
 }
-HIT_BBE_CTL = ("Minimum batted balls (BBE)", 100, 15)
 
 
 def mode_or_first(s):
@@ -165,6 +213,101 @@ def add_rank(df):
         df["Age"] = pd.to_numeric(df["Age"], errors="coerce").round().astype("Int64")
     df.insert(0, "Rank", np.arange(1, len(df) + 1))
     return df
+
+
+def pct(num, den):
+    return (num / den.where(den > 0)) * 100
+
+
+def standard_stats(g):
+    """Rate stats from summed plate appearance flags (g has PA, AB, H, TB, ...)."""
+    out = pd.DataFrame(index=g.index)
+    out["PA"] = g["pa"]
+    out["HR"] = g["hr"]
+    out["BB%"] = pct(g["bb"], g["pa"])
+    out["K%"] = pct(g["k"], g["pa"])
+    out["K-BB%"] = out["K%"] - out["BB%"]
+    avg = g["h"] / g["ab"].where(g["ab"] > 0)
+    slg = g["tb"] / g["ab"].where(g["ab"] > 0)
+    obp_den = (g["ab"] + g["bb"] + g["hbp"] + g["sf"]).where(lambda s: s > 0)
+    obp = (g["h"] + g["bb"] + g["hbp"]) / obp_den
+    out["AVG"], out["SLG"], out["OBP"] = avg, slg, obp
+    out["ISO"] = slg - avg
+    out["OPS"] = obp + slg
+    return out
+
+
+def discipline_stats(p, pitch_col):
+    """Plate discipline table grouped by player id (batter_id or pitcher_id)."""
+    d = pd.DataFrame({
+        "id": p[pitch_col],
+        "swing": p["swing"], "whiff": p["whiff"],
+        "z": (p["out_zone"] == 0).astype(int), "o": (p["out_zone"] == 1).astype(int),
+        "ball": p["call"].fillna("").str.startswith(("Ball", "Automatic Ball")).astype(int),
+    })
+    d["z_swing"] = d["z"] * d["swing"]
+    d["z_miss"] = d["z"] * d["whiff"]
+    d["o_swing"] = d["o"] * d["swing"]
+    d["o_miss"] = d["o"] * d["whiff"]
+    g = d.groupby("id").sum()
+    g["pitches"] = d.groupby("id").size()
+    out = pd.DataFrame(index=g.index)
+    out["Swings"] = g["swing"]
+    out["Pitches"] = g["pitches"]
+    out["Whiff%"] = pct(g["whiff"], g["swing"])
+    out["Z-Swing%"] = pct(g["z_swing"], g["z"])
+    out["Z-Contact%"] = pct(g["z_swing"] - g["z_miss"], g["z_swing"])
+    out["Chase%"] = pct(g["o_swing"], g["o"])
+    out["O-Contact%"] = pct(g["o_swing"] - g["o_miss"], g["o_swing"])
+    out["Swing%"] = pct(g["swing"], g["pitches"])
+    out["SwStr%"] = pct(g["whiff"], g["pitches"])
+    out["Ball%"] = pct(g["ball"], g["pitches"])
+    return out
+
+
+def statcast_stats(balls, id_col):
+    g = balls.groupby(id_col).agg(
+        BBE=("exit_velo", "size"),
+        MaxEV=("exit_velo", "max"),
+        AvgEV=("exit_velo", "mean"),
+        EV90=("exit_velo", lambda s: s.quantile(0.9)),
+        AvgLA=("launch_angle", "mean"),
+        HardHit=("hard_hit", "mean"),
+        Barrel=("barrel", "mean"),
+        Sweet=("sweet", "mean"),
+        PullAir=("pull_air", "mean"),
+    )
+    g[["HardHit", "Barrel", "Sweet", "PullAir"]] *= 100
+    g.columns = ["BBE", "Max EV", "Avg EV", "EV90", "Avg LA", "Hard-Hit%",
+                 "Barrel%", "Sweet-Spot%", "PullAir%"]
+    return g
+
+
+def round_table(df):
+    """One decimal for most stats, three for batting averages, none for counts."""
+    three = {"ISO", "AVG", "OBP", "SLG", "OPS"}
+    zero = {"Rank", "Age", "PA", "HR", "Swings", "Pitches", "BBE",
+            "Max Fastball Spin", "Average Fastball Spin"}
+    for c in df.columns:
+        if c in three:
+            df[c] = df[c].round(3)
+        elif c in ("ERA", "Fastball VAA"):
+            df[c] = df[c].round(2)
+        elif c in zero:
+            continue
+        elif pd.api.types.is_float_dtype(df[c]):
+            df[c] = df[c].round(1)
+    if "Max Fastball Spin" in df.columns:
+        for c in ("Max Fastball Spin", "Average Fastball Spin"):
+            df[c] = df[c].round(0)
+    return df
+
+
+def sort_table(out, side, board, col, asc):
+    """Sort a multi-stat table by the chosen column (falls back to the board default)."""
+    if col not in STAT_COLS[(side, board)]:
+        col = DEFAULT_SORT[(side, board)][0]
+    return out.sort_values(col, ascending=asc, na_position="last")
 
 
 def grid_view(df):
@@ -190,6 +333,11 @@ app_ui = ui.page_sidebar(
             value=(AGE_MIN, AGE_MAX), step=1, sep="",
         ),
         ui.output_ui("min_ctl"),
+        ui.panel_conditional(
+            "(input.side == 'hit' && ['standard','statcast','discipline'].includes(input.hit_board))"
+            " || (input.side == 'pit' && ['standard','statcast','discipline','specs'].includes(input.pit_board))",
+            ui.input_select("sort_by", "Sort by", ["OPS"]),
+        ),
         ui.input_radio_buttons(
             "order", "Sort order",
             {"desc": "Highest first", "asc": "Lowest first"},
@@ -231,8 +379,11 @@ app_ui = ui.page_sidebar(
 - **Sweet-Spot%**: share of BBE with a launch angle between {SWEET_LO} and {SWEET_HI} degrees.
 - **Whiff%**: swings and misses divided by swings. Swings include whiffs, foul balls and balls in play.
 - **Chase%**: swings at pitches outside the strike zone divided by all pitches outside the zone (intentional balls and pitchouts are excluded). For pitchers it is the chase rate they induce, so higher is better for them.
-- **Pitching Hard-Hit%, Barrel% and Average Exit Velocity** are for batted balls allowed. Lower is better, so they default to lowest first.
-- **Fastball spin** uses four-seam, sinker, two-seam and unclassified fastballs, in rpm.
+- **Standard**: PA = plate appearances; BB% and K% are shares of PA (intentional walks count as walks); AVG, OBP, SLG, OPS and ISO (SLG minus AVG) use the usual formulas. For pitchers these are what they allow. IP and ERA come from each game's pitching line (IP is shown as 5.1 for five and one third innings), and ERA counts earned runs as reported in the game data.
+- **PullAir%**: share of batted balls that were a fly ball, line drive or popup hit more than 15 degrees toward the batter's pull side. It is our own definition, calculated from the spray coordinates in the feed, and only counts batted balls that have them.
+- **Z-Swing% / Z-Contact%**: swings at pitches in the strike zone divided by pitches in the zone, and contact made on those swings divided by swings. **O-Contact%** is contact made on swings at pitches outside the zone. **Swing%** is swings divided by all pitches, **SwStr%** is swings and misses divided by all pitches, and **Ball%** is called balls divided by all pitches. **K-BB%** is K% minus BB%.
+- **Pitching Statcast** (Max EV through PullAir%) is for batted balls allowed. For Pitching Standard ERA and Statcast, lower is better, so those boards open sorted lowest first. Use **Sort by** and **Sort order** to change that.
+- **Fastball spin** uses four-seam, sinker, two-seam and unclassified fastballs, in rpm. **Fastball VAA** is the average vertical approach angle of those fastballs in degrees, calculated from the pitch trajectory in the feed. It is negative, and a value closer to zero means a flatter approach.
 - **Age** is each player's age as of the last data update. The **Age range** filter applies to the hitter on hitting boards and the pitcher on pitching boards. Players with no age data only appear when the full range is selected.
 - Tracking coverage can vary by stadium, and early-season samples are small.
             """
@@ -246,10 +397,13 @@ app_ui = ui.page_sidebar(
 def server(input, output, session):
 
     @reactive.effect
-    def _default_order():
-        if input.side() == "pit":
-            lower = input.pit_board() in LOWER_IS_BETTER
-            ui.update_radio_buttons("order", selected="asc" if lower else "desc")
+    def _board_defaults():
+        side = input.side()
+        board = input.hit_board() if side == "hit" else input.pit_board()
+        if (side, board) in DEFAULT_SORT:
+            col, direction = DEFAULT_SORT[(side, board)]
+            ui.update_select("sort_by", choices=STAT_COLS[(side, board)], selected=col)
+            ui.update_radio_buttons("order", selected=direction)
         else:
             ui.update_radio_buttons("order", selected="desc")
 
@@ -258,8 +412,6 @@ def server(input, output, session):
         side = input.side()
         board = input.hit_board() if side == "hit" else input.pit_board()
         cfg = MIN_CTL.get((side, board))
-        if side == "hit" and (side, board) not in MIN_CTL:
-            cfg = HIT_BBE_CTL
         if cfg is None:
             return ui.TagList()
         label, top, default = cfg
@@ -309,59 +461,51 @@ def server(input, output, session):
             return add_rank(out.round(1))
 
         min_n = input.min_n()
+        sort_col = input.sort_by()
 
-        if board == "whiff":
-            p = pit if team == "All teams" else pit[pit["batter_team"] == team]
-            p = age_filter(p, "batter_age")
-            out = p.groupby("batter_id").agg(
-                Player=("batter", "first"),
-                Age=("batter_age", "first"),
+        # who is who (name, age, team) for the batters in the current filters
+        q = pa if team == "All teams" else pa[pa["batter_team"] == team]
+        q = age_filter(q, "batter_age")
+
+        if board == "standard":
+            g = q.groupby("batter_id").agg(
+                Player=("batter", "first"), Age=("batter_age", "first"),
                 Team=("batter_team", mode_or_first),
-                Swings=("swing", "sum"),
-                Whiffs=("whiff", "sum"),
-            ).reset_index(drop=True)
-            out = out[out["Swings"] >= min_n].copy()
-            out["Whiff%"] = out["Whiffs"] / out["Swings"] * 100
-            out = out.sort_values("Whiff%", ascending=asc)
-            return add_rank(out.round(1))
+                pa=("event", "size"), ab=("ab", "sum"), h=("h", "sum"),
+                tb=("tb", "sum"), hr=("hr", "sum"), bb=("bb", "sum"),
+                hbp=("hbp", "sum"), k=("k", "sum"), sf=("sf", "sum"),
+            )
+            g = g[g["pa"] >= min_n]
+            out = pd.concat([g[["Player", "Age", "Team"]], standard_stats(g)], axis=1)
+            out = out[["Player", "Age", "Team"] + STAT_COLS[("hit", "standard")]]
+            out = sort_table(out, "hit", "standard", sort_col, asc)
+            return add_rank(round_table(out.reset_index(drop=True)))
 
-        if board == "chase":
-            p = pit if team == "All teams" else pit[pit["batter_team"] == team]
-            p = age_filter(p, "batter_age")
-            p = p[p["out_zone"] == 1]
-            out = p.groupby("batter_id").agg(
-                Player=("batter", "first"),
-                Age=("batter_age", "first"),
-                Team=("batter_team", mode_or_first),
-                OutZone=("swing", "size"),
-                Chases=("swing", "sum"),
-            ).reset_index(drop=True)
-            out = out[out["OutZone"] >= min_n].copy()
-            out["Chase%"] = out["Chases"] / out["OutZone"] * 100
-            out = out.rename(columns={"OutZone": "Pitches Outside Zone"})
-            out = out.sort_values("Chase%", ascending=asc)
-            return add_rank(out.round(1))
+        if board == "statcast":
+            g = statcast_stats(balls, "batter_id")
+            names = balls.groupby("batter_id").agg(
+                Player=("player", "first"), Age=("age", "first"),
+                Team=("team", mode_or_first))
+            g = g[g["BBE"] >= min_n]
+            out = names.join(g, how="inner")
+            out = out[["Player", "Age", "Team"] + STAT_COLS[("hit", "statcast")]]
+            out = sort_table(out, "hit", "statcast", sort_col, asc)
+            return add_rank(round_table(out.reset_index(drop=True)))
 
-        out = balls.groupby("batter_id").agg(
-            Player=("player", "first"),
-            Age=("age", "first"),
-            Team=("team", mode_or_first),
-            BBE=("exit_velo", "size"),
-            MaxEV=("exit_velo", "max"),
-            AvgEV=("exit_velo", "mean"),
-            EV90=("exit_velo", lambda s: s.quantile(0.9)),
-            AvgLA=("launch_angle", "mean"),
-            HardHit=("hard_hit", "mean"),
-            Barrel=("barrel", "mean"),
-            Sweet=("sweet", "mean"),
-        ).reset_index(drop=True)
-        for c in ("HardHit", "Barrel", "Sweet"):
-            out[c] = out[c] * 100
-        out = out[out["BBE"] >= min_n]
-        out.columns = ["Player", "Age", "Team", "BBE", "Max EV", "Avg EV", "EV90",
-                       "Avg LA", "Hard-Hit%", "Barrel%", "Sweet-Spot%"]
-        out = out.sort_values(HIT_SORT[board], ascending=asc)
-        return add_rank(out.round(1))
+        # plate discipline
+        p = pit if team == "All teams" else pit[pit["batter_team"] == team]
+        p = age_filter(p, "batter_age")
+        d = discipline_stats(p, "batter_id")
+        names = p.groupby("batter_id").agg(
+            Player=("batter", "first"), Age=("batter_age", "first"),
+            Team=("batter_team", mode_or_first))
+        pak = q.groupby("batter_id").agg(k=("k", "sum"), bb=("bb", "sum"), pa=("event", "size"))
+        d["K-BB%"] = pct(pak["k"] - pak["bb"], pak["pa"]).reindex(d.index)
+        d = d[d["Swings"] >= min_n]
+        out = names.join(d, how="inner")
+        out = out[["Player", "Age", "Team"] + STAT_COLS[("hit", "discipline")]]
+        out = sort_table(out, "hit", "discipline", sort_col, asc)
+        return add_rank(round_table(out.reset_index(drop=True)))
 
     # -------- pitching
     @reactive.calc
@@ -375,95 +519,84 @@ def server(input, output, session):
         p = pit if team == "All teams" else pit[pit["pitcher_team"] == team]
         p = age_filter(p, "pitcher_age")
 
-        if board in ("fast_pitches", "max_velo", "avg_velo"):
+        if board == "fast_pitches":
             pv = p.dropna(subset=["velo"])
-
-            if board == "fast_pitches":
-                out = pv.sort_values("velo", ascending=asc).head(TOP_EVENTS)
-                out = out[["pitcher", "pitcher_age", "pitcher_team", "velo",
-                           "pitch_name", "spin", "batter", "date"]].copy()
-                out.columns = ["Pitcher", "Age", "Team", "Velo", "Pitch Type",
-                               "Spin", "Batter", "Date"]
-                return add_rank(out.round(1))
-
-            out = pv.groupby("pitcher_id").agg(
-                Pitcher=("pitcher", "first"),
-                Age=("pitcher_age", "first"),
-                Team=("pitcher_team", mode_or_first),
-                Pitches=("velo", "size"),
-                MaxVelo=("velo", "max"),
-                AvgVelo=("velo", "mean"),
-            ).reset_index(drop=True)
-            out = out[out["Pitches"] >= input.min_n()]
-            out.columns = ["Pitcher", "Age", "Team", "Pitches", "Max Velo", "Avg Velo"]
-            col = "Max Velo" if board == "max_velo" else "Avg Velo"
-            out = out.sort_values(col, ascending=asc)
+            out = pv.sort_values("velo", ascending=asc).head(TOP_EVENTS)
+            out = out[["pitcher", "pitcher_age", "pitcher_team", "velo",
+                       "pitch_name", "spin", "batter", "date"]].copy()
+            out.columns = ["Pitcher", "Age", "Team", "Velo", "Pitch Type",
+                           "Spin", "Batter", "Date"]
             return add_rank(out.round(1))
 
         min_n = input.min_n()
+        sort_col = input.sort_by()
 
-        if board == "whiff":
-            out = p.groupby("pitcher_id").agg(
-                Pitcher=("pitcher", "first"),
-                Age=("pitcher_age", "first"),
+        q = pa if team == "All teams" else pa[pa["pitcher_team"] == team]
+        q = age_filter(q, "pitcher_age")
+
+        if board == "standard":
+            g = q.groupby("pitcher_id").agg(
+                Pitcher=("pitcher", "first"), Age=("pitcher_age", "first"),
                 Team=("pitcher_team", mode_or_first),
-                Swings=("swing", "sum"),
-                Whiffs=("whiff", "sum"),
-            ).reset_index(drop=True)
-            out = out[out["Swings"] >= min_n].copy()
-            out["Whiff%"] = out["Whiffs"] / out["Swings"] * 100
-            out = out.sort_values("Whiff%", ascending=asc)
-            return add_rank(out.round(1))
+                pa=("event", "size"), ab=("ab", "sum"), h=("h", "sum"),
+                tb=("tb", "sum"), hr=("hr", "sum"), bb=("bb", "sum"),
+                hbp=("hbp", "sum"), k=("k", "sum"), sf=("sf", "sum"),
+            )
+            g = g[g["pa"] >= min_n]
+            stats = standard_stats(g)
+            # innings pitched and ERA come from the game-by-game pitching lines
+            lines = pg if team == "All teams" else pg[pg["pitcher_team"] == team]
+            lines = age_filter(lines, "pitcher_age")
+            tot = lines.groupby("pitcher_id")[["outs", "earned_runs"]].sum()
+            stats["IP"] = (tot["outs"] // 3 + (tot["outs"] % 3) / 10).reindex(stats.index)
+            stats["ERA"] = (tot["earned_runs"] * 27 / tot["outs"].where(tot["outs"] > 0)).reindex(stats.index)
+            out = pd.concat([g[["Pitcher", "Age", "Team"]], stats], axis=1)
+            out = out[["Pitcher", "Age", "Team"] + STAT_COLS[("pit", "standard")]]
+            out = sort_table(out, "pit", "standard", sort_col, asc)
+            return add_rank(round_table(out.reset_index(drop=True)))
 
-        if board == "chase":
-            z = p[p["out_zone"] == 1]
-            out = z.groupby("pitcher_id").agg(
-                Pitcher=("pitcher", "first"),
-                Age=("pitcher_age", "first"),
-                Team=("pitcher_team", mode_or_first),
-                OutZone=("swing", "size"),
-                Chases=("swing", "sum"),
-            ).reset_index(drop=True)
-            out = out[out["OutZone"] >= min_n].copy()
-            out["Chase%"] = out["Chases"] / out["OutZone"] * 100
-            out = out.rename(columns={"OutZone": "Pitches Outside Zone"})
-            out = out.sort_values("Chase%", ascending=asc)
-            return add_rank(out.round(1))
+        if board == "statcast":
+            balls = bb if team == "All teams" else bb[bb["pitcher_team"] == team]
+            balls = age_filter(balls, "pitcher_age")
+            g = statcast_stats(balls, "pitcher_id")
+            names = balls.groupby("pitcher_id").agg(
+                Pitcher=("pitcher", "first"), Age=("pitcher_age", "first"),
+                Team=("pitcher_team", mode_or_first))
+            g = g[g["BBE"] >= min_n]
+            out = names.join(g, how="inner")
+            out = out[["Pitcher", "Age", "Team"] + STAT_COLS[("pit", "statcast")]]
+            out = sort_table(out, "pit", "statcast", sort_col, asc)
+            return add_rank(round_table(out.reset_index(drop=True)))
 
-        if board in ("max_spin", "avg_spin"):
-            fb = p[p["pitch_type"].isin(FASTBALL_CODES)].dropna(subset=["spin"])
-            out = fb.groupby("pitcher_id").agg(
-                Pitcher=("pitcher", "first"),
-                Age=("pitcher_age", "first"),
-                Team=("pitcher_team", mode_or_first),
-                Fastballs=("spin", "size"),
-                MaxSpin=("spin", "max"),
-                AvgSpin=("spin", "mean"),
-            ).reset_index(drop=True)
-            out = out[out["Fastballs"] >= min_n]
-            out.columns = ["Pitcher", "Age", "Team", "Fastballs", "Max Spin", "Avg Spin"]
-            col = "Max Spin" if board == "max_spin" else "Avg Spin"
-            out = out.sort_values(col, ascending=asc)
-            return add_rank(out.round(0))
+        names = p.groupby("pitcher_id").agg(
+            Pitcher=("pitcher", "first"), Age=("pitcher_age", "first"),
+            Team=("pitcher_team", mode_or_first))
 
-        # hard_hit, avg_ev, barrel: batted balls allowed
-        balls = bb if team == "All teams" else bb[bb["pitcher_team"] == team]
-        balls = age_filter(balls, "pitcher_age")
-        out = balls.groupby("pitcher_id").agg(
-            Pitcher=("pitcher", "first"),
-            Age=("pitcher_age", "first"),
-            Team=("pitcher_team", mode_or_first),
-            BBE=("exit_velo", "size"),
-            AvgEV=("exit_velo", "mean"),
-            HardHit=("hard_hit", "mean"),
-            Barrel=("barrel", "mean"),
-        ).reset_index(drop=True)
-        for c in ("HardHit", "Barrel"):
-            out[c] = out[c] * 100
-        out = out[out["BBE"] >= min_n]
-        out.columns = ["Pitcher", "Age", "Team", "BBE", "Avg EV", "Hard-Hit%", "Barrel%"]
-        out = out.sort_values(PIT_BBE_SORT[board], ascending=asc)
-        return add_rank(out.round(1))
+        if board == "discipline":
+            d = discipline_stats(p, "pitcher_id")
+            d = d[d["Pitches"] >= min_n]
+            out = names.join(d, how="inner")
+            out = out[["Pitcher", "Age", "Team"] + STAT_COLS[("pit", "discipline")]]
+            out = sort_table(out, "pit", "discipline", sort_col, asc)
+            return add_rank(round_table(out.reset_index(drop=True)))
+
+        # pitch specs
+        pv = p.dropna(subset=["velo"])
+        fb = p[p["pitch_type"].isin(FASTBALL_CODES)]
+        s = pv.groupby("pitcher_id").agg(
+            Pitches=("velo", "size"),
+            **{"Max Pitch Velocity": ("velo", "max"),
+               "Average Pitch Velocity": ("velo", "mean")})
+        f = fb.dropna(subset=["spin"]).groupby("pitcher_id").agg(
+            **{"Max Fastball Spin": ("spin", "max"),
+               "Average Fastball Spin": ("spin", "mean")})
+        v = fb.dropna(subset=["vaa"]).groupby("pitcher_id").agg(
+            **{"Fastball VAA": ("vaa", "mean")})
+        s = s[s["Pitches"] >= min_n].drop(columns="Pitches")
+        out = names.join(s, how="inner").join(f).join(v)
+        out = out[["Pitcher", "Age", "Team"] + STAT_COLS[("pit", "specs")]]
+        out = sort_table(out, "pit", "specs", sort_col, asc)
+        return add_rank(round_table(out.reset_index(drop=True)))
 
     # -------- headings and tables
     def heading(name):
