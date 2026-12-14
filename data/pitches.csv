@@ -37978,3 +37978,882 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,batter_id,batter,batter_team,pitch_
 2026-12-12,851420,472610,Luis García,Estrellas Orientales,688005,Francisco Urbaez,Toros del Este,SI,Sinker,Ball,96.6,2535.0,0,0,13.0,1.0,-6.17,29,39
 2026-12-12,851420,472610,Luis García,Estrellas Orientales,688005,Francisco Urbaez,Toros del Este,SI,Sinker,Swinging Strike,96.3,2522.0,1,1,7.0,0.0,-6.34,29,39
 2026-12-12,851420,472610,Luis García,Estrellas Orientales,688005,Francisco Urbaez,Toros del Este,SL,Slider,Swinging Strike,83.4,2617.0,1,1,8.0,0.0,-7.76,29,39
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,SI,Sinker,Foul Bunt,90.9,2661.0,1,0,6.0,0.0,-5.17,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,FF,Four-Seam Fastball,Foul,91.4,2832.0,1,0,2.0,0.0,-4.12,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,CU,Curveball,Ball,78.7,3236.0,0,0,14.0,1.0,-12.64,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,CH,Changeup,Swinging Strike,85.5,2115.0,1,1,7.0,0.0,-7.89,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,FF,Four-Seam Fastball,Ball,91.4,2856.0,0,0,11.0,1.0,-3.62,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,CU,Curveball,Swinging Strike,79.4,3164.0,1,1,14.0,1.0,-9.92,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SL,Slider,"In play, out(s)",80.0,3197.0,1,0,14.0,1.0,-8.73,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,CU,Curveball,Called Strike,79.5,3180.0,0,0,6.0,0.0,-8.11,36,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,CU,Curveball,Ball,79.6,3128.0,0,0,14.0,1.0,-8.05,36,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,CU,Curveball,Ball,78.6,3135.0,0,0,14.0,1.0,-10.85,36,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,FF,Four-Seam Fastball,"In play, out(s)",92.7,2846.0,1,0,2.0,0.0,-4.09,36,35
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,SI,Sinker,Ball,90.7,2156.0,0,0,11.0,1.0,-3.88,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,SI,Sinker,Ball,90.4,2234.0,0,0,11.0,1.0,-5.26,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,SI,Sinker,Called Strike,90.6,2264.0,0,0,6.0,0.0,-5.39,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,CH,Changeup,Ball,78.5,1758.0,0,0,11.0,1.0,-5.41,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,SI,Sinker,"In play, out(s)",89.3,2197.0,1,0,5.0,0.0,-5.99,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,666801,Rodolfo Castro,Estrellas Orientales,SI,Sinker,Ball,93.7,2261.0,0,0,11.0,1.0,-3.84,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,666801,Rodolfo Castro,Estrellas Orientales,SI,Sinker,Foul,92.6,2309.0,1,0,3.0,0.0,-4.57,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,666801,Rodolfo Castro,Estrellas Orientales,SL,Slider,Called Strike,81.5,1852.0,0,0,1.0,0.0,-6.87,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,666801,Rodolfo Castro,Estrellas Orientales,CH,Changeup,Foul,80.8,1700.0,1,0,2.0,0.0,-7.1,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,666801,Rodolfo Castro,Estrellas Orientales,FC,Cutter,"In play, no out",88.0,2070.0,1,0,2.0,0.0,-5.99,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,SI,Sinker,Called Strike,92.4,2234.0,0,0,5.0,0.0,-5.31,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,SI,Sinker,Ball,91.7,2316.0,0,0,11.0,1.0,-3.35,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,CH,Changeup,Swinging Strike,82.3,1758.0,1,1,8.0,0.0,-7.78,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,CH,Changeup,Ball,82.2,1817.0,0,0,14.0,1.0,-9.88,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,FF,Four-Seam Fastball,Foul,94.7,2264.0,1,0,12.0,1.0,-3.93,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,CH,Changeup,"In play, run(s)",83.5,1789.0,1,0,14.0,1.0,-8.33,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,SL,Slider,Ball,84.1,1967.0,0,0,11.0,1.0,-4.28,25,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,FC,Cutter,Ball,87.0,2026.0,0,0,13.0,1.0,-7.5,25,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,CH,Changeup,Swinging Strike,79.5,1704.0,1,1,5.0,0.0,-7.76,25,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,CH,Changeup,Ball,79.6,1740.0,0,0,11.0,1.0,-7.25,25,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,SI,Sinker,"In play, out(s)",89.8,2227.0,1,0,3.0,0.0,-4.81,25,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,SI,Sinker,Ball,90.8,2232.0,0,0,11.0,1.0,-5.27,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,CH,Changeup,Called Strike,80.7,1818.0,0,0,8.0,0.0,-8.39,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,SI,Sinker,Ball,90.3,2272.0,0,0,11.0,1.0,-3.07,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,SI,Sinker,Called Strike,91.2,2335.0,0,0,7.0,0.0,-6.36,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,CH,Changeup,Ball In Dirt,82.0,1848.0,0,0,14.0,1.0,-9.89,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,FF,Four-Seam Fastball,"In play, out(s)",90.8,2237.0,1,0,11.0,1.0,-4.33,32,30
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,SI,Sinker,Ball,90.9,2811.0,0,0,14.0,1.0,-5.28,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,SI,Sinker,"In play, run(s)",91.1,2744.0,1,0,11.0,1.0,-3.89,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,Called Strike,79.5,3080.0,0,0,3.0,0.0,-7.41,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,Ball,79.3,3072.0,0,0,14.0,1.0,-8.52,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,Ball,79.3,3006.0,0,0,14.0,1.0,-9.13,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,Called Strike,80.2,3010.0,0,0,3.0,0.0,-6.62,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,"In play, out(s)",80.5,3054.0,1,0,5.0,0.0,-7.7,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,FF,Four-Seam Fastball,Ball,92.9,2852.0,0,0,14.0,1.0,-5.99,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,FC,Cutter,"In play, out(s)",85.8,2993.0,1,0,2.0,0.0,-6.02,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,FF,Four-Seam Fastball,Ball,93.9,2743.0,0,0,14.0,1.0,-6.34,33,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,FC,Cutter,Swinging Strike,86.0,2925.0,1,1,14.0,1.0,-7.79,33,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,FF,Four-Seam Fastball,Called Strike,92.5,2819.0,0,0,5.0,0.0,-5.38,33,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,SL,Slider,Foul,82.2,3112.0,1,0,14.0,1.0,-7.79,33,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,CU,Curveball,Ball,80.0,3016.0,0,0,14.0,1.0,-13.08,33,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,CH,Changeup,Ball,86.6,1819.0,0,0,14.0,1.0,-9.1,33,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,FF,Four-Seam Fastball,"In play, out(s)",94.4,2746.0,1,0,12.0,1.0,-3.55,33,35
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,FF,Four-Seam Fastball,Ball,92.3,2326.0,0,0,9.0,0.0,-5.99,44,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,SI,Sinker,Ball,92.3,2246.0,0,0,11.0,1.0,-4.27,44,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,SI,Sinker,Called Strike,92.7,2280.0,0,0,1.0,0.0,-5.17,44,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,SI,Sinker,Foul,90.5,2255.0,1,0,5.0,0.0,-5.75,44,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,SI,Sinker,Foul,93.4,2300.0,1,0,11.0,1.0,-3.76,44,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,CH,Changeup,"In play, out(s)",83.3,1841.0,1,0,4.0,0.0,-6.39,44,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623507,Josh Lester,Estrellas Orientales,FC,Cutter,Swinging Strike,87.8,2055.0,1,1,9.0,0.0,-6.63,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623507,Josh Lester,Estrellas Orientales,CH,Changeup,Swinging Strike,81.7,1787.0,1,1,14.0,1.0,-8.55,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623507,Josh Lester,Estrellas Orientales,CH,Changeup,"In play, out(s)",84.0,1741.0,1,0,13.0,1.0,-7.44,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,694194,Miguel Bleis,Estrellas Orientales,SI,Sinker,"In play, out(s)",93.8,2315.0,1,0,12.0,1.0,-3.99,22,30
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,FF,Four-Seam Fastball,"In play, no out",92.9,2781.0,1,0,2.0,0.0,-4.41,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,679734,Julio Carreras,Gigantes del Cibao,SL,Slider,"In play, out(s)",85.5,2736.0,1,0,2.0,0.0,-6.0,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,FC,Cutter,Foul,88.6,2922.0,1,0,14.0,1.0,-5.82,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,CU,Curveball,"In play, out(s)",78.2,2996.0,1,0,5.0,0.0,-10.1,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SL,Slider,Foul,83.1,3278.0,1,0,6.0,0.0,-6.58,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,CU,Curveball,Ball In Dirt,81.8,3027.0,0,0,14.0,1.0,-11.43,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SL,Slider,Ball,84.5,1647.0,0,0,14.0,1.0,-8.29,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,FF,Four-Seam Fastball,Ball,96.1,2829.0,0,0,14.0,1.0,-4.87,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SL,Slider,Called Strike,82.8,3447.0,0,0,6.0,0.0,-7.21,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SL,Slider,Foul,83.5,3312.0,1,0,14.0,1.0,-8.21,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,FF,Four-Seam Fastball,Foul,95.5,2894.0,1,0,1.0,0.0,-3.67,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SL,Slider,"In play, out(s)",82.9,3355.0,1,0,14.0,1.0,-8.69,25,35
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,642751,Carlos Martínez,Estrellas Orientales,SI,Sinker,Called Strike,91.8,2387.0,0,0,12.0,1.0,-4.19,31,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,642751,Carlos Martínez,Estrellas Orientales,SI,Sinker,Called Strike,94.0,2383.0,0,0,9.0,0.0,-5.66,31,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,642751,Carlos Martínez,Estrellas Orientales,SI,Sinker,Ball,93.7,2359.0,0,0,11.0,1.0,-2.98,31,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,642751,Carlos Martínez,Estrellas Orientales,CH,Changeup,Ball,80.7,1752.0,0,0,11.0,1.0,-5.56,31,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,642751,Carlos Martínez,Estrellas Orientales,SI,Sinker,Swinging Strike,93.1,2408.0,1,1,5.0,0.0,-5.24,31,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,CH,Changeup,Called Strike,81.5,1811.0,0,0,1.0,0.0,-6.62,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,CH,Changeup,"In play, out(s)",78.6,1798.0,1,0,11.0,1.0,-6.34,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,666801,Rodolfo Castro,Estrellas Orientales,SL,Slider,"In play, no out",81.5,1899.0,1,0,6.0,0.0,-7.53,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,FF,Four-Seam Fastball,Foul,92.7,2366.0,1,0,2.0,0.0,-4.83,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,SI,Sinker,Foul,93.1,2296.0,1,0,5.0,0.0,-5.33,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,SI,Sinker,"In play, no out",93.0,2352.0,1,0,12.0,1.0,-4.13,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,SI,Sinker,Ball,93.2,2280.0,0,0,12.0,1.0,-4.65,25,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,SI,Sinker,Ball,93.1,2311.0,0,0,14.0,1.0,-5.45,25,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,SI,Sinker,Ball,93.1,2304.0,0,0,12.0,1.0,-4.44,25,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,SI,Sinker,Foul,90.2,2262.0,1,0,5.0,0.0,-5.71,25,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,SI,Sinker,Swinging Strike,90.7,2211.0,1,1,2.0,0.0,-4.39,25,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,SI,Sinker,Foul,90.7,2224.0,1,0,3.0,0.0,-4.82,25,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,CH,Changeup,"In play, out(s)",79.6,1576.0,1,0,11.0,1.0,-6.21,25,30
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,CU,Curveball,Ball,79.7,3236.0,0,0,12.0,1.0,-6.22,36,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,SL,Slider,Foul,79.9,3387.0,1,0,6.0,0.0,-7.38,36,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,SI,Sinker,Called Strike,92.8,2751.0,0,0,14.0,1.0,-5.87,36,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,CU,Curveball,Foul,81.2,3134.0,1,0,12.0,1.0,-7.62,36,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,SL,Slider,"In play, no out",81.7,3083.0,1,0,12.0,1.0,-7.4,36,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,CU,Curveball,Ball,77.7,3044.0,0,0,12.0,1.0,-8.74,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,CU,Curveball,"In play, no out",78.1,3081.0,1,0,4.0,0.0,-10.35,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,Called Strike,79.8,3256.0,0,0,5.0,0.0,-8.44,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,SL,Slider,Ball,82.0,3190.0,0,0,14.0,1.0,-7.86,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,FF,Four-Seam Fastball,Ball,93.9,2715.0,0,0,12.0,1.0,-3.09,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,FF,Four-Seam Fastball,Called Strike,93.5,2696.0,0,0,9.0,0.0,-5.25,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,Ball,80.5,3086.0,0,0,14.0,1.0,-11.25,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,FF,Four-Seam Fastball,"In play, out(s)",95.0,2746.0,1,0,12.0,1.0,-3.53,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,FF,Four-Seam Fastball,Called Strike,93.7,2828.0,0,0,3.0,0.0,-3.55,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,CU,Curveball,Foul,78.0,2957.0,1,0,9.0,0.0,-11.2,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,SI,Sinker,Ball,94.3,3015.0,0,0,14.0,1.0,-6.0,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,SL,Slider,Swinging Strike,82.3,3177.0,1,1,14.0,1.0,-8.97,23,35
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,SI,Sinker,Called Strike,93.5,2323.0,0,0,3.0,0.0,-5.03,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,SI,Sinker,"In play, out(s)",91.7,2301.0,1,0,11.0,1.0,-4.42,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,CH,Changeup,"In play, no out",83.0,1763.0,1,0,11.0,1.0,-7.25,44,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623507,Josh Lester,Estrellas Orientales,SI,Sinker,Swinging Strike,92.5,2263.0,1,1,2.0,0.0,-4.63,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,623507,Josh Lester,Estrellas Orientales,CH,Changeup,"In play, no out",81.8,1659.0,1,0,4.0,0.0,-7.32,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,694194,Miguel Bleis,Estrellas Orientales,SI,Sinker,Foul,94.1,2347.0,1,0,2.0,0.0,-4.32,22,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,694194,Miguel Bleis,Estrellas Orientales,FF,Four-Seam Fastball,Called Strike,93.6,2319.0,0,0,9.0,0.0,-6.03,22,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,694194,Miguel Bleis,Estrellas Orientales,CH,Changeup,Swinging Strike,81.9,1650.0,1,1,13.0,1.0,-8.69,22,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,642751,Carlos Martínez,Estrellas Orientales,SI,Sinker,Called Strike,94.4,2392.0,0,0,6.0,0.0,-5.56,31,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,642751,Carlos Martínez,Estrellas Orientales,SI,Sinker,"In play, run(s)",93.9,2294.0,1,0,5.0,0.0,-5.95,31,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,CH,Changeup,"In play, run(s)",83.2,1636.0,1,0,1.0,0.0,-6.44,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,666801,Rodolfo Castro,Estrellas Orientales,SI,Sinker,Foul,91.2,2257.0,1,0,6.0,0.0,-5.51,27,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,666801,Rodolfo Castro,Estrellas Orientales,SI,Sinker,"In play, out(s)",90.2,2164.0,1,0,1.0,0.0,-5.39,27,30
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,FF,Four-Seam Fastball,Called Strike,91.1,2731.0,0,0,5.0,0.0,-5.56,33,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,FC,Cutter,Ball,86.2,2886.0,0,0,14.0,1.0,-8.99,33,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,FF,Four-Seam Fastball,Called Strike,92.7,2692.0,0,0,9.0,0.0,-5.58,33,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,CH,Changeup,Foul,86.1,1730.0,1,0,5.0,0.0,-6.38,33,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,CU,Curveball,"In play, no out",78.7,3178.0,1,0,6.0,0.0,-10.33,33,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,CU,Curveball,Called Strike,77.3,2792.0,0,0,2.0,0.0,-9.67,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,CH,Changeup,Ball,84.5,1909.0,0,0,11.0,1.0,-6.36,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,CH,Changeup,Foul Bunt,84.9,1761.0,1,0,9.0,0.0,-7.61,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,FF,Four-Seam Fastball,Called Strike,93.1,2805.0,0,0,8.0,0.0,-5.95,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,679734,Julio Carreras,Gigantes del Cibao,FC,Cutter,Called Strike,86.5,2935.0,0,0,2.0,0.0,-5.98,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,679734,Julio Carreras,Gigantes del Cibao,CU,Curveball,Ball In Dirt,78.9,2990.0,0,0,14.0,1.0,-12.52,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,679734,Julio Carreras,Gigantes del Cibao,FF,Four-Seam Fastball,Ball,92.4,2919.0,0,0,14.0,1.0,-6.24,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,679734,Julio Carreras,Gigantes del Cibao,CU,Curveball,Foul,80.8,3141.0,1,0,9.0,0.0,-8.13,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,679734,Julio Carreras,Gigantes del Cibao,SL,Slider,Ball,83.5,3341.0,0,0,14.0,1.0,-10.23,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,679734,Julio Carreras,Gigantes del Cibao,FF,Four-Seam Fastball,"In play, out(s)",94.4,2856.0,1,0,11.0,1.0,-3.74,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,CU,Curveball,Ball,77.9,2977.0,0,0,11.0,1.0,-8.24,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,CU,Curveball,Ball,80.4,2907.0,0,0,14.0,1.0,-10.99,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,FF,Four-Seam Fastball,Called Strike,94.3,2884.0,0,0,2.0,0.0,-4.35,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,FC,Cutter,Foul,88.7,2964.0,1,0,3.0,0.0,-5.36,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,FC,Cutter,Ball,88.0,1835.0,0,0,14.0,1.0,-8.29,23,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,FF,Four-Seam Fastball,"In play, out(s)",95.2,2770.0,1,0,4.0,0.0,-5.01,23,35
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,SI,Sinker,Foul,92.5,2393.0,1,0,12.0,1.0,-4.01,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,SI,Sinker,Foul,92.3,2261.0,1,0,11.0,1.0,-4.31,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,FF,Four-Seam Fastball,Ball,92.5,2335.0,0,0,11.0,1.0,-2.63,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,SI,Sinker,Foul,91.0,2278.0,1,0,2.0,0.0,-4.28,32,30
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,SL,Slider,"In play, no out",83.0,1994.0,1,0,13.0,1.0,-8.43,32,30
+2026-12-13,851510,666802,Joel Cesar,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,FF,Four-Seam Fastball,"In play, out(s)",94.9,2302.0,1,0,2.0,0.0,-4.44,25,30
+2026-12-13,851510,666802,Joel Cesar,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,FF,Four-Seam Fastball,Ball,94.3,2299.0,0,0,12.0,1.0,-4.49,32,30
+2026-12-13,851510,666802,Joel Cesar,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,SI,Sinker,"In play, run(s)",94.4,2401.0,1,0,2.0,0.0,-4.63,32,30
+2026-12-13,851510,666802,Joel Cesar,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,SI,Sinker,Ball,94.9,2364.0,0,0,11.0,1.0,-3.12,44,30
+2026-12-13,851510,666802,Joel Cesar,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,SL,Slider,"In play, run(s)",85.5,2714.0,1,0,2.0,0.0,-7.51,44,30
+2026-12-13,851510,666802,Joel Cesar,Gigantes del Cibao,623507,Josh Lester,Estrellas Orientales,FF,Four-Seam Fastball,"In play, out(s)",95.4,2410.0,1,0,8.0,0.0,-5.23,32,30
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,CU,Curveball,Called Strike,78.9,3167.0,0,0,4.0,0.0,-7.91,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,CU,Curveball,Foul,78.0,3085.0,1,0,9.0,0.0,-10.8,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SL,Slider,Ball,81.6,3390.0,0,0,12.0,1.0,-7.56,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,FF,Four-Seam Fastball,Ball,94.5,2873.0,0,0,12.0,1.0,-3.97,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,CU,Curveball,"In play, out(s)",80.6,3170.0,1,0,14.0,1.0,-11.45,25,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,FF,Four-Seam Fastball,Called Strike,92.1,2724.0,0,0,12.0,1.0,-4.2,36,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,CU,Curveball,Swinging Strike (Blocked),80.3,3116.0,1,1,14.0,1.0,-9.18,36,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,SL,Slider,Swinging Strike,80.6,3128.0,1,1,14.0,1.0,-8.63,36,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,FF,Four-Seam Fastball,Called Strike,91.6,2765.0,0,0,5.0,0.0,-4.59,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,CU,Curveball,Swinging Strike,78.5,2993.0,1,1,14.0,1.0,-11.73,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,CU,Curveball,Ball,79.0,2979.0,0,0,14.0,1.0,-12.47,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,CH,Changeup,Foul,86.1,2053.0,1,0,8.0,0.0,-6.81,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,SL,Slider,Ball,81.6,2989.0,0,0,14.0,1.0,-9.2,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,FF,Four-Seam Fastball,Ball,94.0,2980.0,0,0,13.0,1.0,-5.68,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,FF,Four-Seam Fastball,"In play, no out",94.3,2978.0,1,0,7.0,0.0,-5.32,26,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,Called Strike,82.0,3210.0,0,0,1.0,0.0,-7.28,34,35
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,"In play, out(s)",82.0,3349.0,1,0,14.0,1.0,-9.16,34,35
+2026-12-13,851510,684871,Enmanuel Mejia,Gigantes del Cibao,694194,Miguel Bleis,Estrellas Orientales,FF,Four-Seam Fastball,"In play, out(s)",94.5,2501.0,1,0,2.0,0.0,-4.65,22,27
+2026-12-13,851510,684871,Enmanuel Mejia,Gigantes del Cibao,642751,Carlos Martínez,Estrellas Orientales,FF,Four-Seam Fastball,Ball,95.1,2591.0,0,0,14.0,1.0,-6.43,31,27
+2026-12-13,851510,684871,Enmanuel Mejia,Gigantes del Cibao,642751,Carlos Martínez,Estrellas Orientales,FF,Four-Seam Fastball,Called Strike,94.7,2556.0,0,0,8.0,0.0,-6.47,31,27
+2026-12-13,851510,684871,Enmanuel Mejia,Gigantes del Cibao,642751,Carlos Martínez,Estrellas Orientales,FC,Cutter,"In play, out(s)",87.0,2622.0,1,0,4.0,0.0,-8.08,31,27
+2026-12-13,851510,684871,Enmanuel Mejia,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,SI,Sinker,Called Strike,95.2,2477.0,0,0,4.0,0.0,-5.56,27,27
+2026-12-13,851510,684871,Enmanuel Mejia,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,FF,Four-Seam Fastball,Foul,95.2,2572.0,1,0,2.0,0.0,-4.94,27,27
+2026-12-13,851510,684871,Enmanuel Mejia,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,FF,Four-Seam Fastball,Foul,95.1,2269.0,1,0,2.0,0.0,-4.68,27,27
+2026-12-13,851510,684871,Enmanuel Mejia,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,FF,Four-Seam Fastball,"In play, out(s)",88.2,1811.0,1,0,11.0,1.0,-5.83,27,27
+2026-12-13,851510,692404,Darlin Saladin,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,FF,Four-Seam Fastball,Ball,94.5,2260.0,0,0,14.0,1.0,-5.08,23,23
+2026-12-13,851510,692404,Darlin Saladin,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,FF,Four-Seam Fastball,Called Strike,94.2,2286.0,0,0,3.0,0.0,-4.72,23,23
+2026-12-13,851510,692404,Darlin Saladin,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,SL,Slider,Swinging Strike,83.3,2344.0,1,1,8.0,0.0,-8.09,23,23
+2026-12-13,851510,692404,Darlin Saladin,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,CH,Changeup,Foul,86.6,1746.0,1,0,13.0,1.0,-8.08,23,23
+2026-12-13,851510,692404,Darlin Saladin,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,FF,Four-Seam Fastball,"In play, out(s)",94.4,2286.0,1,0,11.0,1.0,-3.48,23,23
+2026-12-13,851510,692404,Darlin Saladin,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,SL,Slider,Called Strike,82.5,2341.0,0,0,11.0,1.0,-7.27,33,23
+2026-12-13,851510,692404,Darlin Saladin,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,SI,Sinker,"In play, out(s)",94.6,2364.0,1,0,2.0,0.0,-4.15,33,23
+2026-12-13,851510,692404,Darlin Saladin,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,FF,Four-Seam Fastball,Ball,94.3,2213.0,0,0,14.0,1.0,-6.37,26,23
+2026-12-13,851510,692404,Darlin Saladin,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,FF,Four-Seam Fastball,"In play, out(s)",93.6,2332.0,1,0,2.0,0.0,-4.43,26,23
+2026-12-13,851510,682445,Domingo Gonzalez,Gigantes del Cibao,666801,Rodolfo Castro,Estrellas Orientales,SI,Sinker,Called Strike,92.0,2296.0,0,0,9.0,0.0,-5.49,27,27
+2026-12-13,851510,682445,Domingo Gonzalez,Gigantes del Cibao,666801,Rodolfo Castro,Estrellas Orientales,SI,Sinker,"In play, no out",92.9,2356.0,1,0,5.0,0.0,-5.07,27,27
+2026-12-13,851510,682445,Domingo Gonzalez,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,SI,Sinker,Ball,92.9,2419.0,0,0,11.0,1.0,-2.94,32,27
+2026-12-13,851510,682445,Domingo Gonzalez,Gigantes del Cibao,606132,Raimel Tapia,Estrellas Orientales,SI,Sinker,"In play, no out",93.6,2435.0,1,0,6.0,0.0,-4.23,32,27
+2026-12-13,851510,682445,Domingo Gonzalez,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,SL,Slider,Called Strike,85.5,2537.0,0,0,1.0,0.0,-5.36,25,27
+2026-12-13,851510,682445,Domingo Gonzalez,Gigantes del Cibao,682617,Marco Luciano,Estrellas Orientales,SL,Slider,"In play, out(s)",85.2,2476.0,1,0,1.0,0.0,-5.58,25,27
+2026-12-13,851510,682445,Domingo Gonzalez,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,SL,Slider,Called Strike,85.0,2517.0,0,0,1.0,0.0,-5.58,32,27
+2026-12-13,851510,682445,Domingo Gonzalez,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,FC,Cutter,Swinging Strike,86.6,2564.0,1,1,14.0,1.0,-7.17,32,27
+2026-12-13,851510,682445,Domingo Gonzalez,Gigantes del Cibao,623912,Harold Ramírez,Estrellas Orientales,SI,Sinker,"In play, out(s)",93.6,2428.0,1,0,13.0,1.0,-4.52,32,27
+2026-12-13,851510,686228,Juan Burgos,Estrellas Orientales,678362,Gilberto Jimenez,Gigantes del Cibao,SI,Sinker,Ball,96.3,2304.0,0,0,11.0,1.0,-3.76,26,26
+2026-12-13,851510,686228,Juan Burgos,Estrellas Orientales,678362,Gilberto Jimenez,Gigantes del Cibao,SI,Sinker,"In play, out(s)",96.3,2429.0,1,0,5.0,0.0,-5.09,26,26
+2026-12-13,851510,686228,Juan Burgos,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,SI,Sinker,Called Strike,97.0,2287.0,0,0,6.0,0.0,-5.74,23,26
+2026-12-13,851510,686228,Juan Burgos,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,CU,Curveball,Foul,84.0,3010.0,1,0,6.0,0.0,-7.66,23,26
+2026-12-13,851510,686228,Juan Burgos,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,SL,Slider,Swinging Strike,84.3,2922.0,1,1,14.0,1.0,-8.82,23,26
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SI,Sinker,Ball,91.8,2125.0,0,0,11.0,1.0,-5.26,25,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SI,Sinker,Ball,93.2,2201.0,0,0,13.0,1.0,-6.89,25,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SI,Sinker,Ball,93.0,2119.0,0,0,11.0,1.0,-4.35,25,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SI,Sinker,Ball,91.1,2025.0,0,0,12.0,1.0,-5.56,25,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,SL,Slider,Ball,81.2,1720.0,0,0,14.0,1.0,-8.37,36,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,SI,Sinker,Ball,92.6,2160.0,0,0,9.0,0.0,-6.37,36,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,SI,Sinker,Ball,90.6,2076.0,0,0,11.0,1.0,-4.23,36,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,CU,Curveball,Called Strike,79.2,2183.0,0,0,1.0,0.0,-7.3,36,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,542303,Marcell Ozuna,Gigantes del Cibao,FF,Four-Seam Fastball,Ball,89.8,2094.0,0,0,13.0,1.0,-6.56,36,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,SI,Sinker,Called Strike,91.9,2264.0,0,0,2.0,0.0,-4.56,26,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,CH,Changeup,Foul,83.7,1654.0,1,0,5.0,0.0,-6.35,26,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,CH,Changeup,Foul,85.1,1716.0,1,0,5.0,0.0,-6.66,26,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,FF,Four-Seam Fastball,Foul,93.4,2376.0,1,0,12.0,1.0,-4.53,26,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,671277,Luis García Jr.,Gigantes del Cibao,FC,Cutter,"In play, run(s)",86.6,1684.0,1,0,9.0,0.0,-6.77,26,35
+2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,Ball,79.6,1637.0,0,0,12.0,1.0,-9.24,34,25
+2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,Called Strike,80.9,2340.0,0,0,14.0,1.0,-10.13,34,25
+2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,SI,Sinker,Ball,93.6,2313.0,0,0,4.0,0.0,-5.68,34,25
+2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,SI,Sinker,Called Strike,93.5,2373.0,0,0,6.0,0.0,-6.01,34,25
+2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,CU,Curveball,Ball,81.3,1765.0,0,0,14.0,1.0,-9.53,34,25
+2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,596142,Gary Sánchez,Gigantes del Cibao,SI,Sinker,Ball,92.2,2248.0,0,0,14.0,1.0,-7.92,34,25
+2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,SI,Sinker,Ball,93.1,2370.0,0,0,13.0,1.0,-6.5,23,25
+2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,SI,Sinker,Called Strike,92.6,2433.0,0,0,9.0,0.0,-5.9,23,25
+2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,SI,Sinker,Called Strike,92.3,2263.0,0,0,8.0,0.0,-6.61,23,25
+2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,691277,Deyvison De Los Santos,Gigantes del Cibao,SI,Sinker,"In play, out(s)",93.1,2118.0,1,0,11.0,1.0,-5.51,23,25
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,SI,Sinker,Foul,92.2,2379.0,1,0,11.0,1.0,-3.73,44,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,SI,Sinker,Swinging Strike,93.1,2325.0,1,1,5.0,0.0,-4.96,44,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,SI,Sinker,Ball,92.7,2401.0,0,0,11.0,1.0,-4.21,44,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,CH,Changeup,Ball,87.2,1570.0,0,0,13.0,1.0,-8.36,44,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,429664,Robinson Canó,Estrellas Orientales,SI,Sinker,"In play, no out",94.0,2476.0,1,0,8.0,0.0,-5.51,44,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,623507,Josh Lester,Estrellas Orientales,CH,Changeup,Swinging Strike,86.9,1594.0,1,1,13.0,1.0,-7.02,32,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,623507,Josh Lester,Estrellas Orientales,CH,Changeup,Ball,86.2,1334.0,0,0,11.0,1.0,-5.74,32,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,623507,Josh Lester,Estrellas Orientales,CH,Changeup,"In play, out(s)",86.9,1458.0,1,0,11.0,1.0,-5.12,32,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,694194,Miguel Bleis,Estrellas Orientales,SL,Slider,Ball In Dirt,85.8,1231.0,0,0,14.0,1.0,-9.13,22,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,694194,Miguel Bleis,Estrellas Orientales,SI,Sinker,Ball,93.4,2424.0,0,0,7.0,0.0,-5.27,22,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,694194,Miguel Bleis,Estrellas Orientales,FC,Cutter,Ball,86.4,2571.0,0,0,14.0,1.0,-7.27,22,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,694194,Miguel Bleis,Estrellas Orientales,SI,Sinker,Called Strike,94.7,2468.0,0,0,6.0,0.0,-4.27,22,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,694194,Miguel Bleis,Estrellas Orientales,SI,Sinker,"In play, run(s)",94.5,2430.0,1,0,2.0,0.0,-3.51,22,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,501647,Wilin Rosario,Estrellas Orientales,SL,Slider,Swinging Strike,85.4,2526.0,1,1,9.0,0.0,-7.18,37,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,501647,Wilin Rosario,Estrellas Orientales,FC,Cutter,Swinging Strike,86.4,2218.0,1,1,9.0,0.0,-7.41,37,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,501647,Wilin Rosario,Estrellas Orientales,SI,Sinker,Ball,94.0,2474.0,0,0,9.0,0.0,-5.72,37,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,501647,Wilin Rosario,Estrellas Orientales,SL,Slider,Swinging Strike,85.8,1017.0,1,1,14.0,1.0,-8.03,37,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,SI,Sinker,Ball,94.3,2509.0,0,0,14.0,1.0,-5.83,27,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,SI,Sinker,Foul,92.4,2408.0,1,0,6.0,0.0,-4.32,27,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,FC,Cutter,Ball,86.2,1320.0,0,0,11.0,1.0,-4.94,27,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,CH,Changeup,Swinging Strike,87.0,1666.0,1,1,13.0,1.0,-8.05,27,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,FF,Four-Seam Fastball,Foul,87.0,1498.0,1,0,11.0,1.0,-4.55,27,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,SI,Sinker,Foul,93.2,2397.0,1,0,2.0,0.0,-4.36,27,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,SL,Slider,Foul,84.5,2452.0,1,0,2.0,0.0,-5.8,27,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,SI,Sinker,Ball,94.4,2435.0,0,0,14.0,1.0,-5.36,27,36
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,693409,César Prieto,Estrellas Orientales,CH,Changeup,Swinging Strike,87.2,1557.0,1,1,9.0,0.0,-7.06,27,36
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,SL,Slider,Ball,85.0,2501.0,0,0,11.0,1.0,-6.05,33,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,622569,Pablo Reyes,Gigantes del Cibao,SL,Slider,Hit By Pitch,83.1,2689.0,0,0,11.0,1.0,-6.3,33,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,SI,Sinker,Called Strike,90.9,2210.0,0,0,11.0,1.0,-4.82,26,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,SL,Slider,Swinging Strike,83.5,2666.0,1,1,1.0,0.0,-6.47,26,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,SL,Slider,Ball,84.3,1779.0,0,0,14.0,1.0,-8.74,26,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,SL,Slider,Ball,83.9,2863.0,0,0,11.0,1.0,-5.8,26,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,702331,Noah Mendlinger,Gigantes del Cibao,SL,Slider,Swinging Strike,82.4,1363.0,1,1,14.0,1.0,-8.49,26,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,451713,Carlos Peguero,Gigantes del Cibao,SL,Slider,Foul,84.0,2589.0,1,0,3.0,0.0,-7.08,39,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,451713,Carlos Peguero,Gigantes del Cibao,CH,Changeup,Ball,83.5,1690.0,0,0,11.0,1.0,-6.26,39,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,451713,Carlos Peguero,Gigantes del Cibao,SL,Slider,Foul,83.9,2617.0,1,0,14.0,1.0,-8.59,39,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,451713,Carlos Peguero,Gigantes del Cibao,SL,Slider,Ball,81.9,2755.0,0,0,11.0,1.0,-6.17,39,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,451713,Carlos Peguero,Gigantes del Cibao,SL,Slider,"In play, out(s)",82.1,2789.0,1,0,12.0,1.0,-7.46,39,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,SI,Sinker,Ball,92.9,2342.0,0,0,11.0,1.0,-4.65,23,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,SI,Sinker,Ball,92.7,2372.0,0,0,11.0,1.0,-4.88,23,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,SL,Slider,Ball,82.2,2009.0,0,0,14.0,1.0,-9.03,23,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,699115,Carlos Jorge,Gigantes del Cibao,SL,Slider,Ball,82.2,2790.0,0,0,12.0,1.0,-5.97,23,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SL,Slider,Ball,83.3,2687.0,0,0,12.0,1.0,-6.92,25,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SI,Sinker,Swinging Strike (Blocked),90.6,2249.0,1,1,13.0,1.0,-6.98,25,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,CU,Curveball,Ball,79.4,2759.0,0,0,11.0,1.0,-7.53,25,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SL,Slider,Foul,84.2,2572.0,1,0,3.0,0.0,-7.14,25,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SL,Slider,Foul,82.4,2787.0,1,0,3.0,0.0,-6.73,25,32
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,682622,Noelvi Marte,Gigantes del Cibao,SL,Slider,"In play, out(s)",81.7,2939.0,1,0,6.0,0.0,-6.94,25,32
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,Ball,92.5,2391.0,0,0,1.0,0.0,-5.05,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,Foul,92.9,2488.0,1,0,9.0,0.0,-6.55,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,FC,Cutter,Swinging Strike,86.0,2534.0,1,1,14.0,1.0,-6.88,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,CH,Changeup,Ball,86.3,1934.0,0,0,13.0,1.0,-6.53,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,FC,Cutter,Foul,86.3,2475.0,1,0,14.0,1.0,-6.72,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,FF,Four-Seam Fastball,Foul,87.2,1761.0,1,0,4.0,0.0,-5.81,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,FF,Four-Seam Fastball,"In play, out(s)",94.7,2419.0,1,0,4.0,0.0,-5.55,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,694025,Felix Reyes,Toros del Este,CH,Changeup,Swinging Strike,85.7,2376.0,1,1,14.0,1.0,-6.85,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,694025,Felix Reyes,Toros del Este,FC,Cutter,Ball,88.4,2485.0,0,0,14.0,1.0,-6.97,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,694025,Felix Reyes,Toros del Este,SI,Sinker,Foul,91.3,2334.0,1,0,9.0,0.0,-6.57,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,694025,Felix Reyes,Toros del Este,FF,Four-Seam Fastball,Foul,93.2,2285.0,1,0,1.0,0.0,-4.73,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,694025,Felix Reyes,Toros del Este,FC,Cutter,Ball,87.9,2461.0,0,0,14.0,1.0,-6.99,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,694025,Felix Reyes,Toros del Este,FC,Cutter,Ball,87.3,2435.0,0,0,14.0,1.0,-7.74,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,694025,Felix Reyes,Toros del Este,FF,Four-Seam Fastball,Swinging Strike,93.5,2430.0,1,1,8.0,0.0,-5.64,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,687597,Jordan Beck,Toros del Este,FF,Four-Seam Fastball,Foul,94.5,2483.0,1,0,6.0,0.0,-5.45,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,687597,Jordan Beck,Toros del Este,SI,Sinker,Called Strike,93.0,2434.0,0,0,7.0,0.0,-6.13,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,687597,Jordan Beck,Toros del Este,FC,Cutter,Ball,88.8,2392.0,0,0,14.0,1.0,-7.5,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,687597,Jordan Beck,Toros del Este,FC,Cutter,Called Strike,87.5,2529.0,0,0,9.0,0.0,-6.59,25,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593523,Marco Hernández,Leones del Escogido,FF,Four-Seam Fastball,Called Strike,92.3,2580.0,0,0,7.0,0.0,-5.89,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593523,Marco Hernández,Leones del Escogido,FF,Four-Seam Fastball,"In play, out(s)",92.0,2582.0,1,0,6.0,0.0,-5.49,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570481,Erik González,Leones del Escogido,SI,Sinker,Ball,91.7,2394.0,0,0,13.0,1.0,-6.49,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570481,Erik González,Leones del Escogido,SL,Slider,Swinging Strike,81.0,2453.0,1,1,9.0,0.0,-7.94,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570481,Erik González,Leones del Escogido,SL,Slider,"In play, out(s)",81.5,2514.0,1,0,11.0,1.0,-7.43,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570256,Gregory Polanco,Leones del Escogido,FF,Four-Seam Fastball,Foul,93.1,2551.0,1,0,2.0,0.0,-4.43,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570256,Gregory Polanco,Leones del Escogido,CH,Changeup,Foul,85.8,2229.0,1,0,7.0,0.0,-6.5,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570256,Gregory Polanco,Leones del Escogido,CH,Changeup,"In play, out(s)",85.8,2297.0,1,0,4.0,0.0,-6.39,35,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,FF,Four-Seam Fastball,Ball,93.4,2362.0,0,0,11.0,1.0,-4.4,23,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,FF,Four-Seam Fastball,Foul,92.1,2375.0,1,0,6.0,0.0,-5.67,23,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,FC,Cutter,Swinging Strike,87.2,2307.0,1,1,11.0,1.0,-5.04,23,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,CH,Changeup,Ball,87.1,1749.0,0,0,14.0,1.0,-7.86,23,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,FC,Cutter,Ball,87.9,2364.0,0,0,14.0,1.0,-7.88,23,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,FF,Four-Seam Fastball,"In play, no out",92.5,2379.0,1,0,5.0,0.0,-5.27,23,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FC,Cutter,"In play, out(s)",85.5,2341.0,1,0,6.0,0.0,-6.1,28,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,FC,Cutter,Ball,86.1,2326.0,0,0,13.0,1.0,-7.31,30,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,Ball,91.6,2326.0,0,0,13.0,1.0,-6.82,30,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,FF,Four-Seam Fastball,Called Strike,91.4,2320.0,0,0,1.0,0.0,-4.98,30,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SL,Slider,"In play, run(s)",84.2,2256.0,1,0,6.0,0.0,-6.13,30,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,594694,Wilmer Difo,Toros del Este,FF,Four-Seam Fastball,Foul,92.1,2361.0,1,0,8.0,0.0,-5.94,34,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,594694,Wilmer Difo,Toros del Este,FC,Cutter,Foul,86.5,2465.0,1,0,5.0,0.0,-6.13,34,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,594694,Wilmer Difo,Toros del Este,SI,Sinker,"In play, out(s)",92.4,2355.0,1,0,3.0,0.0,-5.5,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,467793,Carlos Santana,Leones del Escogido,FF,Four-Seam Fastball,Called Strike,92.3,2488.0,0,0,4.0,0.0,-5.5,40,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,467793,Carlos Santana,Leones del Escogido,FF,Four-Seam Fastball,Swinging Strike,91.9,2513.0,1,1,4.0,0.0,-5.1,40,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,467793,Carlos Santana,Leones del Escogido,CU,Curveball,Foul,77.9,2650.0,1,0,11.0,1.0,-7.72,40,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,467793,Carlos Santana,Leones del Escogido,FF,Four-Seam Fastball,Foul,93.0,2565.0,1,0,11.0,1.0,-5.46,40,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,467793,Carlos Santana,Leones del Escogido,CH,Changeup,Swinging Strike,85.3,2166.0,1,1,13.0,1.0,-7.31,40,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,592530,José Marmolejos,Leones del Escogido,FF,Four-Seam Fastball,Called Strike,92.6,2631.0,0,0,1.0,0.0,-4.86,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,592530,José Marmolejos,Leones del Escogido,CU,Curveball,Ball,76.9,2558.0,0,0,11.0,1.0,-8.75,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,592530,José Marmolejos,Leones del Escogido,CU,Curveball,Swinging Strike,78.1,2626.0,1,1,11.0,1.0,-8.64,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,592530,José Marmolejos,Leones del Escogido,SL,Slider,Swinging Strike (Blocked),82.2,2606.0,1,1,14.0,1.0,-10.45,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,660644,Vidal Bruján,Leones del Escogido,CU,Curveball,Ball,77.0,2693.0,0,0,14.0,1.0,-11.29,28,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,660644,Vidal Bruján,Leones del Escogido,FF,Four-Seam Fastball,Ball,92.1,2474.0,0,0,11.0,1.0,-3.34,28,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,660644,Vidal Bruján,Leones del Escogido,FF,Four-Seam Fastball,Ball,91.1,2444.0,0,0,12.0,1.0,-4.8,28,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,660644,Vidal Bruján,Leones del Escogido,FF,Four-Seam Fastball,Called Strike,90.7,2389.0,0,0,7.0,0.0,-5.77,28,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,660644,Vidal Bruján,Leones del Escogido,FF,Four-Seam Fastball,Ball,91.7,2506.0,0,0,11.0,1.0,-4.85,28,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593647,Sócrates Brito,Leones del Escogido,CU,Curveball,Ball,78.6,2357.0,0,0,11.0,1.0,-6.7,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593647,Sócrates Brito,Leones del Escogido,CH,Changeup,Ball,84.0,2278.0,0,0,11.0,1.0,-5.42,34,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,FF,Four-Seam Fastball,"In play, out(s)",91.5,2312.0,1,0,1.0,0.0,-5.2,31,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,SI,Sinker,Ball,93.6,2405.0,0,0,14.0,1.0,-7.43,27,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,FF,Four-Seam Fastball,Foul,93.1,2437.0,1,0,6.0,0.0,-5.59,27,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,SI,Sinker,"In play, no out",91.7,2323.0,1,0,5.0,0.0,-6.11,27,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,Ball,91.3,2423.0,0,0,13.0,1.0,-7.86,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,FF,Four-Seam Fastball,Foul,90.1,2329.0,1,0,8.0,0.0,-6.31,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,FC,Cutter,Ball,85.4,2354.0,0,0,14.0,1.0,-6.84,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,FF,Four-Seam Fastball,"In play, run(s)",90.0,2311.0,1,0,8.0,0.0,-6.55,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,694025,Felix Reyes,Toros del Este,FC,Cutter,Ball,87.5,2331.0,0,0,11.0,1.0,-4.6,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,694025,Felix Reyes,Toros del Este,SI,Sinker,Swinging Strike,91.9,2277.0,1,1,13.0,1.0,-7.82,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,694025,Felix Reyes,Toros del Este,FC,Cutter,Swinging Strike,87.8,2429.0,1,1,14.0,1.0,-7.25,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,694025,Felix Reyes,Toros del Este,FC,Cutter,"In play, run(s)",88.1,2369.0,1,0,9.0,0.0,-6.77,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,687597,Jordan Beck,Toros del Este,FF,Four-Seam Fastball,Foul,93.2,2367.0,1,0,9.0,0.0,-6.08,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,687597,Jordan Beck,Toros del Este,SI,Sinker,Ball,91.0,2264.0,0,0,13.0,1.0,-7.25,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,687597,Jordan Beck,Toros del Este,SL,Slider,Swinging Strike,83.6,2399.0,1,1,14.0,1.0,-7.75,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,687597,Jordan Beck,Toros del Este,FC,Cutter,Ball,88.0,2395.0,0,0,14.0,1.0,-7.75,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,687597,Jordan Beck,Toros del Este,FC,Cutter,Ball,87.9,2365.0,0,0,14.0,1.0,-7.1,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,687597,Jordan Beck,Toros del Este,FC,Cutter,Foul,85.5,2247.0,1,0,8.0,0.0,-6.5,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,687597,Jordan Beck,Toros del Este,FF,Four-Seam Fastball,Ball,91.5,2263.0,0,0,13.0,1.0,-5.23,25,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,FC,Cutter,"In play, out(s)",85.1,2382.0,1,0,3.0,0.0,-5.53,23,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593647,Sócrates Brito,Leones del Escogido,FF,Four-Seam Fastball,Ball,92.2,2528.0,0,0,11.0,1.0,-3.72,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593647,Sócrates Brito,Leones del Escogido,CH,Changeup,Called Strike,84.8,2258.0,0,0,4.0,0.0,-6.19,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593647,Sócrates Brito,Leones del Escogido,CH,Changeup,Foul,85.6,2271.0,1,0,7.0,0.0,-7.44,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593647,Sócrates Brito,Leones del Escogido,FF,Four-Seam Fastball,"In play, no out",92.5,2471.0,1,0,13.0,1.0,-6.03,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,800305,Jesús  Báez,Leones del Escogido,SL,Slider,Ball,80.6,2572.0,0,0,6.0,0.0,-8.36,21,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,800305,Jesús  Báez,Leones del Escogido,CU,Curveball,"In play, no out",79.0,2644.0,1,0,11.0,1.0,-7.39,21,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,CH,Changeup,Swinging Strike,84.9,2238.0,1,1,4.0,0.0,-6.52,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,CH,Changeup,Swinging Strike,85.6,2270.0,1,1,8.0,0.0,-7.46,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,FF,Four-Seam Fastball,Ball,92.7,2574.0,0,0,11.0,1.0,-4.46,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,CH,Changeup,"In play, out(s)",86.6,2289.0,1,0,7.0,0.0,-7.07,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593523,Marco Hernández,Leones del Escogido,CH,Changeup,Ball,85.2,2222.0,0,0,11.0,1.0,-5.97,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593523,Marco Hernández,Leones del Escogido,FF,Four-Seam Fastball,Swinging Strike,91.8,2536.0,1,1,9.0,0.0,-6.28,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593523,Marco Hernández,Leones del Escogido,CH,Changeup,Foul,86.7,2253.0,1,0,13.0,1.0,-6.96,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593523,Marco Hernández,Leones del Escogido,CH,Changeup,Foul,86.6,2250.0,1,0,4.0,0.0,-6.12,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593523,Marco Hernández,Leones del Escogido,FF,Four-Seam Fastball,Swinging Strike,92.1,2488.0,1,1,11.0,1.0,-4.05,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570481,Erik González,Leones del Escogido,SL,Slider,Ball,80.6,2571.0,0,0,14.0,1.0,-9.1,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570481,Erik González,Leones del Escogido,FF,Four-Seam Fastball,"In play, out(s)",92.7,2514.0,1,0,8.0,0.0,-5.55,35,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FF,Four-Seam Fastball,"In play, out(s)",91.8,2436.0,1,0,5.0,0.0,-5.46,28,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,FF,Four-Seam Fastball,Called Strike,93.0,2460.0,0,0,2.0,0.0,-4.58,30,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,FF,Four-Seam Fastball,Ball,93.1,2459.0,0,0,12.0,1.0,-5.14,30,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,"In play, out(s)",91.2,2320.0,1,0,7.0,0.0,-7.11,30,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,594694,Wilmer Difo,Toros del Este,FF,Four-Seam Fastball,"In play, no out",92.8,2373.0,1,0,3.0,0.0,-4.98,34,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,FC,Cutter,Swinging Strike,89.8,2368.0,1,1,1.0,0.0,-5.59,31,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,FC,Cutter,Ball,89.5,2290.0,0,0,11.0,1.0,-6.09,31,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,SL,Slider,Foul,84.4,2336.0,1,0,4.0,0.0,-6.49,31,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,FC,Cutter,"In play, out(s)",85.6,2363.0,1,0,9.0,0.0,-6.81,31,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570256,Gregory Polanco,Leones del Escogido,FF,Four-Seam Fastball,Ball,91.2,2380.0,0,0,3.0,0.0,-4.05,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570256,Gregory Polanco,Leones del Escogido,CU,Curveball,Ball,76.4,2453.0,0,0,11.0,1.0,-8.44,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570256,Gregory Polanco,Leones del Escogido,CH,Changeup,Ball,83.5,2227.0,0,0,11.0,1.0,-5.29,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570256,Gregory Polanco,Leones del Escogido,FF,Four-Seam Fastball,Ball,91.9,2473.0,0,0,2.0,0.0,-4.1,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,467793,Carlos Santana,Leones del Escogido,FF,Four-Seam Fastball,Ball,91.6,2481.0,0,0,11.0,1.0,-3.26,40,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,467793,Carlos Santana,Leones del Escogido,FF,Four-Seam Fastball,Called Strike,91.8,2452.0,0,0,2.0,0.0,-5.0,40,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,467793,Carlos Santana,Leones del Escogido,CH,Changeup,Ball,83.7,2160.0,0,0,11.0,1.0,-6.65,40,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,467793,Carlos Santana,Leones del Escogido,CH,Changeup,Foul,84.5,2262.0,1,0,8.0,0.0,-7.09,40,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,467793,Carlos Santana,Leones del Escogido,CH,Changeup,Swinging Strike,86.0,2264.0,1,1,4.0,0.0,-6.22,40,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,592530,José Marmolejos,Leones del Escogido,FF,Four-Seam Fastball,Ball,92.1,2537.0,0,0,3.0,0.0,-4.71,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,592530,José Marmolejos,Leones del Escogido,CH,Changeup,"In play, out(s)",85.9,2079.0,1,0,4.0,0.0,-6.64,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,660644,Vidal Bruján,Leones del Escogido,CH,Changeup,Ball,85.3,2157.0,0,0,11.0,1.0,-6.45,28,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,660644,Vidal Bruján,Leones del Escogido,FF,Four-Seam Fastball,"In play, out(s)",92.1,2509.0,1,0,5.0,0.0,-5.17,28,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,FF,Four-Seam Fastball,Ball,91.4,2324.0,0,0,9.0,0.0,-6.51,27,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,FF,Four-Seam Fastball,Ball,91.5,2319.0,0,0,14.0,1.0,-7.01,27,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,FF,Four-Seam Fastball,Ball,90.5,2304.0,0,0,11.0,1.0,-5.2,27,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,FF,Four-Seam Fastball,Called Strike,90.0,2267.0,0,0,5.0,0.0,-5.88,27,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,FF,Four-Seam Fastball,"In play, no out",90.2,2345.0,1,0,8.0,0.0,-6.43,27,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,FC,Cutter,Foul,85.4,2362.0,1,0,9.0,0.0,-6.68,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,FC,Cutter,Ball,85.1,2311.0,0,0,13.0,1.0,-7.66,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,SL,Slider,Ball In Dirt,84.5,2254.0,0,0,14.0,1.0,-8.18,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,FC,Cutter,Ball,84.7,2236.0,0,0,11.0,1.0,-5.43,26,27
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,682927,Ronny Simon,Toros del Este,SL,Slider,Ball,83.5,2209.0,0,0,11.0,1.0,-6.35,26,27
+2026-12-13,851466,663723,Derek West,Leones del Escogido,694025,Felix Reyes,Toros del Este,SL,Slider,Ball,83.2,2895.0,0,0,14.0,1.0,-8.64,25,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,694025,Felix Reyes,Toros del Este,SL,Slider,Ball,82.9,2866.0,0,0,14.0,1.0,-7.82,25,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,694025,Felix Reyes,Toros del Este,FF,Four-Seam Fastball,Ball,93.6,2508.0,0,0,14.0,1.0,-5.58,25,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,694025,Felix Reyes,Toros del Este,FF,Four-Seam Fastball,Ball,93.1,2417.0,0,0,14.0,1.0,-6.56,25,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,687597,Jordan Beck,Toros del Este,FF,Four-Seam Fastball,Ball,94.5,2424.0,0,0,14.0,1.0,-6.98,25,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,687597,Jordan Beck,Toros del Este,FF,Four-Seam Fastball,Foul,95.1,2430.0,1,0,4.0,0.0,-4.9,25,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,687597,Jordan Beck,Toros del Este,FF,Four-Seam Fastball,Ball In Dirt,95.0,2488.0,0,0,14.0,1.0,-7.15,25,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,687597,Jordan Beck,Toros del Este,FF,Four-Seam Fastball,"In play, run(s)",94.6,2255.0,1,0,14.0,1.0,-6.62,25,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,SL,Slider,"In play, run(s)",84.5,2823.0,1,0,5.0,0.0,-7.1,23,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FF,Four-Seam Fastball,Called Strike,93.1,2338.0,0,0,3.0,0.0,-5.23,28,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,690924,Braxton Fulford,Toros del Este,SL,Slider,Ball,82.0,2994.0,0,0,11.0,1.0,-5.11,28,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FF,Four-Seam Fastball,Ball,92.4,2372.0,0,0,13.0,1.0,-6.56,28,30
+2026-12-13,851466,663723,Derek West,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FF,Four-Seam Fastball,"In play, out(s)",92.7,2271.0,1,0,7.0,0.0,-5.97,28,30
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,Ball,96.8,2173.0,0,0,12.0,1.0,-2.81,30,28
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,Swinging Strike,95.5,2276.0,1,1,1.0,0.0,-3.65,30,28
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,Ball,97.1,2339.0,0,0,6.0,0.0,-4.22,30,28
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,Foul,96.3,2209.0,1,0,2.0,0.0,-4.08,30,28
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,Foul,97.2,2189.0,1,0,1.0,0.0,-4.24,30,28
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,"In play, out(s)",96.8,2190.0,1,0,11.0,1.0,-3.42,30,28
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,594694,Wilmer Difo,Toros del Este,SI,Sinker,Ball,97.0,2231.0,0,0,14.0,1.0,-5.9,34,28
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,594694,Wilmer Difo,Toros del Este,SI,Sinker,Called Strike,96.1,2187.0,0,0,6.0,0.0,-4.9,34,28
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,594694,Wilmer Difo,Toros del Este,SI,Sinker,Ball,97.1,2281.0,0,0,14.0,1.0,-6.17,34,28
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,594694,Wilmer Difo,Toros del Este,SL,Slider,Ball,85.8,2461.0,0,0,11.0,1.0,-6.63,34,28
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,594694,Wilmer Difo,Toros del Este,SI,Sinker,Called Strike,96.2,2248.0,0,0,9.0,0.0,-5.35,34,28
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,594694,Wilmer Difo,Toros del Este,SI,Sinker,Swinging Strike,97.7,2322.0,1,1,11.0,1.0,-2.91,34,28
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593647,Sócrates Brito,Leones del Escogido,FF,Four-Seam Fastball,Ball,91.1,2424.0,0,0,11.0,1.0,-5.02,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593647,Sócrates Brito,Leones del Escogido,FF,Four-Seam Fastball,Called Strike,90.4,2434.0,0,0,5.0,0.0,-5.07,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593647,Sócrates Brito,Leones del Escogido,SL,Slider,"In play, out(s)",79.7,2375.0,1,0,8.0,0.0,-8.49,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,800305,Jesús  Báez,Leones del Escogido,SL,Slider,Called Strike,80.0,2523.0,0,0,9.0,0.0,-8.8,21,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,800305,Jesús  Báez,Leones del Escogido,CU,Curveball,Called Strike,76.0,2600.0,0,0,8.0,0.0,-9.89,21,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,800305,Jesús  Báez,Leones del Escogido,FF,Four-Seam Fastball,Foul,92.4,2529.0,1,0,9.0,0.0,-6.08,21,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,800305,Jesús  Báez,Leones del Escogido,CU,Curveball,"In play, out(s)",75.3,2520.0,1,0,8.0,0.0,-9.68,21,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,FF,Four-Seam Fastball,Called Strike,92.2,2532.0,0,0,6.0,0.0,-5.28,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,CU,Curveball,Ball,79.9,2816.0,0,0,13.0,1.0,-9.32,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,CH,Changeup,Ball,85.3,2238.0,0,0,13.0,1.0,-8.64,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,CH,Changeup,Swinging Strike,85.2,2238.0,1,1,13.0,1.0,-9.14,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,CH,Changeup,Ball,86.4,2224.0,0,0,13.0,1.0,-7.56,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,CU,Curveball,Foul,80.2,2664.0,1,0,9.0,0.0,-8.97,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,FF,Four-Seam Fastball,Ball,92.0,2505.0,0,0,14.0,1.0,-6.68,33,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593523,Marco Hernández,Leones del Escogido,CH,Changeup,Ball,84.8,2168.0,0,0,11.0,1.0,-5.63,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593523,Marco Hernández,Leones del Escogido,FF,Four-Seam Fastball,Swinging Strike,92.4,2529.0,1,1,3.0,0.0,-4.48,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593523,Marco Hernández,Leones del Escogido,CH,Changeup,Ball,84.9,2164.0,0,0,13.0,1.0,-6.59,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,593523,Marco Hernández,Leones del Escogido,CH,Changeup,"In play, run(s)",85.9,2251.0,1,0,8.0,0.0,-6.97,34,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570481,Erik González,Leones del Escogido,SL,Slider,Called Strike,80.9,2575.0,0,0,5.0,0.0,-8.14,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570481,Erik González,Leones del Escogido,SI,Sinker,Swinging Strike,92.4,2384.0,1,1,13.0,1.0,-6.2,35,27
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,570481,Erik González,Leones del Escogido,SL,Slider,"In play, out(s)",81.3,2528.0,1,0,5.0,0.0,-8.0,35,27
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,FF,Four-Seam Fastball,Ball,90.4,2440.0,0,0,14.0,1.0,-7.19,31,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,SI,Sinker,Foul,94.5,2610.0,1,0,11.0,1.0,-4.43,31,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,SI,Sinker,"In play, out(s)",95.3,2549.0,1,0,2.0,0.0,-4.61,31,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,SI,Sinker,Foul,95.5,2574.0,1,0,11.0,1.0,-4.37,27,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,FC,Cutter,Called Strike,87.0,2407.0,0,0,4.0,0.0,-7.01,27,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,FC,Cutter,Ball,86.6,2525.0,0,0,14.0,1.0,-8.22,27,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,FC,Cutter,"In play, no out",86.0,2428.0,1,0,2.0,0.0,-6.74,27,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,Ball,93.4,2503.0,0,0,14.0,1.0,-6.12,26,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,Ball,94.7,2579.0,0,0,11.0,1.0,-3.7,26,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,682927,Ronny Simon,Toros del Este,FC,Cutter,Called Strike,85.7,2437.0,0,0,12.0,1.0,-6.35,26,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,682927,Ronny Simon,Toros del Este,FC,Cutter,Called Strike,88.5,2482.0,0,0,3.0,0.0,-6.25,26,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,Ball,97.2,2687.0,0,0,12.0,1.0,-4.25,26,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,682927,Ronny Simon,Toros del Este,FC,Cutter,Foul,86.3,2464.0,1,0,7.0,0.0,-7.84,26,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,"In play, run(s)",95.0,2646.0,1,0,5.0,0.0,-5.07,26,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,694025,Felix Reyes,Toros del Este,SI,Sinker,Foul,94.0,2604.0,1,0,5.0,0.0,-5.46,25,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,694025,Felix Reyes,Toros del Este,SI,Sinker,Ball,94.3,2605.0,0,0,9.0,0.0,-6.59,25,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,694025,Felix Reyes,Toros del Este,FC,Cutter,"In play, out(s)",87.0,2528.0,1,0,6.0,0.0,-7.27,25,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,687597,Jordan Beck,Toros del Este,SI,Sinker,Ball,96.1,2657.0,0,0,11.0,1.0,-5.34,25,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,687597,Jordan Beck,Toros del Este,SI,Sinker,"In play, run(s)",93.2,2577.0,1,0,2.0,0.0,-4.65,25,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,FC,Cutter,Ball,85.4,2515.0,0,0,12.0,1.0,-5.3,23,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,FC,Cutter,Called Strike,85.6,2517.0,0,0,11.0,1.0,-5.94,23,31
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,SI,Sinker,"In play, out(s)",95.9,2613.0,1,0,8.0,0.0,-5.51,23,31
+2026-12-13,851466,592361,Evan Grills,Toros del Este,570256,Gregory Polanco,Leones del Escogido,SL,Slider,Called Strike,76.1,2600.0,0,0,4.0,0.0,-8.92,35,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,570256,Gregory Polanco,Leones del Escogido,SL,Slider,Ball,77.6,2652.0,0,0,13.0,1.0,-10.53,35,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,570256,Gregory Polanco,Leones del Escogido,CH,Changeup,Foul,88.6,2143.0,1,0,2.0,0.0,-4.91,35,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,570256,Gregory Polanco,Leones del Escogido,CU,Curveball,Ball,73.1,2580.0,0,0,13.0,1.0,-12.64,35,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,570256,Gregory Polanco,Leones del Escogido,SL,Slider,Ball,77.0,2580.0,0,0,12.0,1.0,-8.78,35,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,570256,Gregory Polanco,Leones del Escogido,FF,Four-Seam Fastball,Foul,89.6,2165.0,1,0,8.0,0.0,-6.38,35,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,570256,Gregory Polanco,Leones del Escogido,CU,Curveball,Ball In Dirt,76.3,2421.0,0,0,14.0,1.0,-10.91,35,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,467793,Carlos Santana,Leones del Escogido,SL,Slider,Ball,74.8,2443.0,0,0,12.0,1.0,-7.7,40,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,467793,Carlos Santana,Leones del Escogido,CH,Changeup,"In play, no out",89.2,2203.0,1,0,5.0,0.0,-5.72,40,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,592530,José Marmolejos,Leones del Escogido,CU,Curveball,Called Strike,76.0,2462.0,0,0,6.0,0.0,-9.23,33,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,592530,José Marmolejos,Leones del Escogido,CU,Curveball,Called Strike,70.7,2400.0,0,0,6.0,0.0,-11.16,33,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,592530,José Marmolejos,Leones del Escogido,CU,Curveball,Ball,73.7,2640.0,0,0,13.0,1.0,-12.6,33,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,592530,José Marmolejos,Leones del Escogido,CU,Curveball,Foul,75.7,2644.0,1,0,7.0,0.0,-9.66,33,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,592530,José Marmolejos,Leones del Escogido,SL,Slider,"In play, out(s)",77.3,2708.0,1,0,13.0,1.0,-9.45,33,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,660644,Vidal Bruján,Leones del Escogido,CU,Curveball,Ball,75.7,2559.0,0,0,13.0,1.0,-9.91,28,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,660644,Vidal Bruján,Leones del Escogido,CH,Changeup,Ball,79.0,1828.0,0,0,13.0,1.0,-7.66,28,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,660644,Vidal Bruján,Leones del Escogido,CH,Changeup,Foul,89.1,2215.0,1,0,7.0,0.0,-6.87,28,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,660644,Vidal Bruján,Leones del Escogido,SL,Slider,Ball,75.3,2503.0,0,0,11.0,1.0,-7.68,28,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,660644,Vidal Bruján,Leones del Escogido,SL,Slider,Ball,75.7,2561.0,0,0,13.0,1.0,-9.77,28,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,593647,Sócrates Brito,Leones del Escogido,SL,Slider,Called Strike,77.5,2672.0,0,0,5.0,0.0,-8.87,34,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,593647,Sócrates Brito,Leones del Escogido,CU,Curveball,Foul,70.3,2436.0,1,0,5.0,0.0,-11.5,34,34
+2026-12-13,851466,592361,Evan Grills,Toros del Este,593647,Sócrates Brito,Leones del Escogido,CU,Curveball,"In play, run(s)",74.4,2681.0,1,0,14.0,1.0,-11.7,34,34
+2026-12-13,851466,570488,Phillips Valdez,Toros del Este,800305,Jesús  Báez,Leones del Escogido,SI,Sinker,"In play, run(s)",96.0,2701.0,1,0,4.0,0.0,-4.9,21,35
+2026-12-13,851466,570488,Phillips Valdez,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,SI,Sinker,Ball,97.0,2667.0,0,0,9.0,0.0,-5.39,33,35
+2026-12-13,851466,570488,Phillips Valdez,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,SI,Sinker,Swinging Strike,96.7,2716.0,1,1,7.0,0.0,-4.96,33,35
+2026-12-13,851466,570488,Phillips Valdez,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,SI,Sinker,Swinging Strike,89.5,2249.0,1,1,9.0,0.0,-6.02,33,35
+2026-12-13,851466,570488,Phillips Valdez,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,SI,Sinker,Ball In Dirt,89.6,2225.0,0,0,13.0,1.0,-7.8,33,35
+2026-12-13,851466,570488,Phillips Valdez,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,SI,Sinker,Foul,96.2,2627.0,1,0,4.0,0.0,-4.85,33,35
+2026-12-13,851466,570488,Phillips Valdez,Toros del Este,631222,Michael De La Cruz,Leones del Escogido,SI,Sinker,Swinging Strike,88.5,2055.0,1,1,13.0,1.0,-6.47,33,35
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,690924,Braxton Fulford,Toros del Este,SI,Sinker,"In play, out(s)",99.5,2490.0,1,0,8.0,0.0,-6.06,28,24
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,Ball,99.1,2466.0,0,0,14.0,1.0,-6.51,30,24
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,Ball,99.0,2475.0,0,0,11.0,1.0,-5.48,30,24
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,Called Strike,98.3,2484.0,0,0,9.0,0.0,-5.71,30,24
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,650391,Eloy Jiménez,Toros del Este,SI,Sinker,"In play, no out",98.2,2460.0,1,0,8.0,0.0,-5.85,30,24
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,594694,Wilmer Difo,Toros del Este,SI,Sinker,"In play, out(s)",97.2,2524.0,1,0,1.0,0.0,-4.78,34,24
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,SI,Sinker,Ball,97.2,2486.0,0,0,14.0,1.0,-7.33,31,24
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,SI,Sinker,Swinging Strike,95.4,2363.0,1,1,11.0,1.0,-4.24,31,24
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,SI,Sinker,Foul,95.7,2341.0,1,0,6.0,0.0,-6.17,31,24
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,FF,Four-Seam Fastball,Foul,97.0,2514.0,1,0,12.0,1.0,-4.38,31,24
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,FC,Cutter,"In play, out(s)",91.1,2292.0,1,0,5.0,0.0,-6.03,31,24
+2026-12-13,851466,642759,Julian Fernández,Toros del Este,593523,Marco Hernández,Leones del Escogido,FF,Four-Seam Fastball,"In play, out(s)",95.0,2449.0,1,0,2.0,0.0,-5.35,34,31
+2026-12-13,851466,642759,Julian Fernández,Toros del Este,570481,Erik González,Leones del Escogido,FF,Four-Seam Fastball,Called Strike,95.6,2339.0,0,0,3.0,0.0,-5.23,35,31
+2026-12-13,851466,642759,Julian Fernández,Toros del Este,570481,Erik González,Leones del Escogido,FF,Four-Seam Fastball,Foul,95.8,2493.0,1,0,2.0,0.0,-5.23,35,31
+2026-12-13,851466,642759,Julian Fernández,Toros del Este,570481,Erik González,Leones del Escogido,FC,Cutter,"In play, out(s)",84.6,1690.0,1,0,1.0,0.0,-6.23,35,31
+2026-12-13,851466,642759,Julian Fernández,Toros del Este,570256,Gregory Polanco,Leones del Escogido,FF,Four-Seam Fastball,Called Strike,97.3,2423.0,0,0,9.0,0.0,-6.2,35,31
+2026-12-13,851466,642759,Julian Fernández,Toros del Este,570256,Gregory Polanco,Leones del Escogido,SL,Slider,Ball,83.8,1738.0,0,0,11.0,1.0,-5.65,35,31
+2026-12-13,851466,642759,Julian Fernández,Toros del Este,570256,Gregory Polanco,Leones del Escogido,SL,Slider,Called Strike,81.0,1774.0,0,0,9.0,0.0,-7.84,35,31
+2026-12-13,851466,642759,Julian Fernández,Toros del Este,570256,Gregory Polanco,Leones del Escogido,CH,Changeup,"In play, out(s)",85.8,1726.0,1,0,9.0,0.0,-7.84,35,31
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,SI,Sinker,Hit By Pitch,96.4,2287.0,0,0,11.0,1.0,-4.35,27,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,Ball,96.6,2285.0,0,0,11.0,1.0,-3.52,26,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,682927,Ronny Simon,Toros del Este,FC,Cutter,Ball,87.9,2634.0,0,0,11.0,1.0,-6.01,26,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,Called Strike,95.7,2290.0,0,0,2.0,0.0,-5.04,26,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,Foul,96.9,2319.0,1,0,2.0,0.0,-5.02,26,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,Ball,89.5,2073.0,0,0,14.0,1.0,-7.25,26,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,682927,Ronny Simon,Toros del Este,SI,Sinker,"In play, run(s)",97.1,2331.0,1,0,2.0,0.0,-5.1,26,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,694025,Felix Reyes,Toros del Este,FC,Cutter,Swinging Strike,89.4,2686.0,1,1,14.0,1.0,-7.98,25,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,694025,Felix Reyes,Toros del Este,SI,Sinker,Called Strike,96.4,2357.0,0,0,7.0,0.0,-6.12,25,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,694025,Felix Reyes,Toros del Este,SI,Sinker,Foul,97.7,2453.0,1,0,1.0,0.0,-4.21,25,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,694025,Felix Reyes,Toros del Este,FC,Cutter,"In play, no out",88.0,2599.0,1,0,14.0,1.0,-7.71,25,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,687597,Jordan Beck,Toros del Este,SI,Sinker,Swinging Strike,97.3,2372.0,1,1,9.0,0.0,-6.19,25,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,687597,Jordan Beck,Toros del Este,SI,Sinker,Called Strike,96.0,2412.0,0,0,2.0,0.0,-5.24,25,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,687597,Jordan Beck,Toros del Este,FC,Cutter,Swinging Strike,88.0,2602.0,1,1,14.0,1.0,-8.41,25,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,SI,Sinker,Ball,91.0,2041.0,0,0,14.0,1.0,-7.14,23,26
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,699073,Thayron Liranzo,Toros del Este,SI,Sinker,"In play, run(s)",96.1,2339.0,1,0,1.0,0.0,-4.68,23,26
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FF,Four-Seam Fastball,Ball,97.8,2235.0,0,0,12.0,1.0,-3.91,28,26
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FC,Cutter,Foul,88.5,2479.0,1,0,9.0,0.0,-7.43,28,26
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FC,Cutter,Ball In Dirt,91.5,2545.0,0,0,14.0,1.0,-8.81,28,26
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FF,Four-Seam Fastball,Swinging Strike,96.5,2267.0,1,1,11.0,1.0,-3.97,28,26
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FF,Four-Seam Fastball,Ball,98.8,2302.0,0,0,13.0,1.0,-4.98,28,26
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FC,Cutter,Foul,90.0,2480.0,1,0,9.0,0.0,-6.88,28,26
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,690924,Braxton Fulford,Toros del Este,FF,Four-Seam Fastball,Swinging Strike,98.3,2294.0,1,1,11.0,1.0,-3.71,28,26
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,694211,Manuel Pena,Toros del Este,FF,Four-Seam Fastball,Swinging Strike,98.8,2373.0,1,1,2.0,0.0,-4.22,23,26
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,694211,Manuel Pena,Toros del Este,FF,Four-Seam Fastball,Called Strike,98.2,2351.0,0,0,7.0,0.0,-5.63,23,26
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,694211,Manuel Pena,Toros del Este,FF,Four-Seam Fastball,Ball,98.6,2390.0,0,0,12.0,1.0,-3.83,23,26
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,694211,Manuel Pena,Toros del Este,FC,Cutter,Swinging Strike (Blocked),90.8,2688.0,1,1,14.0,1.0,-8.58,23,26
+2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,593525,Orlando Calixte,Leones del Escogido,FF,Four-Seam Fastball,Ball,94.7,2416.0,0,0,13.0,1.0,-5.26,34,30
+2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,593525,Orlando Calixte,Leones del Escogido,FF,Four-Seam Fastball,Swinging Strike,95.9,2460.0,1,1,2.0,0.0,-4.88,34,30
+2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,593525,Orlando Calixte,Leones del Escogido,FF,Four-Seam Fastball,Swinging Strike,96.5,2507.0,1,1,7.0,0.0,-5.39,34,30
+2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,593525,Orlando Calixte,Leones del Escogido,FF,Four-Seam Fastball,Swinging Strike,96.2,2451.0,1,1,11.0,1.0,-3.62,34,30
+2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,665782,Luis De Los Santos,Leones del Escogido,FF,Four-Seam Fastball,Foul,96.1,2428.0,1,0,4.0,0.0,-5.1,28,30
+2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,665782,Luis De Los Santos,Leones del Escogido,FF,Four-Seam Fastball,Ball,96.9,2434.0,0,0,11.0,1.0,-3.13,28,30
+2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,665782,Luis De Los Santos,Leones del Escogido,FF,Four-Seam Fastball,Swinging Strike,96.0,2424.0,1,1,11.0,1.0,-4.22,28,30
+2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,665782,Luis De Los Santos,Leones del Escogido,FF,Four-Seam Fastball,"In play, out(s)",96.4,2440.0,1,0,11.0,1.0,-4.65,28,30
+2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,680642,Darlin Moquete,Leones del Escogido,FF,Four-Seam Fastball,Ball,96.1,2505.0,0,0,13.0,1.0,-5.98,27,30
+2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,680642,Darlin Moquete,Leones del Escogido,FF,Four-Seam Fastball,"In play, out(s)",95.9,2497.0,1,0,1.0,0.0,-4.58,27,30
+2026-12-13,851466,663989,Nick Vespi,Leones del Escogido,594694,Wilmer Difo,Toros del Este,FC,Cutter,Ball,87.4,2256.0,0,0,13.0,1.0,-8.63,34,31
+2026-12-13,851466,663989,Nick Vespi,Leones del Escogido,594694,Wilmer Difo,Toros del Este,FC,Cutter,Ball,87.8,2339.0,0,0,12.0,1.0,-6.19,34,31
+2026-12-13,851466,663989,Nick Vespi,Leones del Escogido,594694,Wilmer Difo,Toros del Este,FC,Cutter,"In play, out(s)",86.7,2270.0,1,0,2.0,0.0,-6.21,34,31
+2026-12-13,851466,663989,Nick Vespi,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,SL,Slider,Ball,79.9,2549.0,0,0,13.0,1.0,-9.22,31,31
+2026-12-13,851466,663989,Nick Vespi,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,SL,Slider,Ball,87.4,2334.0,0,0,12.0,1.0,-6.31,31,31
+2026-12-13,851466,663989,Nick Vespi,Leones del Escogido,622168,Yairo Muñoz,Toros del Este,FF,Four-Seam Fastball,"In play, out(s)",88.0,2321.0,1,0,9.0,0.0,-7.43,31,31
+2026-12-13,851466,663989,Nick Vespi,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,SL,Slider,Ball,79.4,2492.0,0,0,13.0,1.0,-9.12,27,31
+2026-12-13,851466,663989,Nick Vespi,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,CU,Curveball,Ball,78.3,2440.0,0,0,13.0,1.0,-11.29,27,31
+2026-12-13,851466,663989,Nick Vespi,Leones del Escogido,665482,Gilberto Celestino,Toros del Este,SL,Slider,"In play, out(s)",87.4,2296.0,1,0,1.0,0.0,-6.43,27,31
+2026-12-13,851466,683636,Juan Carela,Toros del Este,593647,Sócrates Brito,Leones del Escogido,FC,Cutter,Called Strike,89.2,2559.0,0,0,9.0,0.0,-6.58,34,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,593647,Sócrates Brito,Leones del Escogido,FC,Cutter,Foul,89.2,2638.0,1,0,8.0,0.0,-6.63,34,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,593647,Sócrates Brito,Leones del Escogido,CH,Changeup,Swinging Strike (Blocked),83.5,1016.0,1,1,14.0,1.0,-9.27,34,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,800305,Jesús  Báez,Leones del Escogido,FC,Cutter,Called Strike,88.1,2484.0,0,0,9.0,0.0,-7.34,21,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,800305,Jesús  Báez,Leones del Escogido,SL,Slider,"In play, out(s)",81.5,2747.0,1,0,3.0,0.0,-6.98,21,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,678594,Randy Florentino,Leones del Escogido,SI,Sinker,Called Strike,94.3,2362.0,0,0,9.0,0.0,-6.01,26,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,678594,Randy Florentino,Leones del Escogido,FC,Cutter,Ball,89.6,2613.0,0,0,14.0,1.0,-8.72,26,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,678594,Randy Florentino,Leones del Escogido,CH,Changeup,Swinging Strike,85.3,780.0,1,1,7.0,0.0,-7.92,26,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,678594,Randy Florentino,Leones del Escogido,SL,Slider,Ball,85.5,1085.0,0,0,14.0,1.0,-9.09,26,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,678594,Randy Florentino,Leones del Escogido,CH,Changeup,Ball,85.2,1711.0,0,0,13.0,1.0,-9.28,26,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,678594,Randy Florentino,Leones del Escogido,FF,Four-Seam Fastball,Ball,93.8,2430.0,0,0,11.0,1.0,-3.47,26,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,593523,Marco Hernández,Leones del Escogido,SI,Sinker,Called Strike,94.1,2341.0,0,0,5.0,0.0,-5.63,34,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,593523,Marco Hernández,Leones del Escogido,SI,Sinker,Ball,94.0,2247.0,0,0,11.0,1.0,-5.55,34,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,593523,Marco Hernández,Leones del Escogido,SL,Slider,"In play, out(s)",81.6,2687.0,1,0,5.0,0.0,-7.21,34,24
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,FF,Four-Seam Fastball,Called Strike,90.8,2261.0,0,0,2.0,0.0,-4.89,38,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,SI,Sinker,"In play, out(s)",90.2,2260.0,1,0,3.0,0.0,-5.35,38,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,SI,Sinker,Ball,91.3,2170.0,0,0,9.0,0.0,-5.89,35,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,FF,Four-Seam Fastball,Foul,90.8,2149.0,1,0,5.0,0.0,-5.26,35,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,FF,Four-Seam Fastball,Ball,85.5,1902.0,0,0,11.0,1.0,-5.64,35,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,SI,Sinker,"In play, out(s)",91.0,2203.0,1,0,5.0,0.0,-5.94,35,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,SI,Sinker,Called Strike,91.8,2165.0,0,0,2.0,0.0,-4.88,32,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,SI,Sinker,Foul Tip,91.4,2152.0,1,1,11.0,1.0,-5.49,32,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,CH,Changeup,Ball,86.4,2073.0,0,0,13.0,1.0,-8.05,32,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,CH,Changeup,Swinging Strike,85.7,2035.0,1,1,13.0,1.0,-6.89,32,28
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,SI,Sinker,Ball,93.3,2412.0,0,0,14.0,1.0,-7.17,27,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,SI,Sinker,Swinging Strike,93.2,2386.0,1,1,14.0,1.0,-7.14,27,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,CH,Changeup,"In play, no out",86.9,1875.0,1,0,7.0,0.0,-7.47,27,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,SI,Sinker,Foul,93.7,2430.0,1,0,14.0,1.0,-6.22,27,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,SI,Sinker,Ball,92.6,2387.0,0,0,12.0,1.0,-5.56,27,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,SI,Sinker,"In play, out(s)",93.2,2381.0,1,0,4.0,0.0,-5.44,27,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,93.4,2569.0,0,0,14.0,1.0,-4.87,30,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,SI,Sinker,Foul,93.1,2337.0,1,0,8.0,0.0,-5.86,30,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,SL,Slider,Swinging Strike,81.3,2770.0,1,1,14.0,1.0,-8.06,30,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,SI,Sinker,Foul Tip,89.2,1979.0,1,1,13.0,1.0,-6.14,30,29
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,SI,Sinker,"In play, no out",91.0,2265.0,1,0,8.0,0.0,-6.22,33,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,SI,Sinker,Foul,90.5,2098.0,1,0,5.0,0.0,-5.55,26,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,SL,Slider,Ball,82.8,2169.0,0,0,13.0,1.0,-8.0,26,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,FF,Four-Seam Fastball,"In play, out(s)",90.8,2157.0,1,0,6.0,0.0,-5.53,26,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,FF,Four-Seam Fastball,"In play, out(s)",90.7,2155.0,1,0,2.0,0.0,-4.84,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SL,Slider,Foul,85.1,2219.0,1,0,13.0,1.0,-8.13,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SL,Slider,Ball,84.4,2173.0,0,0,14.0,1.0,-8.37,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SL,Slider,Foul,83.8,2223.0,1,0,13.0,1.0,-8.16,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SL,Slider,Ball In Dirt,84.4,2213.0,0,0,14.0,1.0,-9.72,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SI,Sinker,Hit By Pitch,92.1,2270.0,0,0,14.0,1.0,-5.47,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,592692,Mel Rojas Jr.,Tigres del Licey,FF,Four-Seam Fastball,Called Strike,91.3,2265.0,0,0,2.0,0.0,-4.79,36,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,592692,Mel Rojas Jr.,Tigres del Licey,SL,Slider,"In play, out(s)",84.8,2291.0,1,0,4.0,0.0,-7.43,36,28
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,SI,Sinker,Foul,92.9,2328.0,1,0,11.0,1.0,-5.78,35,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,SI,Sinker,Ball,93.5,2323.0,0,0,11.0,1.0,-5.0,35,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,SI,Sinker,Swinging Strike,94.1,2324.0,1,1,5.0,0.0,-5.34,35,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,SI,Sinker,Ball,94.5,2379.0,0,0,11.0,1.0,-4.47,35,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,SI,Sinker,Swinging Strike,88.6,1756.0,1,1,13.0,1.0,-7.62,35,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,SL,Slider,Foul,81.7,2651.0,1,0,9.0,0.0,-6.79,28,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,SL,Slider,Called Strike,80.5,2612.0,0,0,4.0,0.0,-6.78,28,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,SI,Sinker,Swinging Strike (Blocked),88.8,1892.0,1,1,14.0,1.0,-7.87,28,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SI,Sinker,"In play, out(s)",93.4,2362.0,1,0,2.0,0.0,-4.97,32,29
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,691292,Angel Ortiz,Tigres del Licey,SI,Sinker,Swinging Strike,92.4,2291.0,1,1,11.0,1.0,-4.09,24,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,691292,Angel Ortiz,Tigres del Licey,SL,Slider,Called Strike,84.9,2222.0,0,0,7.0,0.0,-7.91,24,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,691292,Angel Ortiz,Tigres del Licey,SL,Slider,Foul,83.2,2345.0,1,0,14.0,1.0,-8.82,24,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,691292,Angel Ortiz,Tigres del Licey,SL,Slider,Foul,83.7,2285.0,1,0,9.0,0.0,-7.97,24,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,691292,Angel Ortiz,Tigres del Licey,CH,Changeup,Ball,85.4,2097.0,0,0,13.0,1.0,-8.73,24,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,691292,Angel Ortiz,Tigres del Licey,CH,Changeup,Foul,87.0,2020.0,1,0,11.0,1.0,-5.63,24,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,691292,Angel Ortiz,Tigres del Licey,SL,Slider,"In play, no out",83.7,2190.0,1,0,5.0,0.0,-7.2,24,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,SI,Sinker,Foul,91.7,2284.0,1,0,1.0,0.0,-4.78,38,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,SI,Sinker,Ball,91.5,2207.0,0,0,12.0,1.0,-4.75,38,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,SL,Slider,Foul Bunt,83.4,2202.0,1,0,4.0,0.0,-8.08,38,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,CH,Changeup,"In play, no out",85.6,2114.0,1,0,4.0,0.0,-6.12,38,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,SL,Slider,Ball,84.1,2140.0,0,0,14.0,1.0,-8.39,35,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,SI,Sinker,"In play, out(s)",91.1,2171.0,1,0,12.0,1.0,-4.47,35,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,FF,Four-Seam Fastball,Called Strike,91.3,2173.0,0,0,1.0,0.0,-5.1,32,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,SI,Sinker,Swinging Strike,90.9,2223.0,1,1,1.0,0.0,-5.37,32,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,CH,Changeup,Ball,87.4,2032.0,0,0,11.0,1.0,-6.11,32,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,SL,Slider,Foul,84.0,2236.0,1,0,14.0,1.0,-7.57,32,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,CH,Changeup,Swinging Strike,86.2,2150.0,1,1,7.0,0.0,-6.77,32,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,SI,Sinker,Foul,91.8,2264.0,1,0,4.0,0.0,-5.4,33,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,CH,Changeup,"In play, run(s)",86.2,2083.0,1,0,1.0,0.0,-5.91,33,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,SI,Sinker,Called Strike,92.2,2270.0,0,0,7.0,0.0,-5.95,26,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,SL,Slider,"In play, no out",85.0,2270.0,1,0,4.0,0.0,-7.1,26,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SI,Sinker,Called Strike,90.3,2257.0,0,0,9.0,0.0,-6.0,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SL,Slider,Foul,84.0,2314.0,1,0,13.0,1.0,-7.21,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SI,Sinker,Foul,92.3,2165.0,1,0,11.0,1.0,-4.76,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SL,Slider,Foul,84.1,2167.0,1,0,9.0,0.0,-8.22,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SI,Sinker,Foul,92.3,2193.0,1,0,12.0,1.0,-5.28,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,FF,Four-Seam Fastball,Foul,92.0,2191.0,1,0,11.0,1.0,-4.36,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SL,Slider,Foul,84.2,2198.0,1,0,7.0,0.0,-8.09,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SL,Slider,Foul,83.6,2299.0,1,0,14.0,1.0,-8.08,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SL,Slider,Foul,83.6,2286.0,1,0,6.0,0.0,-7.45,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SL,Slider,Foul Tip,84.1,2211.0,1,1,5.0,0.0,-7.43,31,28
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SI,Sinker,Ball,92.7,2311.0,0,0,13.0,1.0,-5.89,31,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,CU,Curveball,Ball,78.3,2559.0,0,0,1.0,0.0,-6.38,31,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SI,Sinker,Ball,92.6,2208.0,0,0,11.0,1.0,-4.36,31,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SI,Sinker,Ball,91.9,2270.0,0,0,14.0,1.0,-5.97,31,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,CU,Curveball,Called Strike,80.2,2576.0,0,0,5.0,0.0,-7.39,23,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,CH,Changeup,Ball,88.0,1898.0,0,0,13.0,1.0,-8.51,23,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,CH,Changeup,Foul,87.1,1927.0,1,0,7.0,0.0,-7.02,23,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,SL,Slider,Hit By Pitch,83.0,2782.0,0,0,14.0,1.0,-8.9,23,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,SI,Sinker,"In play, out(s)",92.9,2280.0,1,0,8.0,0.0,-6.45,24,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,SL,Slider,Hit By Pitch,81.6,2683.0,0,0,14.0,1.0,-9.05,27,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,SI,Sinker,"In play, run(s)",93.8,2364.0,1,0,8.0,0.0,-6.28,27,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,SI,Sinker,Ball,89.4,2075.0,0,0,14.0,1.0,-7.39,30,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,SI,Sinker,Called Strike,94.8,2464.0,0,0,6.0,0.0,-5.41,30,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,SI,Sinker,Ball,94.0,2436.0,0,0,13.0,1.0,-5.84,30,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,CH,Changeup,Ball,88.1,2056.0,0,0,13.0,1.0,-7.41,30,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,FC,Cutter,Called Strike,90.3,2495.0,0,0,4.0,0.0,-5.71,30,29
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,SI,Sinker,"In play, run(s)",95.3,2476.0,1,0,9.0,0.0,-5.77,30,29
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,SI,Sinker,Foul Tip,95.6,2389.0,1,1,14.0,1.0,-6.0,35,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,SI,Sinker,Ball,93.8,2307.0,0,0,13.0,1.0,-5.67,35,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,SI,Sinker,Foul,94.6,2356.0,1,0,9.0,0.0,-5.54,35,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,FF,Four-Seam Fastball,"In play, run(s)",96.3,2338.0,1,0,14.0,1.0,-6.14,35,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,SI,Sinker,Ball,97.1,2392.0,0,0,8.0,0.0,-6.58,28,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,SI,Sinker,Ball,95.6,2486.0,0,0,13.0,1.0,-5.96,28,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,SI,Sinker,Ball,95.4,2471.0,0,0,13.0,1.0,-6.66,28,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,SI,Sinker,Called Strike,94.3,2444.0,0,0,7.0,0.0,-6.09,28,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,SI,Sinker,Ball,94.2,2432.0,0,0,13.0,1.0,-6.76,28,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SI,Sinker,Called Strike,95.3,2482.0,0,0,4.0,0.0,-5.86,32,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,FC,Cutter,Ball,87.3,2974.0,0,0,14.0,1.0,-8.58,32,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SI,Sinker,Ball,95.1,2480.0,0,0,14.0,1.0,-6.22,32,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SI,Sinker,Swinging Strike,94.8,2445.0,1,1,13.0,1.0,-6.49,32,25
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SI,Sinker,"In play, out(s)",97.1,2543.0,1,0,8.0,0.0,-6.92,32,25
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SI,Sinker,Called Strike,90.5,2125.0,0,0,2.0,0.0,-5.28,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SL,Slider,Ball,84.4,2279.0,0,0,14.0,1.0,-8.78,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SL,Slider,"In play, out(s)",83.6,2226.0,1,0,7.0,0.0,-7.96,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,592692,Mel Rojas Jr.,Tigres del Licey,SL,Slider,Swinging Strike,83.1,2177.0,1,1,8.0,0.0,-7.84,36,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,592692,Mel Rojas Jr.,Tigres del Licey,SL,Slider,Ball,84.5,2281.0,0,0,14.0,1.0,-9.32,36,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,592692,Mel Rojas Jr.,Tigres del Licey,SL,Slider,Ball,83.8,2177.0,0,0,14.0,1.0,-9.75,36,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,592692,Mel Rojas Jr.,Tigres del Licey,SI,Sinker,"In play, out(s)",90.6,2129.0,1,0,8.0,0.0,-6.18,36,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,691292,Angel Ortiz,Tigres del Licey,SL,Slider,Called Strike,84.2,2240.0,0,0,13.0,1.0,-8.12,24,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,691292,Angel Ortiz,Tigres del Licey,SL,Slider,Ball,84.8,2260.0,0,0,14.0,1.0,-9.53,24,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,691292,Angel Ortiz,Tigres del Licey,SL,Slider,"In play, out(s)",83.1,2147.0,1,0,4.0,0.0,-7.36,24,28
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SI,Sinker,Called Strike,94.2,2379.0,0,0,6.0,0.0,-5.35,31,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SL,Slider,Ball,85.9,2429.0,0,0,13.0,1.0,-9.1,31,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,FF,Four-Seam Fastball,Called Strike,94.6,2387.0,0,0,1.0,0.0,-5.25,31,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SL,Slider,Ball,85.4,2368.0,0,0,13.0,1.0,-8.59,31,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,94.3,2374.0,0,0,13.0,1.0,-6.24,31,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,92.1,2346.0,0,0,13.0,1.0,-6.22,31,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,95.0,2335.0,1,0,4.0,0.0,-5.63,23,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,94.2,2363.0,1,0,4.0,0.0,-5.45,23,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,SI,Sinker,Called Strike,95.1,2359.0,0,0,8.0,0.0,-6.51,23,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,93.5,2327.0,1,0,4.0,0.0,-6.17,24,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,SL,Slider,Ball,84.6,2347.0,0,0,13.0,1.0,-9.05,24,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,SI,Sinker,Ball,94.6,2386.0,0,0,13.0,1.0,-6.71,24,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,SI,Sinker,Ball,94.8,2401.0,0,0,13.0,1.0,-6.65,24,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,94.6,2332.0,1,0,3.0,0.0,-5.26,24,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,FF,Four-Seam Fastball,Called Strike,95.6,2407.0,0,0,4.0,0.0,-5.48,24,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,SL,Slider,Ball,86.1,2227.0,0,0,13.0,1.0,-8.04,27,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,SI,Sinker,Ball,94.3,2351.0,0,0,13.0,1.0,-6.87,27,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,92.8,2301.0,1,0,2.0,0.0,-4.93,27,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,SI,Sinker,Foul,93.5,2384.0,1,0,7.0,0.0,-6.25,27,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,SL,Slider,Ball,85.1,2259.0,0,0,13.0,1.0,-8.59,27,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,95.0,2360.0,1,0,4.0,0.0,-5.49,27,26
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,FF,Four-Seam Fastball,"In play, no out",95.6,2433.0,1,0,13.0,1.0,-6.16,27,26
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,SL,Slider,Swinging Strike,83.3,2421.0,1,1,14.0,1.0,-9.22,27,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,SI,Sinker,Foul,95.2,2379.0,1,0,1.0,0.0,-4.6,27,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,SL,Slider,"In play, run(s)",84.4,2548.0,1,0,14.0,1.0,-7.71,27,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,SI,Sinker,Ball,96.1,2498.0,0,0,11.0,1.0,-4.24,30,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,SI,Sinker,"In play, out(s)",94.1,2420.0,1,0,8.0,0.0,-5.4,30,30
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,SI,Sinker,Ball,90.7,2268.0,0,0,11.0,1.0,-4.71,38,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,SI,Sinker,"In play, no out",89.7,2229.0,1,0,2.0,0.0,-5.04,38,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,FF,Four-Seam Fastball,Ball,89.5,2143.0,0,0,11.0,1.0,-5.1,35,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,FF,Four-Seam Fastball,Ball,90.0,2148.0,0,0,11.0,1.0,-5.22,35,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,FF,Four-Seam Fastball,Foul,90.7,2172.0,1,0,2.0,0.0,-4.9,35,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,SL,Slider,Swinging Strike,83.7,2207.0,1,1,13.0,1.0,-8.39,35,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,SL,Slider,"In play, out(s)",83.5,2245.0,1,0,9.0,0.0,-8.15,35,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,SI,Sinker,"In play, out(s)",92.6,2063.0,1,0,8.0,0.0,-6.07,32,28
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,SL,Slider,Foul,82.1,2573.0,1,0,7.0,0.0,-7.9,35,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,94.8,2420.0,0,0,11.0,1.0,-3.33,35,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,SI,Sinker,Ball,93.9,2438.0,0,0,11.0,1.0,-4.64,35,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,SI,Sinker,"In play, out(s)",95.0,2453.0,1,0,1.0,0.0,-4.25,35,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,CU,Curveball,Foul Bunt,82.9,2527.0,1,0,6.0,0.0,-7.97,28,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,CU,Curveball,Ball,82.0,2568.0,0,0,11.0,1.0,-6.31,28,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,SL,Slider,Ball,83.9,2543.0,0,0,14.0,1.0,-8.63,28,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,95.7,2549.0,0,0,14.0,1.0,-5.27,28,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,FF,Four-Seam Fastball,"In play, out(s)",95.4,2521.0,1,0,2.0,0.0,-4.12,28,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SL,Slider,Called Strike,83.7,2598.0,0,0,7.0,0.0,-8.35,32,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SL,Slider,Swinging Strike,84.6,2655.0,1,1,14.0,1.0,-8.07,32,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SL,Slider,Ball,84.1,2626.0,0,0,12.0,1.0,-6.64,32,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SI,Sinker,"In play, no out",95.7,2473.0,1,0,7.0,0.0,-5.52,32,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,93.8,2307.0,0,0,11.0,1.0,-3.77,31,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SL,Slider,Called Strike,82.5,2454.0,0,0,4.0,0.0,-7.22,31,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SL,Slider,Foul,84.3,2551.0,1,0,8.0,0.0,-7.48,31,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SL,Slider,Ball,82.4,2455.0,0,0,11.0,1.0,-6.62,31,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,CU,Curveball,Foul,82.1,2482.0,1,0,6.0,0.0,-7.76,31,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,95.2,2458.0,1,0,13.0,1.0,-5.85,31,30
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SL,Slider,Swinging Strike (Blocked),83.9,2499.0,1,1,14.0,1.0,-8.97,31,30
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,SI,Sinker,Called Strike,90.3,2194.0,0,0,1.0,0.0,-5.36,33,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,FF,Four-Seam Fastball,"In play, out(s)",91.2,2240.0,1,0,12.0,1.0,-4.25,33,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,FF,Four-Seam Fastball,Ball,91.8,2261.0,0,0,14.0,1.0,-5.27,26,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,FF,Four-Seam Fastball,Foul,91.4,2267.0,1,0,5.0,0.0,-5.28,26,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,SL,Slider,Ball,84.5,2173.0,0,0,14.0,1.0,-9.28,26,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,SL,Slider,Foul,83.4,2190.0,1,0,5.0,0.0,-6.94,26,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,SL,Slider,Ball,84.3,2220.0,0,0,14.0,1.0,-9.89,26,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,FF,Four-Seam Fastball,"In play, run(s)",92.0,2122.0,1,0,7.0,0.0,-5.53,26,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SI,Sinker,Foul,91.1,2174.0,1,0,6.0,0.0,-5.66,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,FC,Cutter,Foul,85.6,2206.0,1,0,14.0,1.0,-7.61,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SL,Slider,Foul,84.2,2149.0,1,0,7.0,0.0,-7.98,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SL,Slider,Ball,84.3,2211.0,0,0,14.0,1.0,-9.27,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SL,Slider,Foul,84.8,2265.0,1,0,9.0,0.0,-8.29,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,FC,Cutter,Swinging Strike,85.0,2415.0,1,1,13.0,1.0,-7.26,31,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SI,Sinker,Called Strike,93.5,2207.0,0,0,6.0,0.0,-5.58,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,FF,Four-Seam Fastball,Ball,93.3,2210.0,0,0,12.0,1.0,-4.83,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,FC,Cutter,Foul,85.7,2321.0,1,0,14.0,1.0,-7.54,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SL,Slider,Ball,84.5,2199.0,0,0,14.0,1.0,-8.58,25,28
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SL,Slider,Swinging Strike,84.8,2254.0,1,1,11.0,1.0,-6.83,25,28
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,SI,Sinker,Called Strike,92.9,2210.0,0,0,9.0,0.0,-5.9,23,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,CU,Curveball,Swinging Strike,75.5,2218.0,1,1,13.0,1.0,-10.26,23,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,93.0,2284.0,0,0,11.0,1.0,-5.35,23,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,CU,Curveball,Ball,82.3,1531.0,0,0,11.0,1.0,-6.95,23,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,92.9,2308.0,0,0,13.0,1.0,-7.3,23,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,FF,Four-Seam Fastball,"In play, out(s)",92.1,2247.0,1,0,8.0,0.0,-5.19,23,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,92.6,2197.0,1,0,11.0,1.0,-4.25,24,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,FF,Four-Seam Fastball,Swinging Strike,93.1,2243.0,1,1,11.0,1.0,-4.18,24,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,93.0,2232.0,1,0,11.0,1.0,-5.11,24,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,SL,Slider,Swinging Strike,82.9,960.0,1,1,11.0,1.0,-6.06,24,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,93.5,2152.0,0,0,14.0,1.0,-6.6,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,FF,Four-Seam Fastball,Called Strike,92.9,2204.0,0,0,9.0,0.0,-5.58,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,FF,Four-Seam Fastball,Called Strike,92.2,2225.0,0,0,13.0,1.0,-5.55,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,CU,Curveball,Ball,78.2,2422.0,0,0,13.0,1.0,-11.22,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,92.8,2222.0,1,0,5.0,0.0,-5.3,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,CU,Curveball,Ball,80.1,755.0,0,0,11.0,1.0,-5.5,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,672642,Steward Berroa,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,92.5,2142.0,0,0,11.0,1.0,-5.02,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,92.3,2350.0,0,0,11.0,1.0,-5.09,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,FF,Four-Seam Fastball,Called Strike,90.7,2282.0,0,0,8.0,0.0,-5.59,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,CU,Curveball,Swinging Strike,75.3,2382.0,1,1,8.0,0.0,-10.13,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,CU,Curveball,Ball,77.2,2498.0,0,0,13.0,1.0,-11.38,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,93.5,2287.0,1,0,11.0,1.0,-4.9,27,27
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,677649,Ezequiel Duran,Aguilas Cibaenas,CU,Curveball,"In play, out(s)",76.6,2287.0,1,0,1.0,0.0,-8.24,27,27
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,592692,Mel Rojas Jr.,Tigres del Licey,FC,Cutter,Ball,95.0,2207.0,0,0,12.0,1.0,-4.44,36,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,592692,Mel Rojas Jr.,Tigres del Licey,FC,Cutter,Called Strike,94.7,2137.0,0,0,7.0,0.0,-5.52,36,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,592692,Mel Rojas Jr.,Tigres del Licey,FC,Cutter,"In play, out(s)",95.5,2201.0,1,0,8.0,0.0,-5.32,36,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,609280,Miguel Andujar,Tigres del Licey,SI,Sinker,Ball,94.5,2276.0,0,0,13.0,1.0,-6.13,31,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,609280,Miguel Andujar,Tigres del Licey,SI,Sinker,"In play, out(s)",93.8,2172.0,1,0,2.0,0.0,-4.36,31,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,SI,Sinker,Called Strike,96.1,2300.0,0,0,7.0,0.0,-5.43,38,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,CU,Curveball,Hit By Pitch,82.1,2677.0,0,0,13.0,1.0,-11.25,38,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,SI,Sinker,Foul,93.9,2207.0,1,0,3.0,0.0,-4.56,35,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,FF,Four-Seam Fastball,Ball,96.0,2269.0,0,0,12.0,1.0,-3.41,35,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,SI,Sinker,Foul,93.5,2155.0,1,0,12.0,1.0,-3.14,35,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,CU,Curveball,Foul,81.3,2794.0,1,0,4.0,0.0,-8.96,35,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,CU,Curveball,Ball,82.1,2775.0,0,0,13.0,1.0,-10.55,35,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,SI,Sinker,Ball,94.0,2220.0,0,0,11.0,1.0,-4.47,35,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,SI,Sinker,Foul,95.5,2365.0,1,0,11.0,1.0,-3.55,35,30
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,SI,Sinker,Foul,95.8,2338.0,1,0,12.0,1.0,-3.27,35,30
+2026-12-13,851548,672767,Deury Carrasco,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,FC,Cutter,Ball,86.8,2360.0,0,0,14.0,1.0,-7.7,32,27
+2026-12-13,851548,672767,Deury Carrasco,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,SI,Sinker,Called Strike,93.3,2199.0,0,0,2.0,0.0,-4.47,32,27
+2026-12-13,851548,672767,Deury Carrasco,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,CU,Curveball,Swinging Strike,79.8,2582.0,1,1,14.0,1.0,-8.99,32,27
+2026-12-13,851548,672767,Deury Carrasco,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,SL,Slider,Ball,81.9,2685.0,0,0,14.0,1.0,-7.9,32,27
+2026-12-13,851548,672767,Deury Carrasco,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,CU,Curveball,Ball,80.6,2601.0,0,0,14.0,1.0,-8.62,32,27
+2026-12-13,851548,672767,Deury Carrasco,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,SI,Sinker,Hit By Pitch,94.7,2174.0,0,0,11.0,1.0,-2.99,32,27
+2026-12-13,851548,672767,Deury Carrasco,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,SL,Slider,Ball,85.1,2338.0,0,0,11.0,1.0,-6.27,33,27
+2026-12-13,851548,672767,Deury Carrasco,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,SI,Sinker,Foul,95.0,2201.0,1,0,6.0,0.0,-5.5,33,27
+2026-12-13,851548,672767,Deury Carrasco,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,SI,Sinker,"In play, out(s)",94.3,2101.0,1,0,3.0,0.0,-3.98,33,27
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,CU,Curveball,Ball,81.9,2181.0,0,0,13.0,1.0,-7.95,30,34
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,FF,Four-Seam Fastball,Foul,94.5,2292.0,1,0,4.0,0.0,-4.42,30,34
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,94.5,2285.0,0,0,13.0,1.0,-4.8,30,34
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,SI,Sinker,Called Strike,94.3,2328.0,0,0,13.0,1.0,-5.55,30,34
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,FF,Four-Seam Fastball,Ball,95.2,2365.0,0,0,14.0,1.0,-6.56,30,34
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,642451,Luis Liberato,Aguilas Cibaenas,FF,Four-Seam Fastball,"In play, out(s)",93.4,2260.0,1,0,4.0,0.0,-4.11,30,34
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,573669,Aderlin Rodríguez,Aguilas Cibaenas,FF,Four-Seam Fastball,"In play, out(s)",93.0,2102.0,1,0,5.0,0.0,-4.76,35,34
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,665750,Leody Taveras,Aguilas Cibaenas,FF,Four-Seam Fastball,"In play, no out",94.6,2401.0,1,0,1.0,0.0,-3.62,28,34
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,FF,Four-Seam Fastball,Called Strike,93.5,2269.0,0,0,3.0,0.0,-4.2,32,34
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SL,Slider,Ball,83.9,2328.0,0,0,14.0,1.0,-8.66,32,34
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SL,Slider,Called Strike,82.1,2237.0,0,0,8.0,0.0,-7.27,32,34
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,669289,Santiago Espinal,Aguilas Cibaenas,SL,Slider,"In play, out(s)",83.6,2225.0,1,0,5.0,0.0,-7.27,32,34
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,SI,Sinker,Called Strike,93.1,2321.0,0,0,8.0,0.0,-5.73,26,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,FF,Four-Seam Fastball,Called Strike,93.3,2391.0,0,0,4.0,0.0,-4.78,26,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,CU,Curveball,Ball,79.8,2905.0,0,0,14.0,1.0,-9.73,26,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,SL,Slider,Foul,80.4,2882.0,1,0,13.0,1.0,-8.36,26,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,FF,Four-Seam Fastball,Foul,95.2,2441.0,1,0,14.0,1.0,-5.34,26,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,CU,Curveball,Ball,80.5,2955.0,0,0,13.0,1.0,-9.37,26,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,FF,Four-Seam Fastball,Ball,95.1,2338.0,0,0,14.0,1.0,-5.53,26,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,FF,Four-Seam Fastball,"In play, out(s)",94.1,2319.0,1,0,13.0,1.0,-5.8,26,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,FF,Four-Seam Fastball,"In play, no out",93.7,2377.0,1,0,4.0,0.0,-5.07,31,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,CU,Curveball,Called Strike,80.8,2810.0,0,0,9.0,0.0,-7.76,25,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SI,Sinker,Ball,94.4,2357.0,0,0,13.0,1.0,-5.08,25,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,CU,Curveball,"In play, out(s)",80.4,2932.0,1,0,6.0,0.0,-8.0,25,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,592692,Mel Rojas Jr.,Tigres del Licey,FF,Four-Seam Fastball,"In play, no out",93.3,2325.0,1,0,7.0,0.0,-5.52,36,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,609280,Miguel Andujar,Tigres del Licey,SI,Sinker,Ball,93.5,2257.0,0,0,13.0,1.0,-6.52,31,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,609280,Miguel Andujar,Tigres del Licey,CU,Curveball,Called Strike,79.9,2825.0,0,0,7.0,0.0,-7.94,31,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,609280,Miguel Andujar,Tigres del Licey,CU,Curveball,Called Strike,79.4,2902.0,0,0,9.0,0.0,-8.59,31,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,609280,Miguel Andujar,Tigres del Licey,CU,Curveball,Ball,80.3,3153.0,0,0,14.0,1.0,-9.21,31,29
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,609280,Miguel Andujar,Tigres del Licey,CU,Curveball,Swinging Strike,78.4,2980.0,1,1,8.0,0.0,-8.65,31,29
+2026-12-13,851548,680970,Andrew Pérez,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,FF,Four-Seam Fastball,Called Strike,91.5,2345.0,0,0,1.0,0.0,-4.74,31,29
+2026-12-13,851548,680970,Andrew Pérez,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SL,Slider,Ball,85.9,2230.0,0,0,13.0,1.0,-8.62,31,29
+2026-12-13,851548,680970,Andrew Pérez,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SL,Slider,Foul,83.0,2190.0,1,0,12.0,1.0,-7.22,31,29
+2026-12-13,851548,680970,Andrew Pérez,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SL,Slider,Ball,86.8,2299.0,0,0,13.0,1.0,-8.4,31,29
+2026-12-13,851548,680970,Andrew Pérez,Tigres del Licey,641555,J.C. Escarra,Aguilas Cibaenas,SI,Sinker,"In play, out(s)",91.8,2122.0,1,0,9.0,0.0,-6.3,31,29
+2026-12-13,851548,680970,Andrew Pérez,Tigres del Licey,691182,Adael Amador,Aguilas Cibaenas,SL,Slider,"In play, out(s)",85.8,2222.0,1,0,9.0,0.0,-7.58,23,29
+2026-12-13,851548,680970,Andrew Pérez,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,SL,Slider,Called Strike,84.7,2223.0,0,0,2.0,0.0,-7.16,24,29
+2026-12-13,851548,680970,Andrew Pérez,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,SL,Slider,Ball,84.9,2131.0,0,0,14.0,1.0,-7.63,24,29
+2026-12-13,851548,680970,Andrew Pérez,Tigres del Licey,691001,Robert Moore,Aguilas Cibaenas,SI,Sinker,"In play, out(s)",93.4,2108.0,1,0,12.0,1.0,-5.73,24,29
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,FC,Cutter,Called Strike,88.3,2724.0,0,0,5.0,0.0,-6.36,38,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,FC,Cutter,Called Strike,90.0,2660.0,0,0,4.0,0.0,-6.91,38,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,FC,Cutter,Ball,89.4,2911.0,0,0,14.0,1.0,-9.16,38,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,516631,Gustavo Nunez,Tigres del Licey,FF,Four-Seam Fastball,Hit By Pitch,95.9,2758.0,0,0,12.0,1.0,-3.98,38,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,FF,Four-Seam Fastball,Called Strike,97.2,2644.0,0,0,4.0,0.0,-4.88,35,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,FF,Four-Seam Fastball,Foul,98.1,2668.0,1,0,11.0,1.0,-3.58,35,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,542436,Cristhian Adames,Tigres del Licey,FC,Cutter,"In play, out(s)",90.6,2683.0,1,0,14.0,1.0,-8.21,35,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,FF,Four-Seam Fastball,Swinging Strike,97.9,2628.0,1,1,5.0,0.0,-4.89,32,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,FF,Four-Seam Fastball,Ball,98.5,2774.0,0,0,11.0,1.0,-2.4,32,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,FF,Four-Seam Fastball,Ball,98.2,2670.0,0,0,14.0,1.0,-5.29,32,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,FC,Cutter,Called Strike,88.7,2613.0,0,0,7.0,0.0,-7.43,32,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,FC,Cutter,Foul,90.3,2747.0,1,0,5.0,0.0,-6.92,32,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,609274,Elier Hernandez,Tigres del Licey,FF,Four-Seam Fastball,Foul Tip,97.7,2703.0,1,1,6.0,0.0,-4.95,32,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,FF,Four-Seam Fastball,Foul,98.3,2708.0,1,0,12.0,1.0,-3.81,33,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,FF,Four-Seam Fastball,Ball,98.6,2858.0,0,0,12.0,1.0,-4.73,33,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,FC,Cutter,Ball,88.6,2674.0,0,0,11.0,1.0,-6.59,33,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,666971,Lourdes Gurriel Jr.,Tigres del Licey,SI,Sinker,"In play, run(s)",98.1,2768.0,1,0,12.0,1.0,-4.34,33,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,671213,Triston Casas,Tigres del Licey,FF,Four-Seam Fastball,"In play, no out",98.7,2894.0,1,0,9.0,0.0,-5.2,26,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,SI,Sinker,Foul,98.7,2721.0,1,0,2.0,0.0,-4.6,31,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,FC,Cutter,Ball,87.8,2641.0,0,0,11.0,1.0,-6.74,31,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,FC,Cutter,Ball,86.7,2692.0,0,0,11.0,1.0,-6.68,31,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,FC,Cutter,Swinging Strike,89.0,2570.0,1,1,9.0,0.0,-7.53,31,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,FC,Cutter,Foul,88.4,2673.0,1,0,6.0,0.0,-7.16,31,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,642336,Francisco Mejía,Tigres del Licey,FF,Four-Seam Fastball,Hit By Pitch,96.6,2628.0,0,0,12.0,1.0,-4.25,31,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,SI,Sinker,Ball,97.8,2800.0,0,0,14.0,1.0,-5.16,25,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,FC,Cutter,Called Strike,87.2,2775.0,0,0,4.0,0.0,-6.93,25,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,FC,Cutter,Foul,89.3,2666.0,1,0,2.0,0.0,-6.07,25,32
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,677595,Ronny Mauricio,Tigres del Licey,FC,Cutter,Swinging Strike,89.0,1662.0,1,1,13.0,1.0,-9.23,25,32

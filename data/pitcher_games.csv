@@ -1805,3 +1805,40 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-12-12,851420,681808,Chris Vallimont,Toros del Este,11,1,29
 2026-12-12,851420,666007,Deyni Olivero,Toros del Este,9,0,28
 2026-12-12,851420,663535,Juan Hillman,Toros del Este,2,1,29
+2026-12-13,851510,665733,Antonio Santos,Gigantes del Cibao,12,2,30
+2026-12-13,851510,570663,Hansel Robles,Gigantes del Cibao,3,1,36
+2026-12-13,851510,666802,Joel Cesar,Gigantes del Cibao,3,1,30
+2026-12-13,851510,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
+2026-12-13,851510,682445,Domingo Gonzalez,Gigantes del Cibao,3,0,27
+2026-12-13,851510,622256,Patrick Weigel,Estrellas Orientales,3,0,32
+2026-12-13,851510,686228,Juan Burgos,Estrellas Orientales,2,0,26
+2026-12-13,851510,545333,Trevor Bauer,Estrellas Orientales,18,1,35
+2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,0,1,35
+2026-12-13,851510,692404,Darlin Saladin,Estrellas Orientales,3,0,23
+2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,1,0,25
+2026-12-13,851466,683636,Juan Carela,Toros del Este,3,0,24
+2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,3,0,30
+2026-12-13,851466,592361,Evan Grills,Toros del Este,1,2,34
+2026-12-13,851466,642759,Julian Fernández,Toros del Este,3,0,31
+2026-12-13,851466,672710,Roansy Contreras,Toros del Este,15,1,27
+2026-12-13,851466,570488,Phillips Valdez,Toros del Este,2,0,35
+2026-12-13,851466,663989,Nick Vespi,Leones del Escogido,3,0,31
+2026-12-13,851466,684083,Jorge Gonzalez,Leones del Escogido,3,0,24
+2026-12-13,851466,691172,Yosver Zulueta,Leones del Escogido,2,0,28
+2026-12-13,851466,641632,Conner Greene,Leones del Escogido,3,2,31
+2026-12-13,851466,663723,Derek West,Leones del Escogido,1,2,30
+2026-12-13,851466,692285,Luis Guerrero,Leones del Escogido,2,0,26
+2026-12-13,851466,666659,Sauryn Lao,Leones del Escogido,12,4,27
+2026-12-13,851466,691548,Rolddy Muñoz,Leones del Escogido,1,3,26
+2026-12-13,851548,680970,Andrew Pérez,Tigres del Licey,3,0,29
+2026-12-13,851548,679025,Jordi Martinez,Tigres del Licey,2,2,26
+2026-12-13,851548,661383,Oliver Ortega,Tigres del Licey,4,0,30
+2026-12-13,851548,845219,Koh Nakagawa,Tigres del Licey,3,0,27
+2026-12-13,851548,600914,Ulises Joaquin,Tigres del Licey,3,0,34
+2026-12-13,851548,679922,Carlos Duran,Tigres del Licey,2,0,25
+2026-12-13,851548,658431,Adonis Medina,Tigres del Licey,7,4,29
+2026-12-13,851548,625510,Erick Mejia,Aguilas Cibaenas,3,1,32
+2026-12-13,851548,669993,Raul Brito,Aguilas Cibaenas,3,0,29
+2026-12-13,851548,672767,Deury Carrasco,Aguilas Cibaenas,1,0,27
+2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,2,0,30
+2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,18,1,28
