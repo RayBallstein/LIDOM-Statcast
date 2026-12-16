@@ -1318,10 +1318,10 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-10-23,851488,700246,Carson Williams,Aguilas Cibaenas,675195,Juan Mercedes,Leones del Escogido,Lineout,23,26
 2026-10-23,851488,687363,Victor Scott II,Aguilas Cibaenas,804577,Reid VanScoter,Leones del Escogido,Groundout,25,28
 2026-10-23,851488,669200,Mason McCoy,Aguilas Cibaenas,804577,Reid VanScoter,Leones del Escogido,Strikeout,31,28
-2026-10-23,851488,516809,Junior Lake,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,36,31
-2026-10-23,851488,593647,Sócrates Brito,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,34,31
-2026-10-23,851488,628451,Andy Ibáñez,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Single,33,31
-2026-10-23,851488,631222,Michael De La Cruz,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,33,31
+2026-10-23,851488,516809,Junior Lake,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,36,32
+2026-10-23,851488,593647,Sócrates Brito,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,34,32
+2026-10-23,851488,628451,Andy Ibáñez,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Single,33,32
+2026-10-23,851488,631222,Michael De La Cruz,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,33,32
 2026-10-23,851488,593523,Marco Hernández,Leones del Escogido,678975,Nathanael Heredia,Aguilas Cibaenas,Double,34,26
 2026-10-23,851488,666695,Jonathan Guzmán,Leones del Escogido,678975,Nathanael Heredia,Aguilas Cibaenas,Strikeout,27,26
 2026-10-23,851488,660644,Vidal Bruján,Leones del Escogido,678975,Nathanael Heredia,Aguilas Cibaenas,Strikeout,28,26
@@ -1810,11 +1810,11 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-10-25,851438,671655,George Valera,Toros del Este,691869,Brian McKenna,Leones del Escogido,Field Error,26,34
 2026-10-25,851438,695230,Mike Rosario,Toros del Este,691869,Brian McKenna,Leones del Escogido,Pop Out,26,34
 2026-10-25,851438,600474,Pedro Severino,Toros del Este,691869,Brian McKenna,Leones del Escogido,Flyout,33,34
-2026-10-25,851438,593523,Marco Hernández,Leones del Escogido,683636,Juan Carela,Toros del Este,Single,34,24
-2026-10-25,851438,614173,Franchy Cordero,Leones del Escogido,683636,Juan Carela,Toros del Este,Single,32,24
-2026-10-25,851438,828395,Jason Schiavone,Leones del Escogido,683636,Juan Carela,Toros del Este,Double,23,24
-2026-10-25,851438,631222,Michael De La Cruz,Leones del Escogido,683636,Juan Carela,Toros del Este,Groundout,33,24
-2026-10-25,851438,808535,John Gil,Leones del Escogido,683636,Juan Carela,Toros del Este,Double,20,24
+2026-10-25,851438,593523,Marco Hernández,Leones del Escogido,683636,Juan Carela,Toros del Este,Single,34,25
+2026-10-25,851438,614173,Franchy Cordero,Leones del Escogido,683636,Juan Carela,Toros del Este,Single,32,25
+2026-10-25,851438,828395,Jason Schiavone,Leones del Escogido,683636,Juan Carela,Toros del Este,Double,23,25
+2026-10-25,851438,631222,Michael De La Cruz,Leones del Escogido,683636,Juan Carela,Toros del Este,Groundout,33,25
+2026-10-25,851438,808535,John Gil,Leones del Escogido,683636,Juan Carela,Toros del Este,Double,20,25
 2026-10-25,851438,666695,Jonathan Guzmán,Leones del Escogido,570488,Phillips Valdez,Toros del Este,Walk,27,35
 2026-10-25,851438,592530,José Marmolejos,Leones del Escogido,570488,Phillips Valdez,Toros del Este,Single,33,35
 2026-10-25,851438,516809,Junior Lake,Leones del Escogido,570488,Phillips Valdez,Toros del Este,Single,36,35
@@ -1900,9 +1900,9 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-10-25,851465,669384,Raynel Delgado,Aguilas Cibaenas,695003,Randel Clemente,Tigres del Licey,Single,26,25
 2026-10-25,851465,666624,Christopher Morel,Aguilas Cibaenas,695003,Randel Clemente,Tigres del Licey,Single,27,25
 2026-10-25,851465,694218,Yeison Morrobel,Aguilas Cibaenas,661383,Oliver Ortega,Tigres del Licey,Flyout,23,30
-2026-10-25,851465,592692,Mel Rojas Jr.,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,36,31
-2026-10-25,851465,691292,Angel Ortiz,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,24,31
-2026-10-25,851465,681526,Bryan Lavastida,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Flyout,28,31
+2026-10-25,851465,592692,Mel Rojas Jr.,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,36,32
+2026-10-25,851465,691292,Angel Ortiz,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,24,32
+2026-10-25,851465,681526,Bryan Lavastida,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Flyout,28,32
 2026-10-25,851465,669200,Mason McCoy,Aguilas Cibaenas,628709,Ofreidy Gómez,Tigres del Licey,Hit By Pitch,31,31
 2026-10-25,851465,700246,Carson Williams,Aguilas Cibaenas,628709,Ofreidy Gómez,Tigres del Licey,Hit By Pitch,23,31
 2026-10-25,851465,672642,Steward Berroa,Aguilas Cibaenas,628709,Ofreidy Gómez,Tigres del Licey,Fielders Choice Out,27,31
@@ -2057,9 +2057,9 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-10-28,851556,694218,Yeison Morrobel,Aguilas Cibaenas,675502,Kelly Austin,Leones del Escogido,Strikeout,23,25
 2026-10-28,851556,666624,Christopher Morel,Aguilas Cibaenas,675502,Kelly Austin,Leones del Escogido,Walk,27,25
 2026-10-28,851556,691938,Willy Vasquez,Aguilas Cibaenas,675502,Kelly Austin,Leones del Escogido,Flyout,25,25
-2026-10-28,851556,570481,Erik González,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Single,35,31
-2026-10-28,851556,592530,José Marmolejos,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Double,33,31
-2026-10-28,851556,516809,Junior Lake,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,36,31
+2026-10-28,851556,570481,Erik González,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Single,35,32
+2026-10-28,851556,592530,José Marmolejos,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Double,33,32
+2026-10-28,851556,516809,Junior Lake,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,36,32
 2026-10-28,851556,593647,Sócrates Brito,Leones del Escogido,650893,Génesis Cabrera,Aguilas Cibaenas,Groundout,34,30
 2026-10-28,851556,628451,Andy Ibáñez,Leones del Escogido,650893,Génesis Cabrera,Aguilas Cibaenas,Walk,33,30
 2026-10-28,851556,501605,Yamaico Navarro,Leones del Escogido,650893,Génesis Cabrera,Aguilas Cibaenas,Strikeout,39,30
@@ -2542,9 +2542,9 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-10-30,851432,642451,Luis Liberato,Aguilas Cibaenas,692230,Carlos Rodriguez,Toros del Este,Lineout,30,25
 2026-10-30,851432,501659,Abraham Almonte,Aguilas Cibaenas,692230,Carlos Rodriguez,Toros del Este,Flyout,37,25
 2026-10-30,851432,641555,J.C. Escarra,Aguilas Cibaenas,692230,Carlos Rodriguez,Toros del Este,Flyout,31,25
-2026-10-30,851432,821100,Justin Gonzales,Toros del Este,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,19,31
-2026-10-30,851432,594694,Wilmer Difo,Toros del Este,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,34,31
-2026-10-30,851432,665839,Enmanuel Valdez,Toros del Este,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,27,31
+2026-10-30,851432,821100,Justin Gonzales,Toros del Este,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,19,32
+2026-10-30,851432,594694,Wilmer Difo,Toros del Este,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,34,32
+2026-10-30,851432,665839,Enmanuel Valdez,Toros del Este,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,27,32
 2026-10-30,851432,687363,Victor Scott II,Aguilas Cibaenas,692230,Carlos Rodriguez,Toros del Este,Flyout,25,25
 2026-10-30,851432,669384,Raynel Delgado,Aguilas Cibaenas,692230,Carlos Rodriguez,Toros del Este,Strikeout,26,25
 2026-10-30,851432,678760,Eddys Leonard,Aguilas Cibaenas,692230,Carlos Rodriguez,Toros del Este,Field Error,26,25
@@ -2928,9 +2928,9 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-01,851477,642451,Luis Liberato,Aguilas Cibaenas,517008,Alex Colomé,Leones del Escogido,Groundout,30,37
 2026-11-01,851477,669200,Mason McCoy,Aguilas Cibaenas,517008,Alex Colomé,Leones del Escogido,Single,31,37
 2026-11-01,851477,678760,Eddys Leonard,Aguilas Cibaenas,675502,Kelly Austin,Leones del Escogido,Lineout,26,25
-2026-11-01,851477,570481,Erik González,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,35,31
-2026-11-01,851477,592530,José Marmolejos,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Double,33,31
-2026-11-01,851477,516809,Junior Lake,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,36,31
+2026-11-01,851477,570481,Erik González,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,35,32
+2026-11-01,851477,592530,José Marmolejos,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Double,33,32
+2026-11-01,851477,516809,Junior Lake,Leones del Escogido,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,36,32
 2026-11-01,851477,593647,Sócrates Brito,Leones del Escogido,678975,Nathanael Heredia,Aguilas Cibaenas,Forceout,34,26
 2026-11-01,851477,628451,Andy Ibáñez,Leones del Escogido,678975,Nathanael Heredia,Aguilas Cibaenas,Strikeout,33,26
 2026-11-01,851477,593528,Jorge Bonifacio,Aguilas Cibaenas,675502,Kelly Austin,Leones del Escogido,Strikeout,33,25
@@ -3010,7 +3010,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-03,851478,682927,Ronny Simon,Toros del Este,656889,Jeremy Rhoades,Leones del Escogido,Double,26,33
 2026-11-03,851478,665482,Gilberto Celestino,Toros del Este,656889,Jeremy Rhoades,Leones del Escogido,Single,27,33
 2026-11-03,851478,660821,Jesús Sánchez,Toros del Este,656889,Jeremy Rhoades,Leones del Escogido,Home Run,29,33
-2026-11-03,851478,650559,Bryan De La Cruz,Toros del Este,656889,Jeremy Rhoades,Leones del Escogido,Walk,29,33
+2026-11-03,851478,650559,Bryan De La Cruz,Toros del Este,656889,Jeremy Rhoades,Leones del Escogido,Walk,30,33
 2026-11-03,851478,665839,Enmanuel Valdez,Toros del Este,656889,Jeremy Rhoades,Leones del Escogido,Single,27,33
 2026-11-03,851478,694025,Felix Reyes,Toros del Este,660431,Hector Perez,Leones del Escogido,Sac Fly,25,30
 2026-11-03,851478,622168,Yairo Muñoz,Toros del Este,660431,Hector Perez,Leones del Escogido,Strikeout,31,30
@@ -3030,7 +3030,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-03,851478,666695,Jonathan Guzmán,Leones del Escogido,676785,Bryce Conley,Toros del Este,Lineout,27,32
 2026-11-03,851478,660644,Vidal Bruján,Leones del Escogido,676785,Bryce Conley,Toros del Este,Walk,28,32
 2026-11-03,851478,570481,Erik González,Leones del Escogido,676785,Bryce Conley,Toros del Este,Pop Out,35,32
-2026-11-03,851478,650559,Bryan De La Cruz,Toros del Este,804577,Reid VanScoter,Leones del Escogido,Walk,29,28
+2026-11-03,851478,650559,Bryan De La Cruz,Toros del Este,804577,Reid VanScoter,Leones del Escogido,Walk,30,28
 2026-11-03,851478,665839,Enmanuel Valdez,Toros del Este,804577,Reid VanScoter,Leones del Escogido,Pop Out,27,28
 2026-11-03,851478,694025,Felix Reyes,Toros del Este,804577,Reid VanScoter,Leones del Escogido,Single,25,28
 2026-11-03,851478,622168,Yairo Muñoz,Toros del Este,804577,Reid VanScoter,Leones del Escogido,Strikeout,31,28
@@ -3042,7 +3042,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-03,851478,682927,Ronny Simon,Toros del Este,804577,Reid VanScoter,Leones del Escogido,Triple,26,28
 2026-11-03,851478,665482,Gilberto Celestino,Toros del Este,675195,Juan Mercedes,Leones del Escogido,Walk,27,26
 2026-11-03,851478,660821,Jesús Sánchez,Toros del Este,675195,Juan Mercedes,Leones del Escogido,Pop Out,29,26
-2026-11-03,851478,650559,Bryan De La Cruz,Toros del Este,675195,Juan Mercedes,Leones del Escogido,Strikeout,29,26
+2026-11-03,851478,650559,Bryan De La Cruz,Toros del Este,675195,Juan Mercedes,Leones del Escogido,Strikeout,30,26
 2026-11-03,851478,501605,Yamaico Navarro,Leones del Escogido,676785,Bryce Conley,Toros del Este,Flyout,39,32
 2026-11-03,851478,593523,Marco Hernández,Leones del Escogido,676785,Bryce Conley,Toros del Este,Strikeout,34,32
 2026-11-03,851478,631222,Michael De La Cruz,Leones del Escogido,676785,Bryce Conley,Toros del Este,Walk,33,32
@@ -3065,7 +3065,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-03,851478,631222,Michael De La Cruz,Leones del Escogido,665734,Angel Felipe,Toros del Este,Forceout,33,29
 2026-11-03,851478,666695,Jonathan Guzmán,Leones del Escogido,665734,Angel Felipe,Toros del Este,Strikeout,27,29
 2026-11-03,851478,660644,Vidal Bruján,Leones del Escogido,665734,Angel Felipe,Toros del Este,Forceout,28,29
-2026-11-03,851478,650559,Bryan De La Cruz,Toros del Este,656008,Aneurys Zabala,Leones del Escogido,Single,29,29
+2026-11-03,851478,650559,Bryan De La Cruz,Toros del Este,656008,Aneurys Zabala,Leones del Escogido,Single,30,29
 2026-11-03,851478,665839,Enmanuel Valdez,Toros del Este,656008,Aneurys Zabala,Leones del Escogido,Grounded Into DP,27,29
 2026-11-03,851478,694025,Felix Reyes,Toros del Este,656008,Aneurys Zabala,Leones del Escogido,Flyout,25,29
 2026-11-03,851478,570481,Erik González,Leones del Escogido,682489,Joe Record,Toros del Este,Flyout,35,31
@@ -3082,7 +3082,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-03,851478,666695,Jonathan Guzmán,Leones del Escogido,692983,Emailin Montilla,Toros del Este,Pop Out,27,31
 2026-11-03,851478,665482,Gilberto Celestino,Toros del Este,593576,Héctor Neris,Leones del Escogido,Single,27,37
 2026-11-03,851478,660821,Jesús Sánchez,Toros del Este,593576,Héctor Neris,Leones del Escogido,Strikeout,29,37
-2026-11-03,851478,650559,Bryan De La Cruz,Toros del Este,593576,Héctor Neris,Leones del Escogido,Hit By Pitch,29,37
+2026-11-03,851478,650559,Bryan De La Cruz,Toros del Este,593576,Héctor Neris,Leones del Escogido,Hit By Pitch,30,37
 2026-11-03,851478,665839,Enmanuel Valdez,Toros del Este,593576,Héctor Neris,Leones del Escogido,Strikeout,27,37
 2026-11-03,851478,660644,Vidal Bruján,Leones del Escogido,608371,Lucas Sims,Toros del Este,Walk,28,32
 2026-11-03,851478,570481,Erik González,Leones del Escogido,608371,Lucas Sims,Toros del Este,Strikeout,35,32
@@ -3357,10 +3357,10 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-04,851564,573669,Aderlin Rodríguez,Aguilas Cibaenas,627893,Carlos Belen,Estrellas Orientales,Strikeout,35,30
 2026-11-04,851564,641555,J.C. Escarra,Aguilas Cibaenas,627893,Carlos Belen,Estrellas Orientales,Walk,31,30
 2026-11-04,851564,678760,Eddys Leonard,Aguilas Cibaenas,627893,Carlos Belen,Estrellas Orientales,Flyout,26,30
-2026-11-04,851564,699024,Leo Bernal,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,22,31
-2026-11-04,851564,682617,Marco Luciano,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Flyout,25,31
-2026-11-04,851564,677588,José Tena,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Single,25,31
-2026-11-04,851564,700337,Edgar Quero,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,23,31
+2026-11-04,851564,699024,Leo Bernal,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,22,32
+2026-11-04,851564,682617,Marco Luciano,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Flyout,25,32
+2026-11-04,851564,677588,José Tena,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Single,25,32
+2026-11-04,851564,700337,Edgar Quero,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,23,32
 2026-11-04,851564,668845,Aaron Schunk,Estrellas Orientales,672767,Deury Carrasco,Aguilas Cibaenas,Strikeout,29,27
 2026-11-04,851564,622698,Sandber Pimentel,Estrellas Orientales,672767,Deury Carrasco,Aguilas Cibaenas,Groundout,32,27
 2026-11-04,851564,669384,Raynel Delgado,Aguilas Cibaenas,622256,Patrick Weigel,Estrellas Orientales,Groundout,26,32
@@ -3425,7 +3425,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-04,851436,650346,Ramon Hernandez,Tigres del Licey,592361,Evan Grills,Toros del Este,Single,30,34
 2026-11-04,851436,681526,Bryan Lavastida,Tigres del Licey,592361,Evan Grills,Toros del Este,Lineout,28,34
 2026-11-04,851436,676480,José Barrero,Tigres del Licey,592361,Evan Grills,Toros del Este,Lineout,28,34
-2026-11-04,851436,650559,Bryan De La Cruz,Toros del Este,681979,Daniel Martinez,Tigres del Licey,Single,29,28
+2026-11-04,851436,650559,Bryan De La Cruz,Toros del Este,681979,Daniel Martinez,Tigres del Licey,Single,30,28
 2026-11-04,851436,660821,Jesús Sánchez,Toros del Este,681979,Daniel Martinez,Tigres del Licey,Double,29,28
 2026-11-04,851436,650391,Eloy Jiménez,Toros del Este,681979,Daniel Martinez,Tigres del Licey,Groundout,30,28
 2026-11-04,851436,622168,Yairo Muñoz,Toros del Este,681979,Daniel Martinez,Tigres del Licey,Strikeout,31,28
@@ -3437,7 +3437,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-04,851436,682927,Ronny Simon,Toros del Este,681979,Daniel Martinez,Tigres del Licey,Triple,26,28
 2026-11-04,851436,665482,Gilberto Celestino,Toros del Este,681979,Daniel Martinez,Tigres del Licey,Sac Fly,27,28
 2026-11-04,851436,682877,Juan Brito,Toros del Este,681979,Daniel Martinez,Tigres del Licey,Double,25,28
-2026-11-04,851436,650559,Bryan De La Cruz,Toros del Este,681979,Daniel Martinez,Tigres del Licey,Home Run,29,28
+2026-11-04,851436,650559,Bryan De La Cruz,Toros del Este,681979,Daniel Martinez,Tigres del Licey,Home Run,30,28
 2026-11-04,851436,660821,Jesús Sánchez,Toros del Este,661383,Oliver Ortega,Tigres del Licey,Strikeout,29,30
 2026-11-04,851436,682634,Kevin Alcántara,Tigres del Licey,592361,Evan Grills,Toros del Este,Single,24,34
 2026-11-04,851436,677595,Ronny Mauricio,Tigres del Licey,592361,Evan Grills,Toros del Este,Strikeout,25,34
@@ -3455,7 +3455,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-04,851436,466988,Emilio Bonifácio,Tigres del Licey,592361,Evan Grills,Toros del Este,Lineout,41,34
 2026-11-04,851436,516631,Gustavo Nunez,Tigres del Licey,592361,Evan Grills,Toros del Este,Double,38,34
 2026-11-04,851436,642727,Sergio Alcántara,Tigres del Licey,592361,Evan Grills,Toros del Este,Strikeout,30,34
-2026-11-04,851436,650559,Bryan De La Cruz,Toros del Este,672841,Carlos Vargas,Tigres del Licey,Flyout,29,27
+2026-11-04,851436,650559,Bryan De La Cruz,Toros del Este,672841,Carlos Vargas,Tigres del Licey,Flyout,30,27
 2026-11-04,851436,660821,Jesús Sánchez,Toros del Este,672841,Carlos Vargas,Tigres del Licey,Walk,29,27
 2026-11-04,851436,650391,Eloy Jiménez,Toros del Este,672841,Carlos Vargas,Tigres del Licey,Grounded Into DP,30,27
 2026-11-04,851436,682634,Kevin Alcántara,Tigres del Licey,693781,Wilian Bormie,Toros del Este,Double,24,25
@@ -3479,7 +3479,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-04,851436,682927,Ronny Simon,Toros del Este,666818,Luis Frías,Tigres del Licey,Groundout,26,28
 2026-11-04,851436,665482,Gilberto Celestino,Toros del Este,666818,Luis Frías,Tigres del Licey,Groundout,27,28
 2026-11-04,851436,682877,Juan Brito,Toros del Este,666818,Luis Frías,Tigres del Licey,Single,25,28
-2026-11-04,851436,650559,Bryan De La Cruz,Toros del Este,666818,Luis Frías,Tigres del Licey,Lineout,29,28
+2026-11-04,851436,650559,Bryan De La Cruz,Toros del Este,666818,Luis Frías,Tigres del Licey,Lineout,30,28
 2026-11-04,851436,466988,Emilio Bonifácio,Tigres del Licey,682551,Ronaldo Alesandro,Toros del Este,Double,41,28
 2026-11-04,851436,516631,Gustavo Nunez,Tigres del Licey,682551,Ronaldo Alesandro,Toros del Este,Groundout,38,28
 2026-11-04,851436,642727,Sergio Alcántara,Tigres del Licey,682551,Ronaldo Alesandro,Toros del Este,Double,30,28
@@ -3655,7 +3655,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-06,851455,516631,Gustavo Nunez,Tigres del Licey,692230,Carlos Rodriguez,Toros del Este,Flyout,38,25
 2026-11-06,851455,815908,Jesús Made,Tigres del Licey,692230,Carlos Rodriguez,Toros del Este,Groundout,19,25
 2026-11-06,851455,677595,Ronny Mauricio,Tigres del Licey,692230,Carlos Rodriguez,Toros del Este,Groundout,25,25
-2026-11-06,851455,650559,Bryan De La Cruz,Toros del Este,658431,Adonis Medina,Tigres del Licey,Lineout,29,29
+2026-11-06,851455,650559,Bryan De La Cruz,Toros del Este,658431,Adonis Medina,Tigres del Licey,Lineout,30,29
 2026-11-06,851455,660821,Jesús Sánchez,Toros del Este,658431,Adonis Medina,Tigres del Licey,Flyout,29,29
 2026-11-06,851455,650391,Eloy Jiménez,Toros del Este,658431,Adonis Medina,Tigres del Licey,Home Run,30,29
 2026-11-06,851455,622168,Yairo Muñoz,Toros del Este,658431,Adonis Medina,Tigres del Licey,Groundout,31,29
@@ -3671,7 +3671,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-06,851455,682927,Ronny Simon,Toros del Este,658431,Adonis Medina,Tigres del Licey,Single,26,29
 2026-11-06,851455,665482,Gilberto Celestino,Toros del Este,658431,Adonis Medina,Tigres del Licey,Single,27,29
 2026-11-06,851455,682877,Juan Brito,Toros del Este,658431,Adonis Medina,Tigres del Licey,Groundout,25,29
-2026-11-06,851455,650559,Bryan De La Cruz,Toros del Este,695003,Randel Clemente,Tigres del Licey,Walk,29,25
+2026-11-06,851455,650559,Bryan De La Cruz,Toros del Este,695003,Randel Clemente,Tigres del Licey,Walk,30,25
 2026-11-06,851455,660821,Jesús Sánchez,Toros del Este,695003,Randel Clemente,Tigres del Licey,Single,29,25
 2026-11-06,851455,650391,Eloy Jiménez,Toros del Este,695003,Randel Clemente,Tigres del Licey,Groundout,30,25
 2026-11-06,851455,622168,Yairo Muñoz,Toros del Este,695003,Randel Clemente,Tigres del Licey,Strikeout,31,25
@@ -3686,7 +3686,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-06,851455,650346,Ramon Hernandez,Tigres del Licey,692230,Carlos Rodriguez,Toros del Este,Strikeout,30,25
 2026-11-06,851455,592692,Mel Rojas Jr.,Tigres del Licey,692230,Carlos Rodriguez,Toros del Este,Strikeout,36,25
 2026-11-06,851455,542436,Cristhian Adames,Tigres del Licey,692230,Carlos Rodriguez,Toros del Este,Groundout,35,25
-2026-11-06,851455,650559,Bryan De La Cruz,Toros del Este,628709,Ofreidy Gómez,Tigres del Licey,Single,29,31
+2026-11-06,851455,650559,Bryan De La Cruz,Toros del Este,628709,Ofreidy Gómez,Tigres del Licey,Single,30,31
 2026-11-06,851455,660821,Jesús Sánchez,Toros del Este,628709,Ofreidy Gómez,Tigres del Licey,Single,29,31
 2026-11-06,851455,650391,Eloy Jiménez,Toros del Este,628709,Ofreidy Gómez,Tigres del Licey,Walk,30,31
 2026-11-06,851455,622168,Yairo Muñoz,Toros del Este,628709,Ofreidy Gómez,Tigres del Licey,Grounded Into DP,31,31
@@ -3703,7 +3703,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-06,851455,664314,Estevan Florial,Tigres del Licey,594056,Reymin Guduan,Toros del Este,Pop Out,29,34
 2026-11-06,851455,650346,Ramon Hernandez,Tigres del Licey,570488,Phillips Valdez,Toros del Este,Lineout,30,35
 2026-11-06,851455,592692,Mel Rojas Jr.,Tigres del Licey,570488,Phillips Valdez,Toros del Este,Strikeout,36,35
-2026-11-06,851455,650559,Bryan De La Cruz,Toros del Este,679922,Carlos Duran,Tigres del Licey,Strikeout,29,25
+2026-11-06,851455,650559,Bryan De La Cruz,Toros del Este,679922,Carlos Duran,Tigres del Licey,Strikeout,30,25
 2026-11-06,851455,660821,Jesús Sánchez,Toros del Este,679922,Carlos Duran,Tigres del Licey,Walk,29,25
 2026-11-06,851455,650391,Eloy Jiménez,Toros del Este,679922,Carlos Duran,Tigres del Licey,Grounded Into DP,30,25
 2026-11-06,851455,542436,Cristhian Adames,Tigres del Licey,663321,Nick Hernandez,Toros del Este,Single,35,31
@@ -3724,7 +3724,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-06,851455,686912,Maxwell Romero Jr.,Tigres del Licey,682551,Ronaldo Alesandro,Toros del Este,Strikeout,25,28
 2026-11-06,851455,699043,Yamal Encarnacion,Tigres del Licey,682551,Ronaldo Alesandro,Toros del Este,Strikeout,23,28
 2026-11-06,851455,682877,Juan Brito,Toros del Este,661383,Oliver Ortega,Tigres del Licey,Groundout,25,30
-2026-11-06,851455,650559,Bryan De La Cruz,Toros del Este,661383,Oliver Ortega,Tigres del Licey,Lineout,29,30
+2026-11-06,851455,650559,Bryan De La Cruz,Toros del Este,661383,Oliver Ortega,Tigres del Licey,Lineout,30,30
 2026-11-06,851455,660821,Jesús Sánchez,Toros del Este,661383,Oliver Ortega,Tigres del Licey,Lineout,29,30
 2026-11-06,851455,516631,Gustavo Nunez,Tigres del Licey,682551,Ronaldo Alesandro,Toros del Este,Bunt Groundout,38,28
 2026-11-06,851455,815908,Jesús Made,Tigres del Licey,682551,Ronaldo Alesandro,Toros del Este,Groundout,19,28
@@ -3811,7 +3811,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-07,851563,691176,Jasson Domínguez,Aguilas Cibaenas,605156,Aaron Brooks,Toros del Este,Groundout,23,36
 2026-11-07,851563,641555,J.C. Escarra,Aguilas Cibaenas,605156,Aaron Brooks,Toros del Este,Walk,31,36
 2026-11-07,851563,691182,Adael Amador,Aguilas Cibaenas,605156,Aaron Brooks,Toros del Este,Strikeout,23,36
-2026-11-07,851563,650559,Bryan De La Cruz,Toros del Este,681190,Randy Vásquez,Aguilas Cibaenas,Strikeout,29,28
+2026-11-07,851563,650559,Bryan De La Cruz,Toros del Este,681190,Randy Vásquez,Aguilas Cibaenas,Strikeout,30,28
 2026-11-07,851563,660821,Jesús Sánchez,Toros del Este,681190,Randy Vásquez,Aguilas Cibaenas,Strikeout,29,28
 2026-11-07,851563,650391,Eloy Jiménez,Toros del Este,681190,Randy Vásquez,Aguilas Cibaenas,Strikeout,30,28
 2026-11-07,851563,691001,Robert Moore,Aguilas Cibaenas,605156,Aaron Brooks,Toros del Este,Pop Out,24,36
@@ -3833,7 +3833,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-07,851563,682927,Ronny Simon,Toros del Este,677614,Sadrac Franco,Aguilas Cibaenas,Groundout,26,26
 2026-11-07,851563,665482,Gilberto Celestino,Toros del Este,677614,Sadrac Franco,Aguilas Cibaenas,Groundout,27,26
 2026-11-07,851563,682877,Juan Brito,Toros del Este,677614,Sadrac Franco,Aguilas Cibaenas,Single,25,26
-2026-11-07,851563,650559,Bryan De La Cruz,Toros del Este,677614,Sadrac Franco,Aguilas Cibaenas,Walk,29,26
+2026-11-07,851563,650559,Bryan De La Cruz,Toros del Este,677614,Sadrac Franco,Aguilas Cibaenas,Walk,30,26
 2026-11-07,851563,660821,Jesús Sánchez,Toros del Este,677614,Sadrac Franco,Aguilas Cibaenas,Double,29,26
 2026-11-07,851563,650391,Eloy Jiménez,Toros del Este,677614,Sadrac Franco,Aguilas Cibaenas,Pop Out,30,26
 2026-11-07,851563,682679,Dayan Frias,Aguilas Cibaenas,642758,Domingo Acevedo,Toros del Este,Groundout,24,32
@@ -3852,7 +3852,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-07,851563,669200,Mason McCoy,Aguilas Cibaenas,693781,Wilian Bormie,Toros del Este,Hit By Pitch,31,25
 2026-11-07,851563,682679,Dayan Frias,Aguilas Cibaenas,693781,Wilian Bormie,Toros del Este,Groundout,24,25
 2026-11-07,851563,682877,Juan Brito,Toros del Este,669993,Raul Brito,Aguilas Cibaenas,Groundout,25,29
-2026-11-07,851563,650559,Bryan De La Cruz,Toros del Este,669993,Raul Brito,Aguilas Cibaenas,Groundout,29,29
+2026-11-07,851563,650559,Bryan De La Cruz,Toros del Este,669993,Raul Brito,Aguilas Cibaenas,Groundout,30,29
 2026-11-07,851563,660821,Jesús Sánchez,Toros del Este,669993,Raul Brito,Aguilas Cibaenas,Single,29,29
 2026-11-07,851563,694025,Felix Reyes,Toros del Este,669993,Raul Brito,Aguilas Cibaenas,Single,25,29
 2026-11-07,851563,688005,Francisco Urbaez,Toros del Este,593574,Luis González,Aguilas Cibaenas,Double,29,34
@@ -3866,7 +3866,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-07,851563,682927,Ronny Simon,Toros del Este,642546,Jonathan Hernández,Aguilas Cibaenas,Forceout,26,30
 2026-11-07,851563,665482,Gilberto Celestino,Toros del Este,642546,Jonathan Hernández,Aguilas Cibaenas,Strikeout,27,30
 2026-11-07,851563,682877,Juan Brito,Toros del Este,642546,Jonathan Hernández,Aguilas Cibaenas,Home Run,25,30
-2026-11-07,851563,650559,Bryan De La Cruz,Toros del Este,642546,Jonathan Hernández,Aguilas Cibaenas,Groundout,29,30
+2026-11-07,851563,650559,Bryan De La Cruz,Toros del Este,642546,Jonathan Hernández,Aguilas Cibaenas,Groundout,30,30
 2026-11-07,851563,573669,Aderlin Rodríguez,Aguilas Cibaenas,665734,Angel Felipe,Toros del Este,Single,35,29
 2026-11-07,851563,669384,Raynel Delgado,Aguilas Cibaenas,665734,Angel Felipe,Toros del Este,Groundout,26,29
 2026-11-07,851563,669200,Mason McCoy,Aguilas Cibaenas,665734,Angel Felipe,Toros del Este,Fielders Choice,31,29
@@ -3979,7 +3979,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-08,851439,606132,Raimel Tapia,Estrellas Orientales,666007,Deyni Olivero,Toros del Este,Lineout,32,28
 2026-11-08,851439,665482,Gilberto Celestino,Toros del Este,544836,Enny Romero,Estrellas Orientales,Groundout,27,35
 2026-11-08,851439,682927,Ronny Simon,Toros del Este,544836,Enny Romero,Estrellas Orientales,Field Error,26,35
-2026-11-08,851439,650559,Bryan De La Cruz,Toros del Este,544836,Enny Romero,Estrellas Orientales,Groundout,29,35
+2026-11-08,851439,650559,Bryan De La Cruz,Toros del Este,544836,Enny Romero,Estrellas Orientales,Groundout,30,35
 2026-11-08,851439,660821,Jesús Sánchez,Toros del Este,544836,Enny Romero,Estrellas Orientales,Strikeout,29,35
 2026-11-08,851439,682617,Marco Luciano,Estrellas Orientales,666007,Deyni Olivero,Toros del Este,Lineout,25,28
 2026-11-08,851439,677588,José Tena,Estrellas Orientales,666007,Deyni Olivero,Toros del Este,Lineout,25,28
@@ -3995,7 +3995,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-08,851439,672463,Rafael Lantigua,Toros del Este,544836,Enny Romero,Estrellas Orientales,Single,28,35
 2026-11-08,851439,665482,Gilberto Celestino,Toros del Este,544836,Enny Romero,Estrellas Orientales,Single,27,35
 2026-11-08,851439,682927,Ronny Simon,Toros del Este,544836,Enny Romero,Estrellas Orientales,Sac Fly,26,35
-2026-11-08,851439,650559,Bryan De La Cruz,Toros del Este,544836,Enny Romero,Estrellas Orientales,Sac Fly,29,35
+2026-11-08,851439,650559,Bryan De La Cruz,Toros del Este,544836,Enny Romero,Estrellas Orientales,Sac Fly,30,35
 2026-11-08,851439,660821,Jesús Sánchez,Toros del Este,544836,Enny Romero,Estrellas Orientales,Groundout,29,35
 2026-11-08,851439,623912,Harold Ramírez,Estrellas Orientales,666007,Deyni Olivero,Toros del Este,Groundout,32,28
 2026-11-08,851439,606132,Raimel Tapia,Estrellas Orientales,666007,Deyni Olivero,Toros del Este,Field Error,32,28
@@ -4014,7 +4014,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-08,851439,672463,Rafael Lantigua,Toros del Este,593619,Domingo Tapia,Estrellas Orientales,Single,28,35
 2026-11-08,851439,665482,Gilberto Celestino,Toros del Este,593619,Domingo Tapia,Estrellas Orientales,Grounded Into DP,27,35
 2026-11-08,851439,682927,Ronny Simon,Toros del Este,593619,Domingo Tapia,Estrellas Orientales,Walk,26,35
-2026-11-08,851439,650559,Bryan De La Cruz,Toros del Este,593619,Domingo Tapia,Estrellas Orientales,Lineout,29,35
+2026-11-08,851439,650559,Bryan De La Cruz,Toros del Este,593619,Domingo Tapia,Estrellas Orientales,Lineout,30,35
 2026-11-08,851439,606132,Raimel Tapia,Estrellas Orientales,570488,Phillips Valdez,Toros del Este,Single,32,35
 2026-11-08,851439,682617,Marco Luciano,Estrellas Orientales,570488,Phillips Valdez,Toros del Este,Grounded Into DP,25,35
 2026-11-08,851439,677588,José Tena,Estrellas Orientales,570488,Phillips Valdez,Toros del Este,Double,25,35
@@ -4033,7 +4033,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-08,851439,623912,Harold Ramírez,Estrellas Orientales,682489,Joe Record,Toros del Este,Groundout,32,31
 2026-11-08,851439,606132,Raimel Tapia,Estrellas Orientales,682489,Joe Record,Toros del Este,Groundout,32,31
 2026-11-08,851439,682927,Ronny Simon,Toros del Este,622256,Patrick Weigel,Estrellas Orientales,Single,26,32
-2026-11-08,851439,650559,Bryan De La Cruz,Toros del Este,622256,Patrick Weigel,Estrellas Orientales,Flyout,29,32
+2026-11-08,851439,650559,Bryan De La Cruz,Toros del Este,622256,Patrick Weigel,Estrellas Orientales,Flyout,30,32
 2026-11-08,851439,660821,Jesús Sánchez,Toros del Este,622256,Patrick Weigel,Estrellas Orientales,Groundout,29,32
 2026-11-08,851439,682617,Marco Luciano,Estrellas Orientales,682551,Ronaldo Alesandro,Toros del Este,Single,25,28
 2026-11-08,851439,677588,José Tena,Estrellas Orientales,682551,Ronaldo Alesandro,Toros del Este,Strikeout,25,28
@@ -4212,7 +4212,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-09,851433,592530,José Marmolejos,Leones del Escogido,676785,Bryce Conley,Toros del Este,Double Play,33,32
 2026-11-09,851433,682927,Ronny Simon,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Single,26,31
 2026-11-09,851433,688005,Francisco Urbaez,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Strikeout,29,31
-2026-11-09,851433,650559,Bryan De La Cruz,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Double,29,31
+2026-11-09,851433,650559,Bryan De La Cruz,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Double,30,31
 2026-11-09,851433,660821,Jesús Sánchez,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Groundout,29,31
 2026-11-09,851433,650391,Eloy Jiménez,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Pop Out,30,31
 2026-11-09,851433,657656,Ramón Laureano,Leones del Escogido,676785,Bryce Conley,Toros del Este,Flyout,32,32
@@ -4233,7 +4233,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-09,851433,692366,Onil Perez,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Groundout,24,31
 2026-11-09,851433,682927,Ronny Simon,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Walk,26,31
 2026-11-09,851433,688005,Francisco Urbaez,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Pop Out,29,31
-2026-11-09,851433,650559,Bryan De La Cruz,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Flyout,29,31
+2026-11-09,851433,650559,Bryan De La Cruz,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Flyout,30,31
 2026-11-09,851433,570256,Gregory Polanco,Leones del Escogido,656647,Taylor Lehman,Toros del Este,Strikeout,35,30
 2026-11-09,851433,628451,Andy Ibáñez,Leones del Escogido,679033,Juan Zapata,Toros del Este,Single,33,28
 2026-11-09,851433,828395,Jason Schiavone,Leones del Escogido,679033,Juan Zapata,Toros del Este,Flyout,23,28
@@ -4253,7 +4253,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-09,851433,570256,Gregory Polanco,Leones del Escogido,692983,Emailin Montilla,Toros del Este,Groundout,35,31
 2026-11-09,851433,628451,Andy Ibáñez,Leones del Escogido,692983,Emailin Montilla,Toros del Este,Groundout,33,31
 2026-11-09,851433,688005,Francisco Urbaez,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Double,29,31
-2026-11-09,851433,650559,Bryan De La Cruz,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Single,29,31
+2026-11-09,851433,650559,Bryan De La Cruz,Toros del Este,668665,Stephen Nogosek,Leones del Escogido,Single,30,31
 2026-11-09,851433,660821,Jesús Sánchez,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Single,29,24
 2026-11-09,851433,650391,Eloy Jiménez,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Pop Out,30,24
 2026-11-09,851433,682877,Juan Brito,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Double Play,25,24
@@ -4271,7 +4271,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-09,851433,516809,Junior Lake,Leones del Escogido,570488,Phillips Valdez,Toros del Este,Groundout,36,35
 2026-11-09,851433,570256,Gregory Polanco,Leones del Escogido,570488,Phillips Valdez,Toros del Este,Groundout,35,35
 2026-11-09,851433,628451,Andy Ibáñez,Leones del Escogido,570488,Phillips Valdez,Toros del Este,Groundout,33,35
-2026-11-09,851433,650559,Bryan De La Cruz,Toros del Este,593576,Héctor Neris,Leones del Escogido,Flyout,29,37
+2026-11-09,851433,650559,Bryan De La Cruz,Toros del Este,593576,Héctor Neris,Leones del Escogido,Flyout,30,37
 2026-11-09,851433,660821,Jesús Sánchez,Toros del Este,593576,Héctor Neris,Leones del Escogido,Flyout,29,37
 2026-11-09,851433,650391,Eloy Jiménez,Toros del Este,593576,Héctor Neris,Leones del Escogido,Groundout,30,37
 2026-11-09,851433,828395,Jason Schiavone,Leones del Escogido,845212,Luis Rodriguez,Toros del Este,Strikeout,23,25
@@ -4315,9 +4315,9 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-09,851453,678760,Eddys Leonard,Aguilas Cibaenas,529017,Alexander Cornielle,Tigres del Licey,Strikeout,26,25
 2026-11-09,851453,682679,Dayan Frias,Aguilas Cibaenas,529017,Alexander Cornielle,Tigres del Licey,Single,24,25
 2026-11-09,851453,672642,Steward Berroa,Aguilas Cibaenas,680970,Andrew Pérez,Tigres del Licey,Groundout,27,29
-2026-11-09,851453,642336,Francisco Mejía,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Flyout,31,31
-2026-11-09,851453,592692,Mel Rojas Jr.,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,36,31
-2026-11-09,851453,699043,Yamal Encarnacion,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,23,31
+2026-11-09,851453,642336,Francisco Mejía,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Flyout,31,32
+2026-11-09,851453,592692,Mel Rojas Jr.,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,36,32
+2026-11-09,851453,699043,Yamal Encarnacion,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,23,32
 2026-11-09,851453,691176,Jasson Domínguez,Aguilas Cibaenas,680970,Andrew Pérez,Tigres del Licey,Flyout,23,29
 2026-11-09,851453,641555,J.C. Escarra,Aguilas Cibaenas,680970,Andrew Pérez,Tigres del Licey,Single,31,29
 2026-11-09,851453,691182,Adael Amador,Aguilas Cibaenas,680970,Andrew Pérez,Tigres del Licey,Groundout,23,29
@@ -4520,7 +4520,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-11,851474,682927,Ronny Simon,Toros del Este,593334,Domingo Germán,Leones del Escogido,Single,26,34
 2026-11-11,851474,665482,Gilberto Celestino,Toros del Este,593334,Domingo Germán,Leones del Escogido,Single,27,34
 2026-11-11,851474,682877,Juan Brito,Toros del Este,593334,Domingo Germán,Leones del Escogido,Walk,25,34
-2026-11-11,851474,650559,Bryan De La Cruz,Toros del Este,593334,Domingo Germán,Leones del Escogido,Walk,29,34
+2026-11-11,851474,650559,Bryan De La Cruz,Toros del Este,593334,Domingo Germán,Leones del Escogido,Walk,30,34
 2026-11-11,851474,660821,Jesús Sánchez,Toros del Este,675195,Juan Mercedes,Leones del Escogido,Strikeout,29,26
 2026-11-11,851474,694025,Felix Reyes,Toros del Este,675195,Juan Mercedes,Leones del Escogido,Double,25,26
 2026-11-11,851474,665839,Enmanuel Valdez,Toros del Este,675195,Juan Mercedes,Leones del Escogido,Strikeout,27,26
@@ -4540,7 +4540,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-11,851474,593525,Orlando Calixte,Leones del Escogido,666745,Jhony Brito,Toros del Este,Field Error,34,28
 2026-11-11,851474,593523,Marco Hernández,Leones del Escogido,656647,Taylor Lehman,Toros del Este,Forceout,34,30
 2026-11-11,851474,570481,Erik González,Leones del Escogido,656647,Taylor Lehman,Toros del Este,Lineout,35,30
-2026-11-11,851474,650559,Bryan De La Cruz,Toros del Este,691869,Brian McKenna,Leones del Escogido,Flyout,29,34
+2026-11-11,851474,650559,Bryan De La Cruz,Toros del Este,691869,Brian McKenna,Leones del Escogido,Flyout,30,34
 2026-11-11,851474,660821,Jesús Sánchez,Toros del Este,691869,Brian McKenna,Leones del Escogido,Single,29,34
 2026-11-11,851474,694025,Felix Reyes,Toros del Este,691869,Brian McKenna,Leones del Escogido,Strikeout,25,34
 2026-11-11,851474,665839,Enmanuel Valdez,Toros del Este,691869,Brian McKenna,Leones del Escogido,Groundout,27,34
@@ -4556,7 +4556,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-11,851474,593647,Sócrates Brito,Leones del Escogido,592361,Evan Grills,Toros del Este,Strikeout,34,34
 2026-11-11,851474,828395,Jason Schiavone,Leones del Escogido,592361,Evan Grills,Toros del Este,Flyout,23,34
 2026-11-11,851474,593525,Orlando Calixte,Leones del Escogido,592361,Evan Grills,Toros del Este,Groundout,34,34
-2026-11-11,851474,650559,Bryan De La Cruz,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Single,29,24
+2026-11-11,851474,650559,Bryan De La Cruz,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Single,30,24
 2026-11-11,851474,660821,Jesús Sánchez,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Single,29,24
 2026-11-11,851474,694025,Felix Reyes,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Fielders Choice Out,25,24
 2026-11-11,851474,665839,Enmanuel Valdez,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Pop Out,27,24
@@ -4573,7 +4573,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-11,851474,695491,Joshua Báez,Leones del Escogido,592361,Evan Grills,Toros del Este,Field Error,23,34
 2026-11-11,851474,593647,Sócrates Brito,Leones del Escogido,592361,Evan Grills,Toros del Este,Single,34,34
 2026-11-11,851474,828395,Jason Schiavone,Leones del Escogido,592361,Evan Grills,Toros del Este,Flyout,23,34
-2026-11-11,851474,650559,Bryan De La Cruz,Toros del Este,665625,Elvis Peguero,Leones del Escogido,Flyout,29,29
+2026-11-11,851474,650559,Bryan De La Cruz,Toros del Este,665625,Elvis Peguero,Leones del Escogido,Flyout,30,29
 2026-11-11,851474,660821,Jesús Sánchez,Toros del Este,665625,Elvis Peguero,Leones del Escogido,Single,29,29
 2026-11-11,851474,694025,Felix Reyes,Toros del Este,665625,Elvis Peguero,Leones del Escogido,Single,25,29
 2026-11-11,851474,665839,Enmanuel Valdez,Toros del Este,665625,Elvis Peguero,Leones del Escogido,Grounded Into DP,27,29
@@ -4590,7 +4590,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-11,851474,593647,Sócrates Brito,Leones del Escogido,682274,Yaramil Hiraldo,Toros del Este,Groundout,34,30
 2026-11-11,851474,665482,Gilberto Celestino,Toros del Este,675502,Kelly Austin,Leones del Escogido,Lineout,27,25
 2026-11-11,851474,682877,Juan Brito,Toros del Este,675502,Kelly Austin,Leones del Escogido,Single,25,25
-2026-11-11,851474,650559,Bryan De La Cruz,Toros del Este,675502,Kelly Austin,Leones del Escogido,Walk,29,25
+2026-11-11,851474,650559,Bryan De La Cruz,Toros del Este,675502,Kelly Austin,Leones del Escogido,Walk,30,25
 2026-11-11,851474,660821,Jesús Sánchez,Toros del Este,675502,Kelly Austin,Leones del Escogido,Strikeout,29,25
 2026-11-11,851474,694025,Felix Reyes,Toros del Este,675502,Kelly Austin,Leones del Escogido,Single,25,25
 2026-11-11,851474,594694,Wilmer Difo,Toros del Este,656008,Aneurys Zabala,Leones del Escogido,Groundout,34,29
@@ -4712,9 +4712,9 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-11,851561,669384,Raynel Delgado,Aguilas Cibaenas,658431,Adonis Medina,Tigres del Licey,Flyout,26,29
 2026-11-11,851561,682679,Dayan Frias,Aguilas Cibaenas,658431,Adonis Medina,Tigres del Licey,Groundout,24,29
 2026-11-11,851561,672642,Steward Berroa,Aguilas Cibaenas,658431,Adonis Medina,Tigres del Licey,Strikeout,27,29
-2026-11-11,851561,466988,Emilio Bonifácio,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,41,31
-2026-11-11,851561,516631,Gustavo Nunez,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,38,31
-2026-11-11,851561,642727,Sergio Alcántara,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Single,30,31
+2026-11-11,851561,466988,Emilio Bonifácio,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Groundout,41,32
+2026-11-11,851561,516631,Gustavo Nunez,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Walk,38,32
+2026-11-11,851561,642727,Sergio Alcántara,Tigres del Licey,641682,Ryan Hendrix,Aguilas Cibaenas,Single,30,32
 2026-11-11,851561,677595,Ronny Mauricio,Tigres del Licey,650893,Génesis Cabrera,Aguilas Cibaenas,Groundout,25,30
 2026-11-11,851561,542436,Cristhian Adames,Tigres del Licey,650893,Génesis Cabrera,Aguilas Cibaenas,Strikeout,35,30
 2026-11-11,851561,642451,Luis Liberato,Aguilas Cibaenas,650668,Humberto Mejía,Tigres del Licey,Groundout,30,29
@@ -4904,7 +4904,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-13,851526,682617,Marco Luciano,Estrellas Orientales,692230,Carlos Rodriguez,Toros del Este,Walk,25,25
 2026-11-13,851526,699024,Leo Bernal,Estrellas Orientales,692230,Carlos Rodriguez,Toros del Este,Strikeout,22,25
 2026-11-13,851526,623507,Josh Lester,Estrellas Orientales,692230,Carlos Rodriguez,Toros del Este,Strikeout,32,25
-2026-11-13,851526,650559,Bryan De La Cruz,Toros del Este,642601,Oscar De La Cruz,Estrellas Orientales,Single,29,31
+2026-11-13,851526,650559,Bryan De La Cruz,Toros del Este,642601,Oscar De La Cruz,Estrellas Orientales,Single,30,31
 2026-11-13,851526,660821,Jesús Sánchez,Toros del Este,642601,Oscar De La Cruz,Estrellas Orientales,Grounded Into DP,29,31
 2026-11-13,851526,694025,Felix Reyes,Toros del Este,642601,Oscar De La Cruz,Estrellas Orientales,Groundout,25,31
 2026-11-13,851526,660757,Oscar Gonzalez,Estrellas Orientales,692230,Carlos Rodriguez,Toros del Este,Walk,28,25
@@ -4923,7 +4923,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-13,851526,623507,Josh Lester,Estrellas Orientales,692230,Carlos Rodriguez,Toros del Este,Single,32,25
 2026-11-13,851526,660757,Oscar Gonzalez,Estrellas Orientales,692230,Carlos Rodriguez,Toros del Este,Flyout,28,25
 2026-11-13,851526,682927,Ronny Simon,Toros del Este,642601,Oscar De La Cruz,Estrellas Orientales,Strikeout,26,31
-2026-11-13,851526,650559,Bryan De La Cruz,Toros del Este,642601,Oscar De La Cruz,Estrellas Orientales,Pop Out,29,31
+2026-11-13,851526,650559,Bryan De La Cruz,Toros del Este,642601,Oscar De La Cruz,Estrellas Orientales,Pop Out,30,31
 2026-11-13,851526,660821,Jesús Sánchez,Toros del Este,642601,Oscar De La Cruz,Estrellas Orientales,Flyout,29,31
 2026-11-13,851526,681584,David Villar,Estrellas Orientales,692230,Carlos Rodriguez,Toros del Este,Strikeout,29,25
 2026-11-13,851526,678577,Junior Perez,Estrellas Orientales,692230,Carlos Rodriguez,Toros del Este,Single,25,25
@@ -4942,7 +4942,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-13,851526,681584,David Villar,Estrellas Orientales,570488,Phillips Valdez,Toros del Este,Forceout,29,35
 2026-11-13,851526,665482,Gilberto Celestino,Toros del Este,678868,Eddy Yean,Estrellas Orientales,Double,27,25
 2026-11-13,851526,682927,Ronny Simon,Toros del Este,678868,Eddy Yean,Estrellas Orientales,Single,26,25
-2026-11-13,851526,650559,Bryan De La Cruz,Toros del Este,678868,Eddy Yean,Estrellas Orientales,Single,29,25
+2026-11-13,851526,650559,Bryan De La Cruz,Toros del Este,678868,Eddy Yean,Estrellas Orientales,Single,30,25
 2026-11-13,851526,660821,Jesús Sánchez,Toros del Este,678868,Eddy Yean,Estrellas Orientales,Sac Fly,29,25
 2026-11-13,851526,694025,Felix Reyes,Toros del Este,678868,Eddy Yean,Estrellas Orientales,Single,25,25
 2026-11-13,851526,682877,Juan Brito,Toros del Este,627893,Carlos Belen,Estrellas Orientales,Fielders Choice,25,30
@@ -4959,7 +4959,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-13,851526,699024,Leo Bernal,Estrellas Orientales,682551,Ronaldo Alesandro,Toros del Este,Flyout,22,28
 2026-11-13,851526,623507,Josh Lester,Estrellas Orientales,682551,Ronaldo Alesandro,Toros del Este,Field Error,32,28
 2026-11-13,851526,660757,Oscar Gonzalez,Estrellas Orientales,682551,Ronaldo Alesandro,Toros del Este,Lineout,28,28
-2026-11-13,851526,650559,Bryan De La Cruz,Toros del Este,692404,Darlin Saladin,Estrellas Orientales,Home Run,29,23
+2026-11-13,851526,650559,Bryan De La Cruz,Toros del Este,692404,Darlin Saladin,Estrellas Orientales,Home Run,30,23
 2026-11-13,851526,660821,Jesús Sánchez,Toros del Este,692404,Darlin Saladin,Estrellas Orientales,Groundout,29,23
 2026-11-13,851526,694025,Felix Reyes,Toros del Este,692404,Darlin Saladin,Estrellas Orientales,Groundout,25,23
 2026-11-13,851526,682877,Juan Brito,Toros del Este,692404,Darlin Saladin,Estrellas Orientales,Strikeout,25,23
@@ -4978,7 +4978,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-13,851526,681584,David Villar,Estrellas Orientales,682274,Yaramil Hiraldo,Toros del Este,Strikeout,29,30
 2026-11-13,851526,665482,Gilberto Celestino,Toros del Este,472610,Luis García,Estrellas Orientales,Hit By Pitch,27,39
 2026-11-13,851526,682927,Ronny Simon,Toros del Este,472610,Luis García,Estrellas Orientales,Walk,26,39
-2026-11-13,851526,650559,Bryan De La Cruz,Toros del Este,472610,Luis García,Estrellas Orientales,Walk,29,39
+2026-11-13,851526,650559,Bryan De La Cruz,Toros del Este,472610,Luis García,Estrellas Orientales,Walk,30,39
 2026-11-13,851526,660821,Jesús Sánchez,Toros del Este,684516,Hancel Rincon,Estrellas Orientales,Single,29,24
 2026-11-13,851526,694025,Felix Reyes,Toros del Este,684516,Hancel Rincon,Estrellas Orientales,Home Run,25,24
 2026-11-13,851526,682877,Juan Brito,Toros del Este,684516,Hancel Rincon,Estrellas Orientales,Walk,25,24
@@ -5221,7 +5221,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-14,851430,691176,Jasson Domínguez,Aguilas Cibaenas,666007,Deyni Olivero,Toros del Este,Groundout,23,28
 2026-11-14,851430,682927,Ronny Simon,Toros del Este,672851,Joan Adon,Aguilas Cibaenas,Bunt Groundout,26,28
 2026-11-14,851430,665482,Gilberto Celestino,Toros del Este,672851,Joan Adon,Aguilas Cibaenas,Flyout,27,28
-2026-11-14,851430,650559,Bryan De La Cruz,Toros del Este,672851,Joan Adon,Aguilas Cibaenas,Groundout,29,28
+2026-11-14,851430,650559,Bryan De La Cruz,Toros del Este,672851,Joan Adon,Aguilas Cibaenas,Groundout,30,28
 2026-11-14,851430,691182,Adael Amador,Aguilas Cibaenas,666007,Deyni Olivero,Toros del Este,Groundout,23,28
 2026-11-14,851430,573669,Aderlin Rodríguez,Aguilas Cibaenas,666007,Deyni Olivero,Toros del Este,Strikeout,35,28
 2026-11-14,851430,669384,Raynel Delgado,Aguilas Cibaenas,666007,Deyni Olivero,Toros del Este,Lineout,26,28
@@ -5236,7 +5236,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-14,851430,682679,Dayan Frias,Aguilas Cibaenas,666007,Deyni Olivero,Toros del Este,Flyout,24,28
 2026-11-14,851430,682927,Ronny Simon,Toros del Este,672851,Joan Adon,Aguilas Cibaenas,Flyout,26,28
 2026-11-14,851430,665482,Gilberto Celestino,Toros del Este,672851,Joan Adon,Aguilas Cibaenas,Single,27,28
-2026-11-14,851430,650559,Bryan De La Cruz,Toros del Este,672851,Joan Adon,Aguilas Cibaenas,Forceout,29,28
+2026-11-14,851430,650559,Bryan De La Cruz,Toros del Este,672851,Joan Adon,Aguilas Cibaenas,Forceout,30,28
 2026-11-14,851430,660821,Jesús Sánchez,Toros del Este,672851,Joan Adon,Aguilas Cibaenas,Groundout,29,28
 2026-11-14,851430,672642,Steward Berroa,Aguilas Cibaenas,656647,Taylor Lehman,Toros del Este,Walk,27,30
 2026-11-14,851430,642451,Luis Liberato,Aguilas Cibaenas,656647,Taylor Lehman,Toros del Este,Groundout,30,30
@@ -5259,7 +5259,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-14,851430,691176,Jasson Domínguez,Aguilas Cibaenas,692983,Emailin Montilla,Toros del Este,Single,23,31
 2026-11-14,851430,691182,Adael Amador,Aguilas Cibaenas,692983,Emailin Montilla,Toros del Este,Single,23,31
 2026-11-14,851430,573669,Aderlin Rodríguez,Aguilas Cibaenas,570488,Phillips Valdez,Toros del Este,Grounded Into DP,35,35
-2026-11-14,851430,650559,Bryan De La Cruz,Toros del Este,699214,Leandro Lopez,Aguilas Cibaenas,Strikeout,29,24
+2026-11-14,851430,650559,Bryan De La Cruz,Toros del Este,699214,Leandro Lopez,Aguilas Cibaenas,Strikeout,30,24
 2026-11-14,851430,660821,Jesús Sánchez,Toros del Este,699214,Leandro Lopez,Aguilas Cibaenas,Flyout,29,24
 2026-11-14,851430,694025,Felix Reyes,Toros del Este,699214,Leandro Lopez,Aguilas Cibaenas,Strikeout,25,24
 2026-11-14,851430,669384,Raynel Delgado,Aguilas Cibaenas,845212,Luis Rodriguez,Toros del Este,Flyout,26,25
@@ -5284,7 +5284,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-14,851430,593528,Jorge Bonifacio,Aguilas Cibaenas,663321,Nick Hernandez,Toros del Este,Walk,33,31
 2026-11-14,851430,642451,Luis Liberato,Aguilas Cibaenas,594056,Reymin Guduan,Toros del Este,Strikeout,30,34
 2026-11-14,851430,691176,Jasson Domínguez,Aguilas Cibaenas,594056,Reymin Guduan,Toros del Este,Strikeout,23,34
-2026-11-14,851430,650559,Bryan De La Cruz,Toros del Este,608167,Jonathan Aro,Aguilas Cibaenas,Flyout,29,36
+2026-11-14,851430,650559,Bryan De La Cruz,Toros del Este,608167,Jonathan Aro,Aguilas Cibaenas,Flyout,30,36
 2026-11-14,851430,660821,Jesús Sánchez,Toros del Este,608167,Jonathan Aro,Aguilas Cibaenas,Walk,29,36
 2026-11-14,851430,694025,Felix Reyes,Toros del Este,608167,Jonathan Aro,Aguilas Cibaenas,Flyout,25,36
 2026-11-15,851421,622761,Jorge Mateo,Estrellas Orientales,676785,Bryce Conley,Toros del Este,Strikeout,31,32
@@ -5299,7 +5299,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-15,851421,623507,Josh Lester,Estrellas Orientales,676785,Bryce Conley,Toros del Este,Single,32,32
 2026-11-15,851421,700337,Edgar Quero,Estrellas Orientales,676785,Bryce Conley,Toros del Este,Single,23,32
 2026-11-15,851421,694194,Miguel Bleis,Estrellas Orientales,676785,Bryce Conley,Toros del Este,Groundout,22,32
-2026-11-15,851421,650559,Bryan De La Cruz,Toros del Este,545333,Trevor Bauer,Estrellas Orientales,Strikeout,29,35
+2026-11-15,851421,650559,Bryan De La Cruz,Toros del Este,545333,Trevor Bauer,Estrellas Orientales,Strikeout,30,35
 2026-11-15,851421,694025,Felix Reyes,Toros del Este,545333,Trevor Bauer,Estrellas Orientales,Strikeout,25,35
 2026-11-15,851421,650391,Eloy Jiménez,Toros del Este,545333,Trevor Bauer,Estrellas Orientales,Flyout,30,35
 2026-11-15,851421,622761,Jorge Mateo,Estrellas Orientales,676785,Bryce Conley,Toros del Este,Flyout,31,32
@@ -5318,7 +5318,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-15,851421,668752,Duke Ellis,Toros del Este,545333,Trevor Bauer,Estrellas Orientales,Home Run,28,35
 2026-11-15,851421,665482,Gilberto Celestino,Toros del Este,545333,Trevor Bauer,Estrellas Orientales,Groundout,27,35
 2026-11-15,851421,682927,Ronny Simon,Toros del Este,545333,Trevor Bauer,Estrellas Orientales,Pop Out,26,35
-2026-11-15,851421,650559,Bryan De La Cruz,Toros del Este,545333,Trevor Bauer,Estrellas Orientales,Groundout,29,35
+2026-11-15,851421,650559,Bryan De La Cruz,Toros del Este,545333,Trevor Bauer,Estrellas Orientales,Groundout,30,35
 2026-11-15,851421,668845,Aaron Schunk,Estrellas Orientales,665878,Janser Lara,Toros del Este,Walk,29,30
 2026-11-15,851421,606132,Raimel Tapia,Estrellas Orientales,665878,Janser Lara,Toros del Este,Grounded Into DP,32,30
 2026-11-15,851421,682617,Marco Luciano,Estrellas Orientales,665878,Janser Lara,Toros del Este,Walk,25,30
@@ -5338,7 +5338,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-15,851421,606132,Raimel Tapia,Estrellas Orientales,608371,Lucas Sims,Toros del Este,Groundout,32,32
 2026-11-15,851421,665482,Gilberto Celestino,Toros del Este,545333,Trevor Bauer,Estrellas Orientales,Single,27,35
 2026-11-15,851421,682927,Ronny Simon,Toros del Este,545333,Trevor Bauer,Estrellas Orientales,Strikeout,26,35
-2026-11-15,851421,650559,Bryan De La Cruz,Toros del Este,627893,Carlos Belen,Estrellas Orientales,Single,29,30
+2026-11-15,851421,650559,Bryan De La Cruz,Toros del Este,627893,Carlos Belen,Estrellas Orientales,Single,30,30
 2026-11-15,851421,694025,Felix Reyes,Toros del Este,627893,Carlos Belen,Estrellas Orientales,Single,25,30
 2026-11-15,851421,650391,Eloy Jiménez,Toros del Este,627893,Carlos Belen,Estrellas Orientales,Home Run,30,30
 2026-11-15,851421,622168,Yairo Muñoz,Toros del Este,627893,Carlos Belen,Estrellas Orientales,Single,31,30
@@ -5354,7 +5354,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-15,851421,668752,Duke Ellis,Toros del Este,642376,Jefry Yan,Estrellas Orientales,Single,28,30
 2026-11-15,851421,665482,Gilberto Celestino,Toros del Este,642376,Jefry Yan,Estrellas Orientales,Sac Bunt,27,30
 2026-11-15,851421,682927,Ronny Simon,Toros del Este,684516,Hancel Rincon,Estrellas Orientales,Intent Walk,26,24
-2026-11-15,851421,650559,Bryan De La Cruz,Toros del Este,684516,Hancel Rincon,Estrellas Orientales,Pop Out,29,24
+2026-11-15,851421,650559,Bryan De La Cruz,Toros del Este,684516,Hancel Rincon,Estrellas Orientales,Pop Out,30,24
 2026-11-15,851421,694025,Felix Reyes,Toros del Este,684516,Hancel Rincon,Estrellas Orientales,Strikeout,25,24
 2026-11-15,851421,668845,Aaron Schunk,Estrellas Orientales,682551,Ronaldo Alesandro,Toros del Este,Single,29,28
 2026-11-15,851421,606132,Raimel Tapia,Estrellas Orientales,682551,Ronaldo Alesandro,Toros del Este,Forceout,32,28
@@ -5693,7 +5693,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-17,851484,668752,Duke Ellis,Toros del Este,467785,Radhames Liz,Leones del Escogido,Groundout,28,43
 2026-11-17,851484,665482,Gilberto Celestino,Toros del Este,467785,Radhames Liz,Leones del Escogido,Walk,27,43
 2026-11-17,851484,682927,Ronny Simon,Toros del Este,467785,Radhames Liz,Leones del Escogido,Single,26,43
-2026-11-17,851484,650559,Bryan De La Cruz,Toros del Este,467785,Radhames Liz,Leones del Escogido,Single,29,43
+2026-11-17,851484,650559,Bryan De La Cruz,Toros del Este,467785,Radhames Liz,Leones del Escogido,Single,30,43
 2026-11-17,851484,660821,Jesús Sánchez,Toros del Este,467785,Radhames Liz,Leones del Escogido,Strikeout,29,43
 2026-11-17,851484,694025,Felix Reyes,Toros del Este,467785,Radhames Liz,Leones del Escogido,Groundout,25,43
 2026-11-17,851484,516809,Junior Lake,Leones del Escogido,592361,Evan Grills,Toros del Este,Single,36,34
@@ -5720,7 +5720,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-17,851484,631222,Michael De La Cruz,Leones del Escogido,845212,Luis Rodriguez,Toros del Este,Strikeout,33,25
 2026-11-17,851484,593525,Orlando Calixte,Leones del Escogido,845212,Luis Rodriguez,Toros del Este,Walk,34,25
 2026-11-17,851484,593523,Marco Hernández,Leones del Escogido,845212,Luis Rodriguez,Toros del Este,Pop Out,34,25
-2026-11-17,851484,650559,Bryan De La Cruz,Toros del Este,467785,Radhames Liz,Leones del Escogido,Double,29,43
+2026-11-17,851484,650559,Bryan De La Cruz,Toros del Este,467785,Radhames Liz,Leones del Escogido,Double,30,43
 2026-11-17,851484,671655,George Valera,Toros del Este,467785,Radhames Liz,Leones del Escogido,Flyout,26,43
 2026-11-17,851484,694025,Felix Reyes,Toros del Este,467785,Radhames Liz,Leones del Escogido,Walk,25,43
 2026-11-17,851484,682877,Juan Brito,Toros del Este,467785,Radhames Liz,Leones del Escogido,Walk,25,43
@@ -5735,7 +5735,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-17,851484,657656,Ramón Laureano,Leones del Escogido,570488,Phillips Valdez,Toros del Este,Walk,32,35
 2026-11-17,851484,695491,Joshua Báez,Leones del Escogido,570488,Phillips Valdez,Toros del Este,Groundout,23,35
 2026-11-17,851484,682927,Ronny Simon,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Walk,26,24
-2026-11-17,851484,650559,Bryan De La Cruz,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Lineout,29,24
+2026-11-17,851484,650559,Bryan De La Cruz,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Lineout,30,24
 2026-11-17,851484,671655,George Valera,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Flyout,26,24
 2026-11-17,851484,694025,Felix Reyes,Toros del Este,691322,Hansel Marcelino,Leones del Escogido,Pop Out,25,24
 2026-11-17,851484,631222,Michael De La Cruz,Leones del Escogido,570488,Phillips Valdez,Toros del Este,Double,33,35
@@ -5751,7 +5751,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-17,851484,668752,Duke Ellis,Toros del Este,804577,Reid VanScoter,Leones del Escogido,Groundout,28,28
 2026-11-17,851484,665482,Gilberto Celestino,Toros del Este,804577,Reid VanScoter,Leones del Escogido,Single,27,28
 2026-11-17,851484,682927,Ronny Simon,Toros del Este,804577,Reid VanScoter,Leones del Escogido,Walk,26,28
-2026-11-17,851484,650559,Bryan De La Cruz,Toros del Este,691869,Brian McKenna,Leones del Escogido,Single,29,34
+2026-11-17,851484,650559,Bryan De La Cruz,Toros del Este,691869,Brian McKenna,Leones del Escogido,Single,30,34
 2026-11-17,851484,671655,George Valera,Toros del Este,691869,Brian McKenna,Leones del Escogido,Double,26,34
 2026-11-17,851484,694025,Felix Reyes,Toros del Este,691869,Brian McKenna,Leones del Escogido,Walk,25,34
 2026-11-17,851484,682877,Juan Brito,Toros del Este,691869,Brian McKenna,Leones del Escogido,Pop Out,25,34
@@ -5769,7 +5769,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-17,851484,592530,José Marmolejos,Leones del Escogido,682551,Ronaldo Alesandro,Toros del Este,Home Run,33,28
 2026-11-17,851484,501605,Yamaico Navarro,Leones del Escogido,682551,Ronaldo Alesandro,Toros del Este,Strikeout,39,28
 2026-11-17,851484,682927,Ronny Simon,Toros del Este,593576,Héctor Neris,Leones del Escogido,Walk,26,37
-2026-11-17,851484,650559,Bryan De La Cruz,Toros del Este,593576,Héctor Neris,Leones del Escogido,Single,29,37
+2026-11-17,851484,650559,Bryan De La Cruz,Toros del Este,593576,Héctor Neris,Leones del Escogido,Single,30,37
 2026-11-17,851484,671655,George Valera,Toros del Este,593576,Héctor Neris,Leones del Escogido,Sac Fly,26,37
 2026-11-17,851484,694025,Felix Reyes,Toros del Este,593576,Héctor Neris,Leones del Escogido,Strikeout,25,37
 2026-11-17,851484,682877,Juan Brito,Toros del Este,593576,Héctor Neris,Leones del Escogido,Lineout,25,37
@@ -5939,7 +5939,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-18,851422,592530,José Marmolejos,Leones del Escogido,666745,Jhony Brito,Toros del Este,Pop Out,33,28
 2026-11-18,851422,665482,Gilberto Celestino,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Groundout,27,27
 2026-11-18,851422,682927,Ronny Simon,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Single,26,27
-2026-11-18,851422,650559,Bryan De La Cruz,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Strikeout,29,27
+2026-11-18,851422,650559,Bryan De La Cruz,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Strikeout,30,27
 2026-11-18,851422,694025,Felix Reyes,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Forceout,25,27
 2026-11-18,851422,516809,Junior Lake,Leones del Escogido,666745,Jhony Brito,Toros del Este,Flyout,36,28
 2026-11-18,851422,570256,Gregory Polanco,Leones del Escogido,666745,Jhony Brito,Toros del Este,Groundout,35,28
@@ -5957,7 +5957,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-18,851422,592530,José Marmolejos,Leones del Escogido,666745,Jhony Brito,Toros del Este,Flyout,33,28
 2026-11-18,851422,665482,Gilberto Celestino,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Groundout,27,27
 2026-11-18,851422,682927,Ronny Simon,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Pop Out,26,27
-2026-11-18,851422,650559,Bryan De La Cruz,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Flyout,29,27
+2026-11-18,851422,650559,Bryan De La Cruz,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Flyout,30,27
 2026-11-18,851422,516809,Junior Lake,Leones del Escogido,666745,Jhony Brito,Toros del Este,Walk,36,28
 2026-11-18,851422,570256,Gregory Polanco,Leones del Escogido,666745,Jhony Brito,Toros del Este,Groundout,35,28
 2026-11-18,851422,657656,Ramón Laureano,Leones del Escogido,666745,Jhony Brito,Toros del Este,Sac Fly,32,28
@@ -5978,7 +5978,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-18,851422,570256,Gregory Polanco,Leones del Escogido,642758,Domingo Acevedo,Toros del Este,Lineout,35,32
 2026-11-18,851422,657656,Ramón Laureano,Leones del Escogido,642758,Domingo Acevedo,Toros del Este,Groundout,32,32
 2026-11-18,851422,682927,Ronny Simon,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Pop Out,26,27
-2026-11-18,851422,650559,Bryan De La Cruz,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Flyout,29,27
+2026-11-18,851422,650559,Bryan De La Cruz,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Flyout,30,27
 2026-11-18,851422,694025,Felix Reyes,Toros del Este,666659,Sauryn Lao,Leones del Escogido,Strikeout,25,27
 2026-11-18,851422,699013,Esmerlyn Valdez,Leones del Escogido,642759,Julian Fernández,Toros del Este,Single,22,31
 2026-11-18,851422,593523,Marco Hernández,Leones del Escogido,642759,Julian Fernández,Toros del Este,Pop Out,34,31
@@ -5994,7 +5994,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-18,851422,682877,Juan Brito,Toros del Este,665625,Elvis Peguero,Leones del Escogido,Walk,25,29
 2026-11-18,851422,665482,Gilberto Celestino,Toros del Este,665625,Elvis Peguero,Leones del Escogido,Single,27,29
 2026-11-18,851422,682927,Ronny Simon,Toros del Este,665625,Elvis Peguero,Leones del Escogido,Hit By Pitch,26,29
-2026-11-18,851422,650559,Bryan De La Cruz,Toros del Este,675502,Kelly Austin,Leones del Escogido,Single,29,25
+2026-11-18,851422,650559,Bryan De La Cruz,Toros del Este,675502,Kelly Austin,Leones del Escogido,Single,30,25
 2026-11-18,851422,694025,Felix Reyes,Toros del Este,675502,Kelly Austin,Leones del Escogido,Home Run,25,25
 2026-11-18,851422,671655,George Valera,Toros del Este,675502,Kelly Austin,Leones del Escogido,Flyout,26,25
 2026-11-18,851422,622168,Yairo Muñoz,Toros del Este,675502,Kelly Austin,Leones del Escogido,Single,31,25
@@ -6194,13 +6194,13 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-20,851554,669289,Santiago Espinal,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Walk,32,35
 2026-11-20,851554,645302,Victor Robles,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Grounded Into DP,29,35
 2026-11-20,851554,593590,Webster Rivas,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Flyout,36,35
-2026-11-20,851554,682617,Marco Luciano,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Single,25,31
-2026-11-20,851554,693409,César Prieto,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Single,27,31
-2026-11-20,851554,623912,Harold Ramírez,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Single,32,31
-2026-11-20,851554,699024,Leo Bernal,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,22,31
-2026-11-20,851554,622761,Jorge Mateo,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Flyout,31,31
-2026-11-20,851554,694194,Miguel Bleis,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Double,22,31
-2026-11-20,851554,677588,José Tena,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Flyout,25,31
+2026-11-20,851554,682617,Marco Luciano,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Single,25,32
+2026-11-20,851554,693409,César Prieto,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Single,27,32
+2026-11-20,851554,623912,Harold Ramírez,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Single,32,32
+2026-11-20,851554,699024,Leo Bernal,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Strikeout,22,32
+2026-11-20,851554,622761,Jorge Mateo,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Flyout,31,32
+2026-11-20,851554,694194,Miguel Bleis,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Double,22,32
+2026-11-20,851554,677588,José Tena,Estrellas Orientales,641682,Ryan Hendrix,Aguilas Cibaenas,Flyout,25,32
 2026-11-20,851554,669200,Mason McCoy,Aguilas Cibaenas,642376,Jefry Yan,Estrellas Orientales,Groundout,31,30
 2026-11-20,851554,665750,Leody Taveras,Aguilas Cibaenas,642376,Jefry Yan,Estrellas Orientales,Groundout,28,30
 2026-11-20,851554,642451,Luis Liberato,Aguilas Cibaenas,642376,Jefry Yan,Estrellas Orientales,Strikeout,30,30
@@ -6397,7 +6397,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-21,851502,699013,Esmerlyn Valdez,Leones del Escogido,666802,Joel Cesar,Gigantes del Cibao,Lineout,22,30
 2026-11-21,851458,682927,Ronny Simon,Toros del Este,656061,Albert Abreu,Tigres del Licey,Hit By Pitch,26,31
 2026-11-21,851458,665482,Gilberto Celestino,Toros del Este,656061,Albert Abreu,Tigres del Licey,Grounded Into DP,27,31
-2026-11-21,851458,650559,Bryan De La Cruz,Toros del Este,656061,Albert Abreu,Tigres del Licey,Walk,29,31
+2026-11-21,851458,650559,Bryan De La Cruz,Toros del Este,656061,Albert Abreu,Tigres del Licey,Walk,30,31
 2026-11-21,851458,660821,Jesús Sánchez,Toros del Este,656061,Albert Abreu,Tigres del Licey,Strikeout,29,31
 2026-11-21,851458,699043,Yamal Encarnacion,Tigres del Licey,605156,Aaron Brooks,Toros del Este,Single,23,36
 2026-11-21,851458,542436,Cristhian Adames,Tigres del Licey,605156,Aaron Brooks,Toros del Este,Walk,35,36
@@ -6419,7 +6419,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-21,851458,692366,Onil Perez,Toros del Este,656061,Albert Abreu,Tigres del Licey,Single,24,31
 2026-11-21,851458,682927,Ronny Simon,Toros del Este,656061,Albert Abreu,Tigres del Licey,Fielders Choice,26,31
 2026-11-21,851458,665482,Gilberto Celestino,Toros del Este,656061,Albert Abreu,Tigres del Licey,Groundout,27,31
-2026-11-21,851458,650559,Bryan De La Cruz,Toros del Este,656061,Albert Abreu,Tigres del Licey,Fielders Choice Out,29,31
+2026-11-21,851458,650559,Bryan De La Cruz,Toros del Este,656061,Albert Abreu,Tigres del Licey,Fielders Choice Out,30,31
 2026-11-21,851458,660821,Jesús Sánchez,Toros del Este,656061,Albert Abreu,Tigres del Licey,Single,29,31
 2026-11-21,851458,694025,Felix Reyes,Toros del Este,656061,Albert Abreu,Tigres del Licey,Strikeout,25,31
 2026-11-21,851458,681526,Bryan Lavastida,Tigres del Licey,665878,Janser Lara,Toros del Este,Groundout,28,30
@@ -6434,7 +6434,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-21,851458,699043,Yamal Encarnacion,Tigres del Licey,666007,Deyni Olivero,Toros del Este,Bunt Groundout,23,28
 2026-11-21,851458,682927,Ronny Simon,Toros del Este,656061,Albert Abreu,Tigres del Licey,Single,26,31
 2026-11-21,851458,665482,Gilberto Celestino,Toros del Este,656061,Albert Abreu,Tigres del Licey,Lineout,27,31
-2026-11-21,851458,650559,Bryan De La Cruz,Toros del Este,656061,Albert Abreu,Tigres del Licey,Walk,29,31
+2026-11-21,851458,650559,Bryan De La Cruz,Toros del Este,656061,Albert Abreu,Tigres del Licey,Walk,30,31
 2026-11-21,851458,660821,Jesús Sánchez,Toros del Este,656061,Albert Abreu,Tigres del Licey,Groundout,29,31
 2026-11-21,851458,694025,Felix Reyes,Toros del Este,656061,Albert Abreu,Tigres del Licey,Groundout,25,31
 2026-11-21,851458,542436,Cristhian Adames,Tigres del Licey,666007,Deyni Olivero,Toros del Este,Double,35,28
@@ -6633,7 +6633,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-22,851549,642451,Luis Liberato,Aguilas Cibaenas,666768,Anderson Pilar,Gigantes del Cibao,Groundout,30,28
 2026-11-22,851523,682927,Ronny Simon,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Groundout,26,32
 2026-11-22,851523,660821,Jesús Sánchez,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Groundout,29,32
-2026-11-22,851523,650559,Bryan De La Cruz,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Hit By Pitch,29,32
+2026-11-22,851523,650559,Bryan De La Cruz,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Hit By Pitch,30,32
 2026-11-22,851523,650391,Eloy Jiménez,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Groundout,30,32
 2026-11-22,851523,666801,Rodolfo Castro,Estrellas Orientales,592361,Evan Grills,Toros del Este,Groundout,27,34
 2026-11-22,851523,622761,Jorge Mateo,Estrellas Orientales,592361,Evan Grills,Toros del Este,Lineout,31,34
@@ -6654,7 +6654,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-22,851523,600474,Pedro Severino,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Walk,33,32
 2026-11-22,851523,682927,Ronny Simon,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Double,26,32
 2026-11-22,851523,660821,Jesús Sánchez,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Strikeout,29,32
-2026-11-22,851523,650559,Bryan De La Cruz,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Strikeout,29,32
+2026-11-22,851523,650559,Bryan De La Cruz,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Strikeout,30,32
 2026-11-22,851523,682617,Marco Luciano,Estrellas Orientales,665734,Angel Felipe,Toros del Este,Strikeout,25,29
 2026-11-22,851523,623912,Harold Ramírez,Estrellas Orientales,665734,Angel Felipe,Toros del Este,Groundout,32,29
 2026-11-22,851523,429664,Robinson Canó,Estrellas Orientales,665734,Angel Felipe,Toros del Este,Single,44,29
@@ -6671,7 +6671,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-22,851523,600474,Pedro Severino,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Forceout,33,32
 2026-11-22,851523,682927,Ronny Simon,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Forceout,26,32
 2026-11-22,851523,660821,Jesús Sánchez,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Single,29,32
-2026-11-22,851523,650559,Bryan De La Cruz,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Lineout,29,32
+2026-11-22,851523,650559,Bryan De La Cruz,Toros del Este,702352,Spencer Bivens,Estrellas Orientales,Lineout,30,32
 2026-11-22,851523,606132,Raimel Tapia,Estrellas Orientales,672710,Roansy Contreras,Toros del Este,Walk,32,27
 2026-11-22,851523,682617,Marco Luciano,Estrellas Orientales,672710,Roansy Contreras,Toros del Este,Walk,25,27
 2026-11-22,851523,623912,Harold Ramírez,Estrellas Orientales,672710,Roansy Contreras,Toros del Este,Sac Bunt,32,27
@@ -6695,7 +6695,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-22,851523,623507,Josh Lester,Estrellas Orientales,642759,Julian Fernández,Toros del Este,Groundout,32,31
 2026-11-22,851523,682927,Ronny Simon,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Double,26,27
 2026-11-22,851523,660821,Jesús Sánchez,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Single,29,27
-2026-11-22,851523,650559,Bryan De La Cruz,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Forceout,29,27
+2026-11-22,851523,650559,Bryan De La Cruz,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Forceout,30,27
 2026-11-22,851523,650391,Eloy Jiménez,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Grounded Into DP,30,27
 2026-11-22,851523,680118,Dairon Blanco,Estrellas Orientales,670990,Yohan Ramírez,Toros del Este,Walk,33,31
 2026-11-22,851523,666801,Rodolfo Castro,Estrellas Orientales,670990,Yohan Ramírez,Toros del Este,Lineout,27,31
@@ -6892,7 +6892,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-24,851426,682927,Ronny Simon,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Strikeout,26,30
 2026-11-24,851426,660821,Jesús Sánchez,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Single,29,30
 2026-11-24,851426,694025,Felix Reyes,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Groundout,25,30
-2026-11-24,851426,650559,Bryan De La Cruz,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Single,29,30
+2026-11-24,851426,650559,Bryan De La Cruz,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Single,30,30
 2026-11-24,851426,694211,Manuel Pena,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Single,23,30
 2026-11-24,851426,650391,Eloy Jiménez,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Groundout,30,30
 2026-11-24,851426,694230,Hendry Mendez,Gigantes del Cibao,666745,Jhony Brito,Toros del Este,Home Run,23,28
@@ -6913,7 +6913,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-24,851426,682663,Agustín Ramírez,Gigantes del Cibao,666745,Jhony Brito,Toros del Este,Single,25,28
 2026-11-24,851426,451713,Carlos Peguero,Gigantes del Cibao,666745,Jhony Brito,Toros del Este,Groundout,39,28
 2026-11-24,851426,694025,Felix Reyes,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Single,25,30
-2026-11-24,851426,650559,Bryan De La Cruz,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Double,29,30
+2026-11-24,851426,650559,Bryan De La Cruz,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Double,30,30
 2026-11-24,851426,694211,Manuel Pena,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Single,23,30
 2026-11-24,851426,650391,Eloy Jiménez,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Forceout,30,30
 2026-11-24,851426,682877,Juan Brito,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Flyout,25,30
@@ -6926,7 +6926,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-24,851426,682927,Ronny Simon,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Pop Out,26,30
 2026-11-24,851426,660821,Jesús Sánchez,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Groundout,29,30
 2026-11-24,851426,694025,Felix Reyes,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Field Error,25,30
-2026-11-24,851426,650559,Bryan De La Cruz,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Strikeout,29,30
+2026-11-24,851426,650559,Bryan De La Cruz,Toros del Este,665733,Antonio Santos,Gigantes del Cibao,Strikeout,30,30
 2026-11-24,851426,691277,Deyvison De Los Santos,Gigantes del Cibao,665878,Janser Lara,Toros del Este,Strikeout,23,30
 2026-11-24,851426,542303,Marcell Ozuna,Gigantes del Cibao,665878,Janser Lara,Toros del Este,Walk,36,30
 2026-11-24,851426,694230,Hendry Mendez,Gigantes del Cibao,665878,Janser Lara,Toros del Este,Strikeout Double Play,23,30
@@ -6945,7 +6945,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-24,851426,699115,Carlos Jorge,Gigantes del Cibao,682274,Yaramil Hiraldo,Toros del Este,Lineout,23,30
 2026-11-24,851426,691277,Deyvison De Los Santos,Gigantes del Cibao,682274,Yaramil Hiraldo,Toros del Este,Strikeout,23,30
 2026-11-24,851426,694025,Felix Reyes,Toros del Este,683014,Richard Guasch,Gigantes del Cibao,Groundout,25,28
-2026-11-24,851426,650559,Bryan De La Cruz,Toros del Este,683014,Richard Guasch,Gigantes del Cibao,Groundout,29,28
+2026-11-24,851426,650559,Bryan De La Cruz,Toros del Este,683014,Richard Guasch,Gigantes del Cibao,Groundout,30,28
 2026-11-24,851426,694211,Manuel Pena,Toros del Este,683014,Richard Guasch,Gigantes del Cibao,Flyout,23,28
 2026-11-24,851426,542303,Marcell Ozuna,Gigantes del Cibao,670990,Yohan Ramírez,Toros del Este,Groundout,36,31
 2026-11-24,851426,694230,Hendry Mendez,Gigantes del Cibao,670990,Yohan Ramírez,Toros del Este,Groundout,23,31
@@ -7122,7 +7122,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-25,851501,682622,Noelvi Marte,Gigantes del Cibao,692230,Carlos Rodriguez,Toros del Este,Flyout,25,25
 2026-11-25,851501,542303,Marcell Ozuna,Gigantes del Cibao,692230,Carlos Rodriguez,Toros del Este,Single,36,25
 2026-11-25,851501,682663,Agustín Ramírez,Gigantes del Cibao,692230,Carlos Rodriguez,Toros del Este,Groundout,25,25
-2026-11-25,851501,650559,Bryan De La Cruz,Toros del Este,689703,Quinton Martinez,Gigantes del Cibao,Single,29,27
+2026-11-25,851501,650559,Bryan De La Cruz,Toros del Este,689703,Quinton Martinez,Gigantes del Cibao,Single,30,27
 2026-11-25,851501,806958,Felnin Celesten,Toros del Este,689703,Quinton Martinez,Gigantes del Cibao,Strikeout,21,27
 2026-11-25,851501,650391,Eloy Jiménez,Toros del Este,689703,Quinton Martinez,Gigantes del Cibao,Grounded Into DP,30,27
 2026-11-25,851501,642350,Jose Siri,Gigantes del Cibao,692230,Carlos Rodriguez,Toros del Este,Double,31,25
@@ -7143,7 +7143,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-25,851501,688005,Francisco Urbaez,Toros del Este,689703,Quinton Martinez,Gigantes del Cibao,Walk,29,27
 2026-11-25,851501,682927,Ronny Simon,Toros del Este,689703,Quinton Martinez,Gigantes del Cibao,Pop Out,26,27
 2026-11-25,851501,694025,Felix Reyes,Toros del Este,660600,Enoli Paredes,Gigantes del Cibao,Hit By Pitch,25,31
-2026-11-25,851501,650559,Bryan De La Cruz,Toros del Este,660600,Enoli Paredes,Gigantes del Cibao,Single,29,31
+2026-11-25,851501,650559,Bryan De La Cruz,Toros del Este,660600,Enoli Paredes,Gigantes del Cibao,Single,30,31
 2026-11-25,851501,806958,Felnin Celesten,Toros del Este,660600,Enoli Paredes,Gigantes del Cibao,Strikeout,21,31
 2026-11-25,851501,650391,Eloy Jiménez,Toros del Este,660600,Enoli Paredes,Gigantes del Cibao,Forceout,30,31
 2026-11-25,851501,622569,Pablo Reyes,Gigantes del Cibao,692230,Carlos Rodriguez,Toros del Este,Single,33,25
@@ -7161,7 +7161,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-25,851501,702331,Noah Mendlinger,Gigantes del Cibao,570488,Phillips Valdez,Toros del Este,Forceout,26,35
 2026-11-25,851501,682927,Ronny Simon,Toros del Este,666802,Joel Cesar,Gigantes del Cibao,Walk,26,30
 2026-11-25,851501,694025,Felix Reyes,Toros del Este,666802,Joel Cesar,Gigantes del Cibao,Lineout,25,30
-2026-11-25,851501,650559,Bryan De La Cruz,Toros del Este,668869,Tyler Thomas,Gigantes del Cibao,Walk,29,30
+2026-11-25,851501,650559,Bryan De La Cruz,Toros del Este,668869,Tyler Thomas,Gigantes del Cibao,Walk,30,30
 2026-11-25,851501,682877,Juan Brito,Toros del Este,668869,Tyler Thomas,Gigantes del Cibao,Walk,25,30
 2026-11-25,851501,650391,Eloy Jiménez,Toros del Este,668869,Tyler Thomas,Gigantes del Cibao,Grounded Into DP,30,30
 2026-11-25,851501,622569,Pablo Reyes,Gigantes del Cibao,665734,Angel Felipe,Toros del Este,Lineout,33,29
@@ -7178,7 +7178,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-25,851501,642350,Jose Siri,Gigantes del Cibao,703655,Dan Kubiuk,Toros del Este,Single,31,31
 2026-11-25,851501,691277,Deyvison De Los Santos,Gigantes del Cibao,703655,Dan Kubiuk,Toros del Este,Groundout,23,31
 2026-11-25,851501,694025,Felix Reyes,Toros del Este,684871,Enmanuel Mejia,Gigantes del Cibao,Strikeout,25,27
-2026-11-25,851501,650559,Bryan De La Cruz,Toros del Este,684871,Enmanuel Mejia,Gigantes del Cibao,Lineout,29,27
+2026-11-25,851501,650559,Bryan De La Cruz,Toros del Este,684871,Enmanuel Mejia,Gigantes del Cibao,Lineout,30,27
 2026-11-25,851501,682877,Juan Brito,Toros del Este,684871,Enmanuel Mejia,Gigantes del Cibao,Walk,25,27
 2026-11-25,851501,650391,Eloy Jiménez,Toros del Este,684871,Enmanuel Mejia,Gigantes del Cibao,Strikeout,30,27
 2026-11-25,851501,702331,Noah Mendlinger,Gigantes del Cibao,682551,Ronaldo Alesandro,Toros del Este,Groundout,26,28
@@ -7357,7 +7357,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-27,851521,682877,Juan Brito,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Single,25,27
 2026-11-27,851521,682927,Ronny Simon,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Double,26,27
 2026-11-27,851521,694211,Manuel Pena,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Strikeout,23,27
-2026-11-27,851521,650559,Bryan De La Cruz,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Single,29,27
+2026-11-27,851521,650559,Bryan De La Cruz,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Single,30,27
 2026-11-27,851521,694025,Felix Reyes,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Grounded Into DP,25,27
 2026-11-27,851521,677588,José Tena,Estrellas Orientales,672710,Roansy Contreras,Toros del Este,Strikeout,25,27
 2026-11-27,851521,666801,Rodolfo Castro,Estrellas Orientales,672710,Roansy Contreras,Toros del Este,Home Run,27,27
@@ -7373,7 +7373,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-27,851521,682877,Juan Brito,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Single,25,27
 2026-11-27,851521,682927,Ronny Simon,Toros del Este,691032,Luis Moreno,Estrellas Orientales,Walk,26,27
 2026-11-27,851521,694211,Manuel Pena,Toros del Este,700370,Felipe De La Cruz,Estrellas Orientales,Double,23,25
-2026-11-27,851521,650559,Bryan De La Cruz,Toros del Este,700370,Felipe De La Cruz,Estrellas Orientales,Walk,29,25
+2026-11-27,851521,650559,Bryan De La Cruz,Toros del Este,700370,Felipe De La Cruz,Estrellas Orientales,Walk,30,25
 2026-11-27,851521,694025,Felix Reyes,Toros del Este,700370,Felipe De La Cruz,Estrellas Orientales,Strikeout,25,25
 2026-11-27,851521,667803,Ernesto Martinez Jr.,Toros del Este,700370,Felipe De La Cruz,Estrellas Orientales,Grounded Into DP,27,25
 2026-11-27,851521,623507,Josh Lester,Estrellas Orientales,672710,Roansy Contreras,Toros del Este,Groundout,32,27
@@ -7388,7 +7388,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-27,851521,666801,Rodolfo Castro,Estrellas Orientales,672710,Roansy Contreras,Toros del Este,Strikeout,27,27
 2026-11-27,851521,606132,Raimel Tapia,Estrellas Orientales,672710,Roansy Contreras,Toros del Este,Groundout,32,27
 2026-11-27,851521,623912,Harold Ramírez,Estrellas Orientales,665734,Angel Felipe,Toros del Este,Groundout,32,29
-2026-11-27,851521,650559,Bryan De La Cruz,Toros del Este,678868,Eddy Yean,Estrellas Orientales,Groundout,29,25
+2026-11-27,851521,650559,Bryan De La Cruz,Toros del Este,678868,Eddy Yean,Estrellas Orientales,Groundout,30,25
 2026-11-27,851521,694025,Felix Reyes,Toros del Este,678868,Eddy Yean,Estrellas Orientales,Single,25,25
 2026-11-27,851521,667803,Ernesto Martinez Jr.,Toros del Este,678868,Eddy Yean,Estrellas Orientales,Walk,27,25
 2026-11-27,851521,672463,Rafael Lantigua,Toros del Este,678868,Eddy Yean,Estrellas Orientales,Strikeout,28,25
@@ -7400,7 +7400,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-27,851521,682877,Juan Brito,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Groundout,25,28
 2026-11-27,851521,682927,Ronny Simon,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Hit By Pitch,26,28
 2026-11-27,851521,694211,Manuel Pena,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Single,23,28
-2026-11-27,851521,650559,Bryan De La Cruz,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Single,29,28
+2026-11-27,851521,650559,Bryan De La Cruz,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Single,30,28
 2026-11-27,851521,694025,Felix Reyes,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Grounded Into DP,25,28
 2026-11-27,851521,623507,Josh Lester,Estrellas Orientales,570488,Phillips Valdez,Toros del Este,Single,32,35
 2026-11-27,851521,642423,Magneuris Sierra,Estrellas Orientales,570488,Phillips Valdez,Toros del Este,Single,30,35
@@ -7420,7 +7420,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-27,851521,623507,Josh Lester,Estrellas Orientales,642759,Julian Fernández,Toros del Este,Flyout,32,31
 2026-11-27,851521,642423,Magneuris Sierra,Estrellas Orientales,642759,Julian Fernández,Toros del Este,Groundout,30,31
 2026-11-27,851521,694211,Manuel Pena,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Pop Out,23,28
-2026-11-27,851521,650559,Bryan De La Cruz,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Walk,29,28
+2026-11-27,851521,650559,Bryan De La Cruz,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Walk,30,28
 2026-11-27,851521,694025,Felix Reyes,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Flyout,25,28
 2026-11-27,851521,667803,Ernesto Martinez Jr.,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Single,27,28
 2026-11-27,851521,672463,Rafael Lantigua,Toros del Este,660781,Domingo Robles,Estrellas Orientales,Walk,28,28
@@ -7739,7 +7739,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-28,851424,682617,Marco Luciano,Estrellas Orientales,605156,Aaron Brooks,Toros del Este,Flyout,25,36
 2026-11-28,851424,682877,Juan Brito,Toros del Este,696064,Geison Urbaez,Estrellas Orientales,Strikeout,25,26
 2026-11-28,851424,682927,Ronny Simon,Toros del Este,696064,Geison Urbaez,Estrellas Orientales,Strikeout,26,26
-2026-11-28,851424,650559,Bryan De La Cruz,Toros del Este,696064,Geison Urbaez,Estrellas Orientales,Groundout,29,26
+2026-11-28,851424,650559,Bryan De La Cruz,Toros del Este,696064,Geison Urbaez,Estrellas Orientales,Groundout,30,26
 2026-11-28,851424,681584,David Villar,Estrellas Orientales,605156,Aaron Brooks,Toros del Este,Groundout,29,36
 2026-11-28,851424,623912,Harold Ramírez,Estrellas Orientales,605156,Aaron Brooks,Toros del Este,Flyout,32,36
 2026-11-28,851424,429664,Robinson Canó,Estrellas Orientales,605156,Aaron Brooks,Toros del Este,Flyout,44,36
@@ -7755,7 +7755,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-28,851424,672882,Ismael Alcantara,Toros del Este,696064,Geison Urbaez,Estrellas Orientales,Single,28,26
 2026-11-28,851424,682877,Juan Brito,Toros del Este,696064,Geison Urbaez,Estrellas Orientales,Walk,25,26
 2026-11-28,851424,682927,Ronny Simon,Toros del Este,696064,Geison Urbaez,Estrellas Orientales,Walk,26,26
-2026-11-28,851424,650559,Bryan De La Cruz,Toros del Este,664573,Oddy Nunez,Estrellas Orientales,Strikeout,29,29
+2026-11-28,851424,650559,Bryan De La Cruz,Toros del Este,664573,Oddy Nunez,Estrellas Orientales,Strikeout,30,29
 2026-11-28,851424,606132,Raimel Tapia,Estrellas Orientales,605156,Aaron Brooks,Toros del Este,Groundout,32,36
 2026-11-28,851424,682617,Marco Luciano,Estrellas Orientales,605156,Aaron Brooks,Toros del Este,Walk,25,36
 2026-11-28,851424,681584,David Villar,Estrellas Orientales,605156,Aaron Brooks,Toros del Este,Triple,29,36
@@ -7775,7 +7775,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-28,851424,672882,Ismael Alcantara,Toros del Este,692404,Darlin Saladin,Estrellas Orientales,Walk,28,23
 2026-11-28,851424,682877,Juan Brito,Toros del Este,627893,Carlos Belen,Estrellas Orientales,Groundout,25,30
 2026-11-28,851424,682927,Ronny Simon,Toros del Este,627893,Carlos Belen,Estrellas Orientales,Double,26,30
-2026-11-28,851424,650559,Bryan De La Cruz,Toros del Este,627893,Carlos Belen,Estrellas Orientales,Flyout,29,30
+2026-11-28,851424,650559,Bryan De La Cruz,Toros del Este,627893,Carlos Belen,Estrellas Orientales,Flyout,30,30
 2026-11-28,851424,681584,David Villar,Estrellas Orientales,682489,Joe Record,Toros del Este,Double,29,31
 2026-11-28,851424,623912,Harold Ramírez,Estrellas Orientales,682489,Joe Record,Toros del Este,Single,32,31
 2026-11-28,851424,429664,Robinson Canó,Estrellas Orientales,682489,Joe Record,Toros del Este,Strikeout,44,31
@@ -7795,7 +7795,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-28,851424,672882,Ismael Alcantara,Toros del Este,682645,Jerming Rosario,Estrellas Orientales,Single,28,24
 2026-11-28,851424,682877,Juan Brito,Toros del Este,682645,Jerming Rosario,Estrellas Orientales,Walk,25,24
 2026-11-28,851424,682927,Ronny Simon,Toros del Este,666619,Gregory Santos,Estrellas Orientales,Forceout,26,27
-2026-11-28,851424,650559,Bryan De La Cruz,Toros del Este,666619,Gregory Santos,Estrellas Orientales,Strikeout,29,27
+2026-11-28,851424,650559,Bryan De La Cruz,Toros del Este,666619,Gregory Santos,Estrellas Orientales,Strikeout,30,27
 2026-11-28,851424,429664,Robinson Canó,Estrellas Orientales,682274,Yaramil Hiraldo,Toros del Este,Flyout,44,30
 2026-11-28,851424,699024,Leo Bernal,Estrellas Orientales,682274,Yaramil Hiraldo,Toros del Este,Pop Out,22,30
 2026-11-28,851424,666801,Rodolfo Castro,Estrellas Orientales,682274,Yaramil Hiraldo,Toros del Este,Triple,27,30
@@ -7815,7 +7815,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-29,851550,573669,Aderlin Rodríguez,Aguilas Cibaenas,666007,Deyni Olivero,Toros del Este,Strikeout,35,28
 2026-11-29,851550,665750,Leody Taveras,Aguilas Cibaenas,666007,Deyni Olivero,Toros del Este,Walk,28,28
 2026-11-29,851550,641555,J.C. Escarra,Aguilas Cibaenas,666007,Deyni Olivero,Toros del Este,Flyout,31,28
-2026-11-29,851550,650559,Bryan De La Cruz,Toros del Este,677667,Luis Pena,Aguilas Cibaenas,Groundout,29,28
+2026-11-29,851550,650559,Bryan De La Cruz,Toros del Este,677667,Luis Pena,Aguilas Cibaenas,Groundout,30,28
 2026-11-29,851550,694025,Felix Reyes,Toros del Este,677667,Luis Pena,Aguilas Cibaenas,Groundout,25,28
 2026-11-29,851550,699073,Thayron Liranzo,Toros del Este,677667,Luis Pena,Aguilas Cibaenas,Double,23,28
 2026-11-29,851550,672463,Rafael Lantigua,Toros del Este,677667,Luis Pena,Aguilas Cibaenas,Lineout,28,28
@@ -7832,7 +7832,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-29,851550,665750,Leody Taveras,Aguilas Cibaenas,570488,Phillips Valdez,Toros del Este,Strikeout,28,35
 2026-11-29,851550,682927,Ronny Simon,Toros del Este,677667,Luis Pena,Aguilas Cibaenas,Single,26,28
 2026-11-29,851550,694211,Manuel Pena,Toros del Este,677667,Luis Pena,Aguilas Cibaenas,Pop Out,23,28
-2026-11-29,851550,650559,Bryan De La Cruz,Toros del Este,677667,Luis Pena,Aguilas Cibaenas,Strikeout,29,28
+2026-11-29,851550,650559,Bryan De La Cruz,Toros del Este,677667,Luis Pena,Aguilas Cibaenas,Strikeout,30,28
 2026-11-29,851550,641555,J.C. Escarra,Aguilas Cibaenas,592361,Evan Grills,Toros del Este,Strikeout,31,34
 2026-11-29,851550,690022,Ryan Ritter,Aguilas Cibaenas,592361,Evan Grills,Toros del Este,Groundout,26,34
 2026-11-29,851550,669384,Raynel Delgado,Aguilas Cibaenas,592361,Evan Grills,Toros del Este,Single,26,34
@@ -7856,7 +7856,7 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-11-29,851550,642451,Luis Liberato,Aguilas Cibaenas,656647,Taylor Lehman,Toros del Este,Sac Fly,30,30
 2026-11-29,851550,669289,Santiago Espinal,Aguilas Cibaenas,656647,Taylor Lehman,Toros del Este,Flyout,32,30
 2026-11-29,851550,694211,Manuel Pena,Toros del Este,669993,Raul Brito,Aguilas Cibaenas,Strikeout,23,29
-2026-11-29,851550,650559,Bryan De La Cruz,Toros del Este,669993,Raul Brito,Aguilas Cibaenas,Groundout,29,29
+2026-11-29,851550,650559,Bryan De La Cruz,Toros del Este,669993,Raul Brito,Aguilas Cibaenas,Groundout,30,29
 2026-11-29,851550,694025,Felix Reyes,Toros del Este,669993,Raul Brito,Aguilas Cibaenas,Groundout,25,29
 2026-11-29,851550,691176,Jasson Domínguez,Aguilas Cibaenas,665878,Janser Lara,Toros del Este,Single,23,30
 2026-11-29,851550,573669,Aderlin Rodríguez,Aguilas Cibaenas,665878,Janser Lara,Toros del Este,Hit By Pitch,35,30
@@ -8755,9 +8755,9 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-12-05,874113,671218,Heliot Ramos,LBPRC All-Stars,682551,Ronaldo Alesandro,LIDOM All-Stars,Pop Out,27,28
 2026-12-05,874113,656896,Emmanuel Rivera,LBPRC All-Stars,682551,Ronaldo Alesandro,LIDOM All-Stars,Flyout,30,28
 2026-12-05,874113,592696,Eddie Rosario,LBPRC All-Stars,682551,Ronaldo Alesandro,LIDOM All-Stars,Groundout,35,28
-2026-12-05,874113,570481,Erik González,LIDOM All-Stars,502327,Héctor Santiago,LBPRC All-Stars,Pop Out,35,38
-2026-12-05,874113,429664,Robinson Canó,LIDOM All-Stars,502327,Héctor Santiago,LBPRC All-Stars,Groundout,44,38
-2026-12-05,874113,695491,Joshua Báez,LIDOM All-Stars,502327,Héctor Santiago,LBPRC All-Stars,Groundout,23,38
+2026-12-05,874113,570481,Erik González,LIDOM All-Stars,502327,Héctor Santiago,LBPRC All-Stars,Pop Out,35,39
+2026-12-05,874113,429664,Robinson Canó,LIDOM All-Stars,502327,Héctor Santiago,LBPRC All-Stars,Groundout,44,39
+2026-12-05,874113,695491,Joshua Báez,LIDOM All-Stars,502327,Héctor Santiago,LBPRC All-Stars,Groundout,23,39
 2026-12-05,874113,671286,Johnathan Rodríguez,LBPRC All-Stars,672767,Deury Carrasco,LIDOM All-Stars,Lineout,27,27
 2026-12-05,874113,656371,Isan Díaz,LBPRC All-Stars,672767,Deury Carrasco,LIDOM All-Stars,Single,30,27
 2026-12-05,874113,543877,Christian Vázquez,LBPRC All-Stars,672767,Deury Carrasco,LIDOM All-Stars,Field Error,36,27
@@ -10136,10 +10136,10 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-12-13,851466,594694,Wilmer Difo,Toros del Este,663989,Nick Vespi,Leones del Escogido,Flyout,34,31
 2026-12-13,851466,622168,Yairo Muñoz,Toros del Este,663989,Nick Vespi,Leones del Escogido,Lineout,31,31
 2026-12-13,851466,665482,Gilberto Celestino,Toros del Este,663989,Nick Vespi,Leones del Escogido,Groundout,27,31
-2026-12-13,851466,593647,Sócrates Brito,Leones del Escogido,683636,Juan Carela,Toros del Este,Strikeout,34,24
-2026-12-13,851466,800305,Jesús  Báez,Leones del Escogido,683636,Juan Carela,Toros del Este,Groundout,21,24
-2026-12-13,851466,678594,Randy Florentino,Leones del Escogido,683636,Juan Carela,Toros del Este,Walk,26,24
-2026-12-13,851466,593523,Marco Hernández,Leones del Escogido,683636,Juan Carela,Toros del Este,Groundout,34,24
+2026-12-13,851466,593647,Sócrates Brito,Leones del Escogido,683636,Juan Carela,Toros del Este,Strikeout,34,25
+2026-12-13,851466,800305,Jesús  Báez,Leones del Escogido,683636,Juan Carela,Toros del Este,Groundout,21,25
+2026-12-13,851466,678594,Randy Florentino,Leones del Escogido,683636,Juan Carela,Toros del Este,Walk,26,25
+2026-12-13,851466,593523,Marco Hernández,Leones del Escogido,683636,Juan Carela,Toros del Este,Groundout,34,25
 2026-12-13,851548,516631,Gustavo Nunez,Tigres del Licey,677667,Luis Pena,Aguilas Cibaenas,Groundout,38,28
 2026-12-13,851548,542436,Cristhian Adames,Tigres del Licey,677667,Luis Pena,Aguilas Cibaenas,Groundout,35,28
 2026-12-13,851548,609274,Elier Hernandez,Tigres del Licey,677667,Luis Pena,Aguilas Cibaenas,Strikeout,32,28
@@ -10219,3 +10219,216 @@ date,game_pk,batter_id,batter,batter_team,pitcher_id,pitcher,pitcher_team,event,
 2026-12-13,851548,671213,Triston Casas,Tigres del Licey,625510,Erick Mejia,Aguilas Cibaenas,Single,26,32
 2026-12-13,851548,642336,Francisco Mejía,Tigres del Licey,625510,Erick Mejia,Aguilas Cibaenas,Hit By Pitch,31,32
 2026-12-13,851548,677595,Ronny Mauricio,Tigres del Licey,625510,Erick Mejia,Aguilas Cibaenas,Strikeout,25,32
+2026-12-15,851472,682622,Noelvi Marte,Gigantes del Cibao,467785,Radhames Liz,Leones del Escogido,Strikeout,25,43
+2026-12-15,851472,542303,Marcell Ozuna,Gigantes del Cibao,467785,Radhames Liz,Leones del Escogido,Single,36,43
+2026-12-15,851472,671277,Luis García Jr.,Gigantes del Cibao,467785,Radhames Liz,Leones del Escogido,Flyout,26,43
+2026-12-15,851472,596142,Gary Sánchez,Gigantes del Cibao,467785,Radhames Liz,Leones del Escogido,Pop Out,34,43
+2026-12-15,851472,660644,Vidal Bruján,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Single,28,33
+2026-12-15,851472,570481,Erik González,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Single,35,33
+2026-12-15,851472,593523,Marco Hernández,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Groundout,34,33
+2026-12-15,851472,467793,Carlos Santana,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Walk,40,33
+2026-12-15,851472,570256,Gregory Polanco,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Field Error,35,33
+2026-12-15,851472,645302,Victor Robles,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Strikeout,29,33
+2026-12-15,851472,592530,José Marmolejos,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Groundout,33,33
+2026-12-15,851472,622569,Pablo Reyes,Gigantes del Cibao,467785,Radhames Liz,Leones del Escogido,Walk,33,43
+2026-12-15,851472,699115,Carlos Jorge,Gigantes del Cibao,467785,Radhames Liz,Leones del Escogido,Single,23,43
+2026-12-15,851472,663609,Luken Baker,Gigantes del Cibao,467785,Radhames Liz,Leones del Escogido,Strikeout Double Play,29,43
+2026-12-15,851472,694230,Hendry Mendez,Gigantes del Cibao,467785,Radhames Liz,Leones del Escogido,Groundout,23,43
+2026-12-15,851472,666695,Jonathan Guzmán,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Pop Out,27,33
+2026-12-15,851472,665804,Miguel Amaya,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Groundout,27,33
+2026-12-15,851472,660644,Vidal Bruján,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Groundout,28,33
+2026-12-15,851472,679734,Julio Carreras,Gigantes del Cibao,467785,Radhames Liz,Leones del Escogido,Flyout,26,43
+2026-12-15,851472,682622,Noelvi Marte,Gigantes del Cibao,467785,Radhames Liz,Leones del Escogido,Walk,25,43
+2026-12-15,851472,542303,Marcell Ozuna,Gigantes del Cibao,691172,Yosver Zulueta,Leones del Escogido,Flyout,36,28
+2026-12-15,851472,671277,Luis García Jr.,Gigantes del Cibao,691172,Yosver Zulueta,Leones del Escogido,Lineout,26,28
+2026-12-15,851472,570481,Erik González,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Groundout,35,33
+2026-12-15,851472,593523,Marco Hernández,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Triple,34,33
+2026-12-15,851472,467793,Carlos Santana,Leones del Escogido,596043,Daniel Mengden,Gigantes del Cibao,Double Play,40,33
+2026-12-15,851472,596142,Gary Sánchez,Gigantes del Cibao,684083,Jorge Gonzalez,Leones del Escogido,Lineout,34,24
+2026-12-15,851472,622569,Pablo Reyes,Gigantes del Cibao,684083,Jorge Gonzalez,Leones del Escogido,Double,33,24
+2026-12-15,851472,699115,Carlos Jorge,Gigantes del Cibao,684083,Jorge Gonzalez,Leones del Escogido,Pop Out,23,24
+2026-12-15,851472,663609,Luken Baker,Gigantes del Cibao,684083,Jorge Gonzalez,Leones del Escogido,Strikeout,29,24
+2026-12-15,851472,570256,Gregory Polanco,Leones del Escogido,659275,Dinelson Lamet,Gigantes del Cibao,Flyout,35,34
+2026-12-15,851472,645302,Victor Robles,Leones del Escogido,659275,Dinelson Lamet,Gigantes del Cibao,Pop Out,29,34
+2026-12-15,851472,592530,José Marmolejos,Leones del Escogido,659275,Dinelson Lamet,Gigantes del Cibao,Strikeout,33,34
+2026-12-15,851472,694230,Hendry Mendez,Gigantes del Cibao,675195,Juan Mercedes,Leones del Escogido,Flyout,23,26
+2026-12-15,851472,679734,Julio Carreras,Gigantes del Cibao,675195,Juan Mercedes,Leones del Escogido,Home Run,26,26
+2026-12-15,851472,682622,Noelvi Marte,Gigantes del Cibao,675195,Juan Mercedes,Leones del Escogido,Pop Out,25,26
+2026-12-15,851472,542303,Marcell Ozuna,Gigantes del Cibao,675195,Juan Mercedes,Leones del Escogido,Pop Out,36,26
+2026-12-15,851472,666695,Jonathan Guzmán,Leones del Escogido,659275,Dinelson Lamet,Gigantes del Cibao,Pop Out,27,34
+2026-12-15,851472,665804,Miguel Amaya,Leones del Escogido,659275,Dinelson Lamet,Gigantes del Cibao,Strikeout,27,34
+2026-12-15,851472,660644,Vidal Bruján,Leones del Escogido,659275,Dinelson Lamet,Gigantes del Cibao,Flyout,28,34
+2026-12-15,851472,671277,Luis García Jr.,Gigantes del Cibao,517008,Alex Colomé,Leones del Escogido,Pop Out,26,37
+2026-12-15,851472,596142,Gary Sánchez,Gigantes del Cibao,517008,Alex Colomé,Leones del Escogido,Walk,34,37
+2026-12-15,851472,622569,Pablo Reyes,Gigantes del Cibao,517008,Alex Colomé,Leones del Escogido,Grounded Into DP,33,37
+2026-12-15,851472,570481,Erik González,Leones del Escogido,699044,Miguel Ullola,Gigantes del Cibao,Flyout,35,24
+2026-12-15,851472,593523,Marco Hernández,Leones del Escogido,699044,Miguel Ullola,Gigantes del Cibao,Strikeout,34,24
+2026-12-15,851472,467793,Carlos Santana,Leones del Escogido,699044,Miguel Ullola,Gigantes del Cibao,Pop Out,40,24
+2026-12-15,851472,699115,Carlos Jorge,Gigantes del Cibao,691322,Hansel Marcelino,Leones del Escogido,Strikeout,23,24
+2026-12-15,851472,663609,Luken Baker,Gigantes del Cibao,691322,Hansel Marcelino,Leones del Escogido,Pop Out,29,24
+2026-12-15,851472,694230,Hendry Mendez,Gigantes del Cibao,691322,Hansel Marcelino,Leones del Escogido,Groundout,23,24
+2026-12-15,851472,570256,Gregory Polanco,Leones del Escogido,684871,Enmanuel Mejia,Gigantes del Cibao,Flyout,35,27
+2026-12-15,851472,645302,Victor Robles,Leones del Escogido,684871,Enmanuel Mejia,Gigantes del Cibao,Pop Out,29,27
+2026-12-15,851472,592530,José Marmolejos,Leones del Escogido,684871,Enmanuel Mejia,Gigantes del Cibao,Home Run,33,27
+2026-12-15,851472,666695,Jonathan Guzmán,Leones del Escogido,684871,Enmanuel Mejia,Gigantes del Cibao,Strikeout,27,27
+2026-12-15,851472,679734,Julio Carreras,Gigantes del Cibao,641582,Matt Foster,Leones del Escogido,Walk,26,31
+2026-12-15,851472,682622,Noelvi Marte,Gigantes del Cibao,641582,Matt Foster,Leones del Escogido,Flyout,25,31
+2026-12-15,851472,542303,Marcell Ozuna,Gigantes del Cibao,641582,Matt Foster,Leones del Escogido,Grounded Into DP,36,31
+2026-12-15,851472,665804,Miguel Amaya,Leones del Escogido,672442,Yovanny Cruz,Gigantes del Cibao,Single,27,27
+2026-12-15,851472,660644,Vidal Bruján,Leones del Escogido,672442,Yovanny Cruz,Gigantes del Cibao,Strikeout,28,27
+2026-12-15,851472,570481,Erik González,Leones del Escogido,672442,Yovanny Cruz,Gigantes del Cibao,Single,35,27
+2026-12-15,851472,593523,Marco Hernández,Leones del Escogido,672442,Yovanny Cruz,Gigantes del Cibao,Triple,34,27
+2026-12-15,851472,467793,Carlos Santana,Leones del Escogido,682445,Domingo Gonzalez,Gigantes del Cibao,Single,40,27
+2026-12-15,851472,570256,Gregory Polanco,Leones del Escogido,682445,Domingo Gonzalez,Gigantes del Cibao,Home Run,35,27
+2026-12-15,851472,645302,Victor Robles,Leones del Escogido,682445,Domingo Gonzalez,Gigantes del Cibao,Groundout,29,27
+2026-12-15,851472,592530,José Marmolejos,Leones del Escogido,682445,Domingo Gonzalez,Gigantes del Cibao,Flyout,33,27
+2026-12-15,851472,671277,Luis García Jr.,Gigantes del Cibao,593576,Héctor Neris,Leones del Escogido,Single,26,37
+2026-12-15,851472,596142,Gary Sánchez,Gigantes del Cibao,593576,Héctor Neris,Leones del Escogido,Strikeout,34,37
+2026-12-15,851472,622569,Pablo Reyes,Gigantes del Cibao,593576,Héctor Neris,Leones del Escogido,Strikeout,33,37
+2026-12-15,851472,699115,Carlos Jorge,Gigantes del Cibao,593576,Héctor Neris,Leones del Escogido,Pop Out,23,37
+2026-12-15,851533,666801,Rodolfo Castro,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Strikeout,27,31
+2026-12-15,851533,622761,Jorge Mateo,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Strikeout,31,31
+2026-12-15,851533,665487,Fernando Tatis Jr.,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Walk,27,31
+2026-12-15,851533,682617,Marco Luciano,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Flyout,25,31
+2026-12-15,851533,672642,Steward Berroa,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Flyout,27,31
+2026-12-15,851533,677649,Ezequiel Duran,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Single,27,31
+2026-12-15,851533,642451,Luis Liberato,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Groundout,30,31
+2026-12-15,851533,573669,Aderlin Rodríguez,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Strikeout,35,31
+2026-12-15,851533,623912,Harold Ramírez,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Flyout,32,31
+2026-12-15,851533,429664,Robinson Canó,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Groundout,44,31
+2026-12-15,851533,660757,Oscar Gonzalez,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Groundout,28,31
+2026-12-15,851533,665750,Leody Taveras,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Groundout,28,31
+2026-12-15,851533,669289,Santiago Espinal,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Strikeout,32,31
+2026-12-15,851533,641555,J.C. Escarra,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Groundout,31,31
+2026-12-15,851533,681584,David Villar,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Strikeout,29,31
+2026-12-15,851533,699024,Leo Bernal,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Flyout,22,31
+2026-12-15,851533,666801,Rodolfo Castro,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Walk,27,31
+2026-12-15,851533,691182,Adael Amador,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Single,23,31
+2026-12-15,851533,691001,Robert Moore,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Flyout,24,31
+2026-12-15,851533,672642,Steward Berroa,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Flyout,27,31
+2026-12-15,851533,677649,Ezequiel Duran,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Flyout,27,31
+2026-12-15,851533,622761,Jorge Mateo,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Groundout,31,31
+2026-12-15,851533,665487,Fernando Tatis Jr.,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Single,27,31
+2026-12-15,851533,682617,Marco Luciano,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Home Run,25,31
+2026-12-15,851533,623912,Harold Ramírez,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Single,32,31
+2026-12-15,851533,429664,Robinson Canó,Estrellas Orientales,656970,Devin Smeltzer,Aguilas Cibaenas,Flyout,44,31
+2026-12-15,851533,660757,Oscar Gonzalez,Estrellas Orientales,672767,Deury Carrasco,Aguilas Cibaenas,Single,28,27
+2026-12-15,851533,681584,David Villar,Estrellas Orientales,672767,Deury Carrasco,Aguilas Cibaenas,Flyout,29,27
+2026-12-15,851533,642451,Luis Liberato,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Strikeout,30,31
+2026-12-15,851533,573669,Aderlin Rodríguez,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Groundout,35,31
+2026-12-15,851533,665750,Leody Taveras,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Strikeout,28,31
+2026-12-15,851533,699024,Leo Bernal,Estrellas Orientales,606160,Rafael Montero,Aguilas Cibaenas,Strikeout,22,36
+2026-12-15,851533,666801,Rodolfo Castro,Estrellas Orientales,606160,Rafael Montero,Aguilas Cibaenas,Strikeout,27,36
+2026-12-15,851533,622761,Jorge Mateo,Estrellas Orientales,606160,Rafael Montero,Aguilas Cibaenas,Walk,31,36
+2026-12-15,851533,665487,Fernando Tatis Jr.,Estrellas Orientales,606160,Rafael Montero,Aguilas Cibaenas,Strikeout,27,36
+2026-12-15,851533,669289,Santiago Espinal,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Flyout,32,31
+2026-12-15,851533,641555,J.C. Escarra,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Flyout,31,31
+2026-12-15,851533,691182,Adael Amador,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Groundout,23,31
+2026-12-15,851533,682617,Marco Luciano,Estrellas Orientales,606160,Rafael Montero,Aguilas Cibaenas,Walk,25,36
+2026-12-15,851533,623912,Harold Ramírez,Estrellas Orientales,606160,Rafael Montero,Aguilas Cibaenas,Forceout,32,36
+2026-12-15,851533,429664,Robinson Canó,Estrellas Orientales,650893,Génesis Cabrera,Aguilas Cibaenas,Walk,44,30
+2026-12-15,851533,660757,Oscar Gonzalez,Estrellas Orientales,650893,Génesis Cabrera,Aguilas Cibaenas,Single,28,30
+2026-12-15,851533,681584,David Villar,Estrellas Orientales,650893,Génesis Cabrera,Aguilas Cibaenas,Sac Fly,29,30
+2026-12-15,851533,699024,Leo Bernal,Estrellas Orientales,650893,Génesis Cabrera,Aguilas Cibaenas,Groundout,22,30
+2026-12-15,851533,691001,Robert Moore,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Lineout,24,31
+2026-12-15,851533,672642,Steward Berroa,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Strikeout,27,31
+2026-12-15,851533,677649,Ezequiel Duran,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Double,27,31
+2026-12-15,851533,642451,Luis Liberato,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Single,30,31
+2026-12-15,851533,573669,Aderlin Rodríguez,Aguilas Cibaenas,642601,Oscar De La Cruz,Estrellas Orientales,Groundout,35,31
+2026-12-15,851533,666801,Rodolfo Castro,Estrellas Orientales,681185,Yoelvin Silven,Aguilas Cibaenas,Strikeout,27,27
+2026-12-15,851533,622761,Jorge Mateo,Estrellas Orientales,681185,Yoelvin Silven,Aguilas Cibaenas,Single,31,27
+2026-12-15,851533,665487,Fernando Tatis Jr.,Estrellas Orientales,681185,Yoelvin Silven,Aguilas Cibaenas,Groundout,27,27
+2026-12-15,851533,665750,Leody Taveras,Aguilas Cibaenas,664573,Oddy Nunez,Estrellas Orientales,Strikeout,28,29
+2026-12-15,851533,669289,Santiago Espinal,Aguilas Cibaenas,664573,Oddy Nunez,Estrellas Orientales,Groundout,32,29
+2026-12-15,851533,641555,J.C. Escarra,Aguilas Cibaenas,664573,Oddy Nunez,Estrellas Orientales,Groundout,31,29
+2026-12-15,851533,682617,Marco Luciano,Estrellas Orientales,658551,Junior Fernández,Aguilas Cibaenas,Strikeout,25,29
+2026-12-15,851533,623912,Harold Ramírez,Estrellas Orientales,658551,Junior Fernández,Aguilas Cibaenas,Strikeout,32,29
+2026-12-15,851533,429664,Robinson Canó,Estrellas Orientales,658551,Junior Fernández,Aguilas Cibaenas,Strikeout,44,29
+2026-12-15,851533,691182,Adael Amador,Aguilas Cibaenas,642376,Jefry Yan,Estrellas Orientales,Single,23,30
+2026-12-15,851533,691001,Robert Moore,Aguilas Cibaenas,642376,Jefry Yan,Estrellas Orientales,Forceout,24,30
+2026-12-15,851533,672642,Steward Berroa,Aguilas Cibaenas,642376,Jefry Yan,Estrellas Orientales,Grounded Into DP,27,30
+2026-12-15,851533,660757,Oscar Gonzalez,Estrellas Orientales,642546,Jonathan Hernández,Aguilas Cibaenas,Groundout,28,30
+2026-12-15,851533,681584,David Villar,Estrellas Orientales,642546,Jonathan Hernández,Aguilas Cibaenas,Lineout,29,30
+2026-12-15,851533,699024,Leo Bernal,Estrellas Orientales,642546,Jonathan Hernández,Aguilas Cibaenas,Lineout,22,30
+2026-12-15,851533,677649,Ezequiel Duran,Aguilas Cibaenas,472610,Luis García,Estrellas Orientales,Pop Out,27,39
+2026-12-15,851533,642451,Luis Liberato,Aguilas Cibaenas,472610,Luis García,Estrellas Orientales,Flyout,30,39
+2026-12-15,851533,573669,Aderlin Rodríguez,Aguilas Cibaenas,472610,Luis García,Estrellas Orientales,Groundout,35,39
+2026-12-15,851417,516631,Gustavo Nunez,Tigres del Licey,592361,Evan Grills,Toros del Este,Flyout,38,34
+2026-12-15,851417,542436,Cristhian Adames,Tigres del Licey,592361,Evan Grills,Toros del Este,Strikeout,35,34
+2026-12-15,851417,666971,Lourdes Gurriel Jr.,Tigres del Licey,592361,Evan Grills,Toros del Este,Single,33,34
+2026-12-15,851417,671213,Triston Casas,Tigres del Licey,592361,Evan Grills,Toros del Este,Walk,26,34
+2026-12-15,851417,609274,Elier Hernandez,Tigres del Licey,592361,Evan Grills,Toros del Este,Forceout,32,34
+2026-12-15,851417,682927,Ronny Simon,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Groundout,26,29
+2026-12-15,851417,665482,Gilberto Celestino,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Groundout,27,29
+2026-12-15,851417,699073,Thayron Liranzo,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Strikeout,23,29
+2026-12-15,851417,681526,Bryan Lavastida,Tigres del Licey,592361,Evan Grills,Toros del Este,Strikeout,28,34
+2026-12-15,851417,691292,Angel Ortiz,Tigres del Licey,592361,Evan Grills,Toros del Este,Groundout,24,34
+2026-12-15,851417,815906,Angel Feliz,Tigres del Licey,592361,Evan Grills,Toros del Este,Single,20,34
+2026-12-15,851417,664314,Estevan Florial,Tigres del Licey,592361,Evan Grills,Toros del Este,Single,29,34
+2026-12-15,851417,516631,Gustavo Nunez,Tigres del Licey,592361,Evan Grills,Toros del Este,Groundout,38,34
+2026-12-15,851417,690924,Braxton Fulford,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Lineout,28,29
+2026-12-15,851417,687597,Jordan Beck,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Single,25,29
+2026-12-15,851417,694211,Manuel Pena,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Flyout,23,29
+2026-12-15,851417,622168,Yairo Muñoz,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Groundout,31,29
+2026-12-15,851417,542436,Cristhian Adames,Tigres del Licey,592361,Evan Grills,Toros del Este,Groundout,35,34
+2026-12-15,851417,666971,Lourdes Gurriel Jr.,Tigres del Licey,592361,Evan Grills,Toros del Este,Double,33,34
+2026-12-15,851417,671213,Triston Casas,Tigres del Licey,592361,Evan Grills,Toros del Este,Walk,26,34
+2026-12-15,851417,609274,Elier Hernandez,Tigres del Licey,592361,Evan Grills,Toros del Este,Pop Out,32,34
+2026-12-15,851417,681526,Bryan Lavastida,Tigres del Licey,570488,Phillips Valdez,Toros del Este,Hit By Pitch,28,35
+2026-12-15,851417,691292,Angel Ortiz,Tigres del Licey,570488,Phillips Valdez,Toros del Este,Strikeout,24,35
+2026-12-15,851417,594694,Wilmer Difo,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Double,34,29
+2026-12-15,851417,672463,Rafael Lantigua,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Sac Bunt,28,29
+2026-12-15,851417,682927,Ronny Simon,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Groundout,26,29
+2026-12-15,851417,665482,Gilberto Celestino,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Single,27,29
+2026-12-15,851417,815906,Angel Feliz,Tigres del Licey,570488,Phillips Valdez,Toros del Este,Groundout,20,35
+2026-12-15,851417,664314,Estevan Florial,Tigres del Licey,570488,Phillips Valdez,Toros del Este,Single,29,35
+2026-12-15,851417,516631,Gustavo Nunez,Tigres del Licey,570488,Phillips Valdez,Toros del Este,Strikeout,38,35
+2026-12-15,851417,542436,Cristhian Adames,Tigres del Licey,570488,Phillips Valdez,Toros del Este,Groundout,35,35
+2026-12-15,851417,699073,Thayron Liranzo,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Groundout,23,29
+2026-12-15,851417,690924,Braxton Fulford,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Pop Out,28,29
+2026-12-15,851417,687597,Jordan Beck,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Single,25,29
+2026-12-15,851417,666971,Lourdes Gurriel Jr.,Tigres del Licey,703655,Dan Kubiuk,Toros del Este,Single,33,31
+2026-12-15,851417,671213,Triston Casas,Tigres del Licey,703655,Dan Kubiuk,Toros del Este,Flyout,26,31
+2026-12-15,851417,609274,Elier Hernandez,Tigres del Licey,703655,Dan Kubiuk,Toros del Este,Single,32,31
+2026-12-15,851417,681526,Bryan Lavastida,Tigres del Licey,703655,Dan Kubiuk,Toros del Este,Grounded Into DP,28,31
+2026-12-15,851417,694211,Manuel Pena,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Strikeout,23,29
+2026-12-15,851417,622168,Yairo Muñoz,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Groundout,31,29
+2026-12-15,851417,594694,Wilmer Difo,Toros del Este,650668,Humberto Mejía,Tigres del Licey,Groundout,34,29
+2026-12-15,851417,691292,Angel Ortiz,Tigres del Licey,663535,Juan Hillman,Toros del Este,Single,24,29
+2026-12-15,851417,815906,Angel Feliz,Tigres del Licey,663535,Juan Hillman,Toros del Este,Strikeout,20,29
+2026-12-15,851417,664314,Estevan Florial,Tigres del Licey,663535,Juan Hillman,Toros del Este,Single,29,29
+2026-12-15,851417,516631,Gustavo Nunez,Tigres del Licey,663535,Juan Hillman,Toros del Este,Groundout,38,29
+2026-12-15,851417,672463,Rafael Lantigua,Toros del Este,672841,Carlos Vargas,Tigres del Licey,Strikeout,28,27
+2026-12-15,851417,682927,Ronny Simon,Toros del Este,672841,Carlos Vargas,Tigres del Licey,Strikeout,26,27
+2026-12-15,851417,665482,Gilberto Celestino,Toros del Este,672841,Carlos Vargas,Tigres del Licey,Walk,27,27
+2026-12-15,851417,699073,Thayron Liranzo,Toros del Este,672841,Carlos Vargas,Tigres del Licey,Strikeout,23,27
+2026-12-15,851417,542436,Cristhian Adames,Tigres del Licey,642759,Julian Fernández,Toros del Este,Single,35,31
+2026-12-15,851417,666971,Lourdes Gurriel Jr.,Tigres del Licey,642759,Julian Fernández,Toros del Este,Flyout,33,31
+2026-12-15,851417,671213,Triston Casas,Tigres del Licey,642759,Julian Fernández,Toros del Este,Intent Walk,26,31
+2026-12-15,851417,609274,Elier Hernandez,Tigres del Licey,642759,Julian Fernández,Toros del Este,Strikeout,32,31
+2026-12-15,851417,681526,Bryan Lavastida,Tigres del Licey,642759,Julian Fernández,Toros del Este,Single,28,31
+2026-12-15,851417,691292,Angel Ortiz,Tigres del Licey,642759,Julian Fernández,Toros del Este,Single,24,31
+2026-12-15,851417,815906,Angel Feliz,Tigres del Licey,676515,Cam Robinson,Toros del Este,Double,20,27
+2026-12-15,851417,664314,Estevan Florial,Tigres del Licey,676515,Cam Robinson,Toros del Este,Single,29,27
+2026-12-15,851417,516631,Gustavo Nunez,Tigres del Licey,676515,Cam Robinson,Toros del Este,Groundout,38,27
+2026-12-15,851417,690924,Braxton Fulford,Toros del Este,666818,Luis Frías,Tigres del Licey,Groundout,28,28
+2026-12-15,851417,687597,Jordan Beck,Toros del Este,666818,Luis Frías,Tigres del Licey,Walk,25,28
+2026-12-15,851417,694211,Manuel Pena,Toros del Este,666818,Luis Frías,Tigres del Licey,Strikeout,23,28
+2026-12-15,851417,622168,Yairo Muñoz,Toros del Este,666818,Luis Frías,Tigres del Licey,Strikeout,31,28
+2026-12-15,851417,542436,Cristhian Adames,Tigres del Licey,664307,Ricardo Smith,Toros del Este,Groundout,35,30
+2026-12-15,851417,666971,Lourdes Gurriel Jr.,Tigres del Licey,664307,Ricardo Smith,Toros del Este,Pop Out,33,30
+2026-12-15,851417,671213,Triston Casas,Tigres del Licey,664307,Ricardo Smith,Toros del Este,Groundout,26,30
+2026-12-15,851417,594694,Wilmer Difo,Toros del Este,593833,Wander Suero,Tigres del Licey,Walk,34,35
+2026-12-15,851417,501660,Zoilo Almonte,Toros del Este,593833,Wander Suero,Tigres del Licey,Single,37,35
+2026-12-15,851417,682927,Ronny Simon,Toros del Este,593833,Wander Suero,Tigres del Licey,Sac Fly,26,35
+2026-12-15,851417,665482,Gilberto Celestino,Toros del Este,593833,Wander Suero,Tigres del Licey,Single,27,35
+2026-12-15,851417,699073,Thayron Liranzo,Toros del Este,593833,Wander Suero,Tigres del Licey,Groundout,23,35
+2026-12-15,851417,665839,Enmanuel Valdez,Toros del Este,679922,Carlos Duran,Tigres del Licey,Lineout,27,25
+2026-12-15,851417,609274,Elier Hernandez,Tigres del Licey,642758,Domingo Acevedo,Toros del Este,Groundout,32,32
+2026-12-15,851417,681526,Bryan Lavastida,Tigres del Licey,642758,Domingo Acevedo,Toros del Este,Walk,28,32
+2026-12-15,851417,691292,Angel Ortiz,Tigres del Licey,642758,Domingo Acevedo,Toros del Este,Walk,24,32
+2026-12-15,851417,815906,Angel Feliz,Tigres del Licey,642758,Domingo Acevedo,Toros del Este,Double,20,32
+2026-12-15,851417,664314,Estevan Florial,Tigres del Licey,642758,Domingo Acevedo,Toros del Este,Sac Fly Double Play,29,32
+2026-12-15,851417,687597,Jordan Beck,Toros del Este,600914,Ulises Joaquin,Tigres del Licey,Single,25,34
+2026-12-15,851417,694211,Manuel Pena,Toros del Este,600914,Ulises Joaquin,Tigres del Licey,Grounded Into DP,23,34
+2026-12-15,851417,622168,Yairo Muñoz,Toros del Este,600914,Ulises Joaquin,Tigres del Licey,Flyout,31,34

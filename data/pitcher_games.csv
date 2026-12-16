@@ -227,7 +227,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-22,851515,666768,Anderson Pilar,Gigantes del Cibao,2,1,28
 2026-10-22,851515,666720,Yerry Rodríguez,Gigantes del Cibao,3,0,29
 2026-10-22,851515,593144,Richard Rodríguez,Gigantes del Cibao,3,0,36
-2026-10-23,851488,641682,Ryan Hendrix,Aguilas Cibaenas,1,3,31
+2026-10-23,851488,641682,Ryan Hendrix,Aguilas Cibaenas,1,3,32
 2026-10-23,851488,678975,Nathanael Heredia,Aguilas Cibaenas,2,0,26
 2026-10-23,851488,642520,Gerson Garabito,Aguilas Cibaenas,0,2,31
 2026-10-23,851488,593574,Luis González,Aguilas Cibaenas,3,0,34
@@ -326,7 +326,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-25,851438,691869,Brian McKenna,Leones del Escogido,2,0,34
 2026-10-25,851438,600853,Jose Adames,Toros del Este,2,2,33
 2026-10-25,851438,642575,Gerson Moreno,Toros del Este,0,3,31
-2026-10-25,851438,683636,Juan Carela,Toros del Este,1,4,24
+2026-10-25,851438,683636,Juan Carela,Toros del Este,1,4,25
 2026-10-25,851438,605513,Spencer Turnbull,Toros del Este,9,4,34
 2026-10-25,851438,622774,José Manuel Fernández,Toros del Este,2,1,33
 2026-10-25,851438,642759,Julian Fernández,Toros del Este,3,0,31
@@ -334,7 +334,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-25,851438,682489,Joe Record,Toros del Este,3,0,31
 2026-10-25,851438,608371,Lucas Sims,Toros del Este,3,0,32
 2026-10-25,851438,570488,Phillips Valdez,Toros del Este,2,1,35
-2026-10-25,851465,641682,Ryan Hendrix,Aguilas Cibaenas,3,0,31
+2026-10-25,851465,641682,Ryan Hendrix,Aguilas Cibaenas,3,0,32
 2026-10-25,851465,593574,Luis González,Aguilas Cibaenas,1,0,34
 2026-10-25,851465,674245,Jhordany Mezquita,Aguilas Cibaenas,12,2,28
 2026-10-25,851465,544727,Jeurys Familia,Aguilas Cibaenas,2,2,37
@@ -368,7 +368,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-28,851556,804577,Reid VanScoter,Leones del Escogido,3,0,28
 2026-10-28,851556,660822,Robinson Martínez,Leones del Escogido,3,0,28
 2026-10-28,851556,625510,Erick Mejia,Aguilas Cibaenas,2,0,32
-2026-10-28,851556,641682,Ryan Hendrix,Aguilas Cibaenas,1,1,31
+2026-10-28,851556,641682,Ryan Hendrix,Aguilas Cibaenas,1,1,32
 2026-10-28,851556,593574,Luis González,Aguilas Cibaenas,1,1,34
 2026-10-28,851556,650893,Génesis Cabrera,Aguilas Cibaenas,2,0,30
 2026-10-28,851556,600917,José Leclerc,Aguilas Cibaenas,3,0,32
@@ -445,7 +445,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-30,851486,660822,Robinson Martínez,Leones del Escogido,3,0,28
 2026-10-30,851486,675195,Juan Mercedes,Leones del Escogido,4,0,26
 2026-10-30,851486,679712,Lael Lockhart,Leones del Escogido,10,0,28
-2026-10-30,851432,641682,Ryan Hendrix,Aguilas Cibaenas,3,0,31
+2026-10-30,851432,641682,Ryan Hendrix,Aguilas Cibaenas,3,0,32
 2026-10-30,851432,678975,Nathanael Heredia,Aguilas Cibaenas,1,0,26
 2026-10-30,851432,672767,Deury Carrasco,Aguilas Cibaenas,2,0,27
 2026-10-30,851432,664590,Jorge Tavarez,Aguilas Cibaenas,10,3,31
@@ -516,7 +516,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-01,851517,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
 2026-11-01,851517,594029,Bryan Rodriguez,Gigantes del Cibao,2,1,35
 2026-11-01,851517,622065,Alex Young,Gigantes del Cibao,3,0,33
-2026-11-01,851477,641682,Ryan Hendrix,Aguilas Cibaenas,1,0,31
+2026-11-01,851477,641682,Ryan Hendrix,Aguilas Cibaenas,1,0,32
 2026-11-01,851477,678975,Nathanael Heredia,Aguilas Cibaenas,2,0,26
 2026-11-01,851477,674245,Jhordany Mezquita,Aguilas Cibaenas,11,2,28
 2026-11-01,851477,669993,Raul Brito,Aguilas Cibaenas,1,0,29
@@ -604,7 +604,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-04,851564,472610,Luis García,Estrellas Orientales,3,1,39
 2026-11-04,851564,671111,Sammy Peralta,Estrellas Orientales,1,0,28
 2026-11-04,851564,668766,Dylan File,Aguilas Cibaenas,9,3,30
-2026-11-04,851564,641682,Ryan Hendrix,Aguilas Cibaenas,1,0,31
+2026-11-04,851564,641682,Ryan Hendrix,Aguilas Cibaenas,1,0,32
 2026-11-04,851564,678576,Wilkin Ramos,Aguilas Cibaenas,2,2,26
 2026-11-04,851564,678975,Nathanael Heredia,Aguilas Cibaenas,2,1,26
 2026-11-04,851564,682610,Roddery Muñoz,Aguilas Cibaenas,3,0,26
@@ -772,7 +772,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-09,851433,570488,Phillips Valdez,Toros del Este,3,0,35
 2026-11-09,851433,679033,Juan Zapata,Toros del Este,2,0,28
 2026-11-09,851453,625510,Erick Mejia,Aguilas Cibaenas,2,3,32
-2026-11-09,851453,641682,Ryan Hendrix,Aguilas Cibaenas,3,0,31
+2026-11-09,851453,641682,Ryan Hendrix,Aguilas Cibaenas,3,0,32
 2026-11-09,851453,678975,Nathanael Heredia,Aguilas Cibaenas,2,0,26
 2026-11-09,851453,650893,Génesis Cabrera,Aguilas Cibaenas,2,0,30
 2026-11-09,851453,674245,Jhordany Mezquita,Aguilas Cibaenas,4,1,28
@@ -851,7 +851,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-11,851561,666818,Luis Frías,Tigres del Licey,4,0,28
 2026-11-11,851561,650668,Humberto Mejía,Tigres del Licey,5,1,29
 2026-11-11,851561,658431,Adonis Medina,Tigres del Licey,15,2,29
-2026-11-11,851561,641682,Ryan Hendrix,Aguilas Cibaenas,1,1,31
+2026-11-11,851561,641682,Ryan Hendrix,Aguilas Cibaenas,1,1,32
 2026-11-11,851561,650893,Génesis Cabrera,Aguilas Cibaenas,2,0,30
 2026-11-11,851561,669993,Raul Brito,Aguilas Cibaenas,3,0,29
 2026-11-11,851561,608167,Jonathan Aro,Aguilas Cibaenas,3,0,36
@@ -1116,7 +1116,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-20,851554,692404,Darlin Saladin,Estrellas Orientales,1,2,23
 2026-11-20,851554,678868,Eddy Yean,Estrellas Orientales,3,0,25
 2026-11-20,851554,606160,Rafael Montero,Aguilas Cibaenas,5,0,36
-2026-11-20,851554,641682,Ryan Hendrix,Aguilas Cibaenas,3,2,31
+2026-11-20,851554,641682,Ryan Hendrix,Aguilas Cibaenas,3,2,32
 2026-11-20,851554,678975,Nathanael Heredia,Aguilas Cibaenas,2,1,26
 2026-11-20,851554,593574,Luis González,Aguilas Cibaenas,4,2,34
 2026-11-20,851554,669993,Raul Brito,Aguilas Cibaenas,4,2,29
@@ -1578,7 +1578,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-12-05,874113,703106,Ricardo Velez,LBPRC All-Stars,2,1,28
 2026-12-05,874113,676221,Jorge Benitez,LBPRC All-Stars,1,0,27
 2026-12-05,874113,605446,Dereck Rodríguez,LBPRC All-Stars,3,0,34
-2026-12-05,874113,502327,Héctor Santiago,LBPRC All-Stars,3,0,38
+2026-12-05,874113,502327,Héctor Santiago,LBPRC All-Stars,3,0,39
 2026-12-05,874113,676047,Osvaldo Berrios,LBPRC All-Stars,4,0,27
 2026-12-07,851498,665625,Elvis Peguero,Leones del Escogido,3,0,29
 2026-12-07,851498,691322,Hansel Marcelino,Leones del Escogido,3,0,24
@@ -1816,7 +1816,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-12-13,851510,593619,Domingo Tapia,Estrellas Orientales,0,1,35
 2026-12-13,851510,692404,Darlin Saladin,Estrellas Orientales,3,0,23
 2026-12-13,851510,681744,Junior Santos,Estrellas Orientales,1,0,25
-2026-12-13,851466,683636,Juan Carela,Toros del Este,3,0,24
+2026-12-13,851466,683636,Juan Carela,Toros del Este,3,0,25
 2026-12-13,851466,682274,Yaramil Hiraldo,Toros del Este,3,0,30
 2026-12-13,851466,592361,Evan Grills,Toros del Este,1,2,34
 2026-12-13,851466,642759,Julian Fernández,Toros del Este,3,0,31
@@ -1842,3 +1842,42 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-12-13,851548,672767,Deury Carrasco,Aguilas Cibaenas,1,0,27
 2026-12-13,851548,663378,Thomas Szapucki,Aguilas Cibaenas,2,0,30
 2026-12-13,851548,677667,Luis Pena,Aguilas Cibaenas,18,1,28
+2026-12-15,851472,596043,Daniel Mengden,Gigantes del Cibao,9,1,33
+2026-12-15,851472,699044,Miguel Ullola,Gigantes del Cibao,3,0,24
+2026-12-15,851472,684871,Enmanuel Mejia,Gigantes del Cibao,3,1,27
+2026-12-15,851472,682445,Domingo Gonzalez,Gigantes del Cibao,2,2,27
+2026-12-15,851472,659275,Dinelson Lamet,Gigantes del Cibao,6,0,34
+2026-12-15,851472,672442,Yovanny Cruz,Gigantes del Cibao,1,3,27
+2026-12-15,851472,517008,Alex Colomé,Leones del Escogido,3,0,37
+2026-12-15,851472,467785,Radhames Liz,Leones del Escogido,7,0,43
+2026-12-15,851472,684083,Jorge Gonzalez,Leones del Escogido,3,0,24
+2026-12-15,851472,691172,Yosver Zulueta,Leones del Escogido,2,0,28
+2026-12-15,851472,691322,Hansel Marcelino,Leones del Escogido,3,0,24
+2026-12-15,851472,641582,Matt Foster,Leones del Escogido,3,0,31
+2026-12-15,851472,593576,Héctor Neris,Leones del Escogido,3,0,37
+2026-12-15,851472,675195,Juan Mercedes,Leones del Escogido,3,1,26
+2026-12-15,851533,642376,Jefry Yan,Estrellas Orientales,3,0,30
+2026-12-15,851533,642601,Oscar De La Cruz,Estrellas Orientales,18,1,31
+2026-12-15,851533,664573,Oddy Nunez,Estrellas Orientales,3,0,29
+2026-12-15,851533,472610,Luis García,Estrellas Orientales,3,0,39
+2026-12-15,851533,606160,Rafael Montero,Aguilas Cibaenas,4,1,36
+2026-12-15,851533,681185,Yoelvin Silven,Aguilas Cibaenas,3,0,27
+2026-12-15,851533,650893,Génesis Cabrera,Aguilas Cibaenas,2,1,30
+2026-12-15,851533,672767,Deury Carrasco,Aguilas Cibaenas,1,0,27
+2026-12-15,851533,642546,Jonathan Hernández,Aguilas Cibaenas,3,0,30
+2026-12-15,851533,656970,Devin Smeltzer,Aguilas Cibaenas,11,2,31
+2026-12-15,851533,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
+2026-12-15,851417,593833,Wander Suero,Tigres del Licey,2,1,35
+2026-12-15,851417,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-12-15,851417,600914,Ulises Joaquin,Tigres del Licey,3,0,34
+2026-12-15,851417,679922,Carlos Duran,Tigres del Licey,1,0,25
+2026-12-15,851417,650668,Humberto Mejía,Tigres del Licey,15,1,29
+2026-12-15,851417,672841,Carlos Vargas,Tigres del Licey,3,0,27
+2026-12-15,851417,703655,Dan Kubiuk,Toros del Este,3,0,31
+2026-12-15,851417,676515,Cam Robinson,Toros del Este,1,1,27
+2026-12-15,851417,592361,Evan Grills,Toros del Este,8,0,34
+2026-12-15,851417,642759,Julian Fernández,Toros del Este,2,4,31
+2026-12-15,851417,642758,Domingo Acevedo,Toros del Este,3,2,32
+2026-12-15,851417,663535,Juan Hillman,Toros del Este,3,1,29
+2026-12-15,851417,570488,Phillips Valdez,Toros del Este,4,0,35
+2026-12-15,851417,664307,Ricardo Smith,Toros del Este,3,0,30
