@@ -108,7 +108,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-18,851463,593576,Héctor Neris,Leones del Escogido,3,0,37
 2026-10-18,851463,701856,Patrick Halligan,Leones del Escogido,3,0,27
 2026-10-18,851463,663723,Derek West,Leones del Escogido,2,0,30
-2026-10-18,851463,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-10-18,851463,675502,Kelly Austin,Leones del Escogido,3,0,26
 2026-10-18,851463,692285,Luis Guerrero,Leones del Escogido,3,0,26
 2026-10-18,851463,660822,Robinson Martínez,Leones del Escogido,3,0,28
 2026-10-18,851463,675195,Juan Mercedes,Leones del Escogido,6,0,26
@@ -186,7 +186,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-21,851489,801216,Christian Montes De Oca,Gigantes del Cibao,2,2,27
 2026-10-21,851489,517008,Alex Colomé,Leones del Escogido,3,0,37
 2026-10-21,851489,678371,Ivan Armstrong,Leones del Escogido,0,3,26
-2026-10-21,851489,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-10-21,851489,675502,Kelly Austin,Leones del Escogido,3,0,26
 2026-10-21,851489,593576,Héctor Neris,Leones del Escogido,3,0,37
 2026-10-21,851489,664744,Jose Espada,Leones del Escogido,2,2,29
 2026-10-21,851489,701856,Patrick Halligan,Leones del Escogido,3,1,27
@@ -234,7 +234,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-23,851488,664590,Jorge Tavarez,Aguilas Cibaenas,9,3,31
 2026-10-23,851488,660623,Huascar Ynoa,Aguilas Cibaenas,6,0,28
 2026-10-23,851488,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
-2026-10-23,851488,675502,Kelly Austin,Leones del Escogido,2,0,25
+2026-10-23,851488,675502,Kelly Austin,Leones del Escogido,2,0,26
 2026-10-23,851488,593576,Héctor Neris,Leones del Escogido,3,0,37
 2026-10-23,851488,656008,Aneurys Zabala,Leones del Escogido,3,0,29
 2026-10-23,851488,804577,Reid VanScoter,Leones del Escogido,3,0,28
@@ -260,7 +260,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-24,851487,570488,Phillips Valdez,Toros del Este,1,2,35
 2026-10-24,851487,517008,Alex Colomé,Leones del Escogido,3,0,37
 2026-10-24,851487,467785,Radhames Liz,Leones del Escogido,12,0,43
-2026-10-24,851487,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-10-24,851487,675502,Kelly Austin,Leones del Escogido,3,0,26
 2026-10-24,851487,701856,Patrick Halligan,Leones del Escogido,3,0,27
 2026-10-24,851487,660822,Robinson Martínez,Leones del Escogido,3,0,28
 2026-10-24,851487,675195,Juan Mercedes,Leones del Escogido,3,0,26
@@ -317,7 +317,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-25,851516,805774,Gregori Louis,Gigantes del Cibao,1,2,24
 2026-10-25,851438,517008,Alex Colomé,Leones del Escogido,3,0,37
 2026-10-25,851438,605795,Angel Sánchez,Leones del Escogido,7,2,37
-2026-10-25,851438,675502,Kelly Austin,Leones del Escogido,1,0,25
+2026-10-25,851438,675502,Kelly Austin,Leones del Escogido,1,0,26
 2026-10-25,851438,665789,Kenny Hernandez,Leones del Escogido,1,4,28
 2026-10-25,851438,593576,Héctor Neris,Leones del Escogido,3,2,37
 2026-10-25,851438,701856,Patrick Halligan,Leones del Escogido,2,2,27
@@ -361,7 +361,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-28,851437,696059,Johan Simon,Toros del Este,3,0,25
 2026-10-28,851437,693781,Wilian Bormie,Toros del Este,3,0,25
 2026-10-28,851437,570488,Phillips Valdez,Toros del Este,3,0,35
-2026-10-28,851556,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-10-28,851556,675502,Kelly Austin,Leones del Escogido,3,0,26
 2026-10-28,851556,665625,Elvis Peguero,Leones del Escogido,3,0,29
 2026-10-28,851556,593576,Héctor Neris,Leones del Escogido,3,0,37
 2026-10-28,851556,656889,Jeremy Rhoades,Leones del Escogido,12,3,33
@@ -438,7 +438,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-10-30,851486,642601,Oscar De La Cruz,Estrellas Orientales,15,0,31
 2026-10-30,851486,472610,Luis García,Estrellas Orientales,3,0,39
 2026-10-30,851486,671111,Sammy Peralta,Estrellas Orientales,3,1,28
-2026-10-30,851486,675502,Kelly Austin,Leones del Escogido,1,0,25
+2026-10-30,851486,675502,Kelly Austin,Leones del Escogido,1,0,26
 2026-10-30,851486,593576,Héctor Neris,Leones del Escogido,3,0,37
 2026-10-30,851486,656008,Aneurys Zabala,Leones del Escogido,3,0,29
 2026-10-30,851486,804577,Reid VanScoter,Leones del Escogido,3,0,28
@@ -524,7 +524,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-01,851477,642546,Jonathan Hernández,Aguilas Cibaenas,3,0,30
 2026-11-01,851477,517008,Alex Colomé,Leones del Escogido,2,1,37
 2026-11-01,851477,605795,Angel Sánchez,Leones del Escogido,14,0,37
-2026-11-01,851477,675502,Kelly Austin,Leones del Escogido,4,0,25
+2026-11-01,851477,675502,Kelly Austin,Leones del Escogido,4,0,26
 2026-11-01,851477,665789,Kenny Hernandez,Leones del Escogido,2,0,28
 2026-11-01,851477,675195,Juan Mercedes,Leones del Escogido,5,0,26
 2026-11-01,851541,656061,Albert Abreu,Tigres del Licey,15,1,31
@@ -696,7 +696,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-07,851563,658551,Junior Fernández,Aguilas Cibaenas,3,0,29
 2026-11-07,851563,681190,Randy Vásquez,Aguilas Cibaenas,9,0,28
 2026-11-07,851543,467785,Radhames Liz,Leones del Escogido,7,4,43
-2026-11-07,851543,675502,Kelly Austin,Leones del Escogido,4,0,25
+2026-11-07,851543,675502,Kelly Austin,Leones del Escogido,4,0,26
 2026-11-07,851543,665625,Elvis Peguero,Leones del Escogido,3,0,29
 2026-11-07,851543,804577,Reid VanScoter,Leones del Escogido,7,0,28
 2026-11-07,851543,660822,Robinson Martínez,Leones del Escogido,3,0,28
@@ -757,7 +757,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-09,851508,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
 2026-11-09,851508,666720,Yerry Rodríguez,Gigantes del Cibao,6,0,29
 2026-11-09,851508,683014,Richard Guasch,Gigantes del Cibao,3,0,28
-2026-11-09,851433,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-11-09,851433,675502,Kelly Austin,Leones del Escogido,3,0,26
 2026-11-09,851433,691322,Hansel Marcelino,Leones del Escogido,3,0,24
 2026-11-09,851433,593576,Héctor Neris,Leones del Escogido,3,0,37
 2026-11-09,851433,668665,Stephen Nogosek,Leones del Escogido,15,2,31
@@ -823,7 +823,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-11,851474,682489,Joe Record,Toros del Este,3,1,31
 2026-11-11,851474,656647,Taylor Lehman,Toros del Este,3,0,30
 2026-11-11,851474,570488,Phillips Valdez,Toros del Este,2,0,35
-2026-11-11,851474,675502,Kelly Austin,Leones del Escogido,2,2,25
+2026-11-11,851474,675502,Kelly Austin,Leones del Escogido,2,2,26
 2026-11-11,851474,665625,Elvis Peguero,Leones del Escogido,3,0,29
 2026-11-11,851474,691322,Hansel Marcelino,Leones del Escogido,3,0,24
 2026-11-11,851474,593334,Domingo Germán,Leones del Escogido,0,3,34
@@ -903,7 +903,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-13,851526,501697,Jhan Mariñez,Estrellas Orientales,3,0,38
 2026-11-13,851526,472610,Luis García,Estrellas Orientales,0,3,39
 2026-11-13,851526,678868,Eddy Yean,Estrellas Orientales,1,2,25
-2026-11-13,851462,675502,Kelly Austin,Leones del Escogido,4,0,25
+2026-11-13,851462,675502,Kelly Austin,Leones del Escogido,4,0,26
 2026-11-13,851462,691322,Hansel Marcelino,Leones del Escogido,2,0,24
 2026-11-13,851462,593576,Héctor Neris,Leones del Escogido,3,0,37
 2026-11-13,851462,804577,Reid VanScoter,Leones del Escogido,7,2,28
@@ -978,7 +978,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-15,851549,664590,Jorge Tavarez,Aguilas Cibaenas,7,4,31
 2026-11-15,851549,642546,Jonathan Hernández,Aguilas Cibaenas,3,1,30
 2026-11-15,851549,677614,Sadrac Franco,Aguilas Cibaenas,0,3,26
-2026-11-15,851461,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-11-15,851461,675502,Kelly Austin,Leones del Escogido,3,0,26
 2026-11-15,851461,665625,Elvis Peguero,Leones del Escogido,3,0,29
 2026-11-15,851461,691322,Hansel Marcelino,Leones del Escogido,2,0,24
 2026-11-15,851461,593576,Héctor Neris,Leones del Escogido,3,0,37
@@ -1071,7 +1071,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-18,851503,684871,Enmanuel Mejia,Gigantes del Cibao,3,0,27
 2026-11-18,851503,605301,Williams Jerez,Gigantes del Cibao,1,0,34
 2026-11-18,851503,672442,Yovanny Cruz,Gigantes del Cibao,3,0,27
-2026-11-18,851422,675502,Kelly Austin,Leones del Escogido,1,2,25
+2026-11-18,851422,675502,Kelly Austin,Leones del Escogido,1,2,26
 2026-11-18,851422,665625,Elvis Peguero,Leones del Escogido,0,4,29
 2026-11-18,851422,656008,Aneurys Zabala,Leones del Escogido,3,0,29
 2026-11-18,851422,692285,Luis Guerrero,Leones del Escogido,2,0,26
@@ -1101,7 +1101,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-20,851483,666768,Anderson Pilar,Gigantes del Cibao,3,0,28
 2026-11-20,851483,671109,Jake Eder,Gigantes del Cibao,15,0,28
 2026-11-20,851483,683014,Richard Guasch,Gigantes del Cibao,3,0,28
-2026-11-20,851483,675502,Kelly Austin,Leones del Escogido,1,0,25
+2026-11-20,851483,675502,Kelly Austin,Leones del Escogido,1,0,26
 2026-11-20,851483,691322,Hansel Marcelino,Leones del Escogido,3,0,24
 2026-11-20,851483,656008,Aneurys Zabala,Leones del Escogido,2,3,29
 2026-11-20,851483,804577,Reid VanScoter,Leones del Escogido,3,0,28
@@ -1200,7 +1200,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-22,851523,691032,Luis Moreno,Estrellas Orientales,6,1,27
 2026-11-22,851523,678868,Eddy Yean,Estrellas Orientales,3,0,25
 2026-11-22,851451,517008,Alex Colomé,Leones del Escogido,1,0,37
-2026-11-22,851451,675502,Kelly Austin,Leones del Escogido,2,0,25
+2026-11-22,851451,675502,Kelly Austin,Leones del Escogido,2,0,26
 2026-11-22,851451,665625,Elvis Peguero,Leones del Escogido,1,0,29
 2026-11-22,851451,691322,Hansel Marcelino,Leones del Escogido,4,0,24
 2026-11-22,851451,668665,Stephen Nogosek,Leones del Escogido,14,2,31
@@ -1293,7 +1293,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-25,851482,669993,Raul Brito,Aguilas Cibaenas,2,0,29
 2026-11-25,851482,672767,Deury Carrasco,Aguilas Cibaenas,3,1,27
 2026-11-25,851482,642546,Jonathan Hernández,Aguilas Cibaenas,3,1,30
-2026-11-25,851482,675502,Kelly Austin,Leones del Escogido,2,1,25
+2026-11-25,851482,675502,Kelly Austin,Leones del Escogido,2,1,26
 2026-11-25,851482,593576,Héctor Neris,Leones del Escogido,3,0,37
 2026-11-25,851482,804577,Reid VanScoter,Leones del Escogido,2,2,28
 2026-11-25,851482,692285,Luis Guerrero,Leones del Escogido,0,0,26
@@ -1331,7 +1331,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-27,851521,678868,Eddy Yean,Estrellas Orientales,3,3,25
 2026-11-27,851551,665789,Kenny Hernandez,Leones del Escogido,3,0,28
 2026-11-27,851551,691322,Hansel Marcelino,Leones del Escogido,3,0,24
-2026-11-27,851551,668826,A.J. Candelario,Leones del Escogido,9,3,28
+2026-11-27,851551,668826,A.J. Candelario,Leones del Escogido,9,3,29
 2026-11-27,851551,593576,Héctor Neris,Leones del Escogido,3,0,37
 2026-11-27,851551,656008,Aneurys Zabala,Leones del Escogido,3,0,29
 2026-11-27,851551,660822,Robinson Martínez,Leones del Escogido,3,1,28
@@ -1361,7 +1361,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-11-28,851481,699214,Leandro Lopez,Aguilas Cibaenas,6,0,24
 2026-11-28,851481,672851,Joan Adon,Aguilas Cibaenas,15,2,28
 2026-11-28,851481,663989,Nick Vespi,Leones del Escogido,2,0,31
-2026-11-28,851481,675502,Kelly Austin,Leones del Escogido,3,0,25
+2026-11-28,851481,675502,Kelly Austin,Leones del Escogido,3,0,26
 2026-11-28,851481,665625,Elvis Peguero,Leones del Escogido,3,0,29
 2026-11-28,851481,593576,Héctor Neris,Leones del Escogido,3,0,37
 2026-11-28,851481,668665,Stephen Nogosek,Leones del Escogido,10,3,31
@@ -1488,7 +1488,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-12-02,851479,695001,Alimber Santa,Gigantes del Cibao,3,0,23
 2026-12-02,851479,659275,Dinelson Lamet,Gigantes del Cibao,6,0,34
 2026-12-02,851479,605301,Williams Jerez,Gigantes del Cibao,1,0,34
-2026-12-02,851479,675502,Kelly Austin,Leones del Escogido,2,0,25
+2026-12-02,851479,675502,Kelly Austin,Leones del Escogido,2,0,26
 2026-12-02,851479,593576,Héctor Neris,Leones del Escogido,2,1,37
 2026-12-02,851479,656008,Aneurys Zabala,Leones del Escogido,1,3,29
 2026-12-02,851479,666659,Sauryn Lao,Leones del Escogido,18,2,27
@@ -1729,7 +1729,7 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-12-11,851427,517008,Alex Colomé,Leones del Escogido,3,0,37
 2026-12-11,851427,605521,Art Warren,Leones del Escogido,1,1,33
 2026-12-11,851427,641582,Matt Foster,Leones del Escogido,3,0,31
-2026-12-11,851427,668826,A.J. Candelario,Leones del Escogido,11,2,28
+2026-12-11,851427,668826,A.J. Candelario,Leones del Escogido,11,2,29
 2026-12-11,851427,593576,Héctor Neris,Leones del Escogido,3,0,37
 2026-12-11,851427,691869,Brian McKenna,Leones del Escogido,3,0,34
 2026-12-11,851427,675195,Juan Mercedes,Leones del Escogido,3,0,26
@@ -1881,3 +1881,43 @@ date,game_pk,pitcher_id,pitcher,pitcher_team,outs,earned_runs,pitcher_age
 2026-12-15,851417,663535,Juan Hillman,Toros del Este,3,1,29
 2026-12-15,851417,570488,Phillips Valdez,Toros del Este,4,0,35
 2026-12-15,851417,664307,Ricardo Smith,Toros del Este,3,0,30
+2026-12-16,851494,663989,Nick Vespi,Leones del Escogido,3,3,31
+2026-12-16,851494,684083,Jorge Gonzalez,Leones del Escogido,2,0,24
+2026-12-16,851494,691172,Yosver Zulueta,Leones del Escogido,1,2,28
+2026-12-16,851494,641632,Conner Greene,Leones del Escogido,5,2,31
+2026-12-16,851494,665625,Elvis Peguero,Leones del Escogido,3,0,29
+2026-12-16,851494,668676,Zach Plesac,Leones del Escogido,6,3,31
+2026-12-16,851494,691869,Brian McKenna,Leones del Escogido,4,1,34
+2026-12-16,851494,503449,Wily Peralta,Gigantes del Cibao,15,2,37
+2026-12-16,851494,570663,Hansel Robles,Gigantes del Cibao,3,0,36
+2026-12-16,851494,695001,Alimber Santa,Gigantes del Cibao,3,0,23
+2026-12-16,851494,668869,Tyler Thomas,Gigantes del Cibao,1,2,30
+2026-12-16,851494,666802,Joel Cesar,Gigantes del Cibao,2,0,30
+2026-12-16,851494,666768,Anderson Pilar,Gigantes del Cibao,3,1,28
+2026-12-16,851511,669993,Raul Brito,Aguilas Cibaenas,6,0,29
+2026-12-16,851511,672767,Deury Carrasco,Aguilas Cibaenas,3,0,27
+2026-12-16,851511,663378,Thomas Szapucki,Aguilas Cibaenas,2,0,30
+2026-12-16,851511,699214,Leandro Lopez,Aguilas Cibaenas,3,0,24
+2026-12-16,851511,658551,Junior Fernández,Aguilas Cibaenas,0,2,29
+2026-12-16,851511,469134,Esmil Rogers,Aguilas Cibaenas,10,0,41
+2026-12-16,851511,682825,Luis Mey,Estrellas Orientales,3,0,25
+2026-12-16,851511,666619,Gregory Santos,Estrellas Orientales,3,1,27
+2026-12-16,851511,544836,Enny Romero,Estrellas Orientales,15,1,35
+2026-12-16,851511,700370,Felipe De La Cruz,Estrellas Orientales,1,0,25
+2026-12-16,851511,501697,Jhan Mariñez,Estrellas Orientales,3,0,38
+2026-12-16,851511,678868,Eddy Yean,Estrellas Orientales,2,0,25
+2026-12-16,851443,703655,Dan Kubiuk,Toros del Este,0,2,31
+2026-12-16,851443,688896,Justin Courtney,Toros del Este,7,3,30
+2026-12-16,851443,683636,Juan Carela,Toros del Este,2,1,25
+2026-12-16,851443,682274,Yaramil Hiraldo,Toros del Este,3,0,30
+2026-12-16,851443,693781,Wilian Bormie,Toros del Este,1,0,25
+2026-12-16,851443,666007,Deyni Olivero,Toros del Este,3,1,28
+2026-12-16,851443,663535,Juan Hillman,Toros del Este,2,0,29
+2026-12-16,851443,670990,Yohan Ramírez,Toros del Este,3,1,31
+2026-12-16,851443,664307,Ricardo Smith,Toros del Este,3,0,30
+2026-12-16,851443,683522,Michael Arias,Tigres del Licey,3,1,25
+2026-12-16,851443,666818,Luis Frías,Tigres del Licey,3,0,28
+2026-12-16,851443,661269,Vladimir Gutierrez,Tigres del Licey,12,3,31
+2026-12-16,851443,650496,J.C. Mejía,Tigres del Licey,3,0,30
+2026-12-16,851443,660853,Enyel De Los Santos,Tigres del Licey,3,0,30
+2026-12-16,851443,679922,Carlos Duran,Tigres del Licey,3,0,25

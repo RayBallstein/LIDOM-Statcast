@@ -6827,3 +6827,162 @@ date,game_pk,batter_id,player,team,pitcher_id,pitcher,pitcher_team,result,exit_v
 2026-12-15,851417,687597,Jordan Beck,Toros del Este,600914,Ulises Joaquin,Tigres del Licey,Single,100.9,7.0,119.0,R,line_drive,-29.3,25
 2026-12-15,851417,694211,Manuel Pena,Toros del Este,600914,Ulises Joaquin,Tigres del Licey,Grounded Into DP,70.4,-6.0,20.0,L,ground_ball,-15.9,23
 2026-12-15,851417,622168,Yairo Muñoz,Toros del Este,600914,Ulises Joaquin,Tigres del Licey,Flyout,80.4,41.0,260.0,R,fly_ball,-26.5,31
+2026-12-16,851494,660644,Vidal Bruján,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Groundout,88.7,-12.0,12.0,L,ground_ball,26.1,28
+2026-12-16,851494,570481,Erik González,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Single,72.9,23.0,238.0,R,line_drive,-4.2,35
+2026-12-16,851494,593523,Marco Hernández,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Single,72.3,14.0,170.0,L,line_drive,-20.9,34
+2026-12-16,851494,592530,José Marmolejos,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Flyout,74.1,37.0,252.0,L,fly_ball,-27.1,33
+2026-12-16,851494,699115,Carlos Jorge,Gigantes del Cibao,668676,Zach Plesac,Leones del Escogido,Groundout,87.0,-18.0,9.0,L,ground_ball,29.2,23
+2026-12-16,851494,542303,Marcell Ozuna,Gigantes del Cibao,668676,Zach Plesac,Leones del Escogido,Home Run,102.3,29.0,395.0,R,fly_ball,10.3,36
+2026-12-16,851494,671277,Luis García Jr.,Gigantes del Cibao,668676,Zach Plesac,Leones del Escogido,Single,80.9,-22.0,7.0,L,ground_ball,37.9,26
+2026-12-16,851494,622569,Pablo Reyes,Gigantes del Cibao,668676,Zach Plesac,Leones del Escogido,Groundout,55.2,-50.0,3.0,R,ground_ball,45.8,33
+2026-12-16,851494,691277,Deyvison De Los Santos,Gigantes del Cibao,668676,Zach Plesac,Leones del Escogido,Flyout,75.2,55.0,186.0,R,fly_ball,42.0,23
+2026-12-16,851494,593647,Sócrates Brito,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Lineout,102.0,3.0,160.0,L,line_drive,-13.4,34
+2026-12-16,851494,665804,Miguel Amaya,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Single,73.8,10.0,131.0,R,ground_ball,31.6,27
+2026-12-16,851494,660644,Vidal Bruján,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Groundout,61.7,-71.0,1.0,L,ground_ball,-27.2,28
+2026-12-16,851494,665856,Jair Camargo,Gigantes del Cibao,668676,Zach Plesac,Leones del Escogido,Flyout,85.4,33.0,272.0,R,fly_ball,31.0,27
+2026-12-16,851494,544725,Leury García,Gigantes del Cibao,668676,Zach Plesac,Leones del Escogido,Groundout,98.4,-7.0,19.0,L,ground_ball,28.2,35
+2026-12-16,851494,699115,Carlos Jorge,Gigantes del Cibao,668676,Zach Plesac,Leones del Escogido,Single,90.1,7.0,127.0,L,ground_ball,-26.8,23
+2026-12-16,851494,593523,Marco Hernández,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Single,90.8,13.0,246.0,L,line_drive,31.4,34
+2026-12-16,851494,592530,José Marmolejos,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Flyout,77.7,41.0,244.0,L,fly_ball,10.5,33
+2026-12-16,851494,645302,Victor Robles,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Flyout,76.6,35.0,275.0,R,fly_ball,-31.3,29
+2026-12-16,851494,682622,Noelvi Marte,Gigantes del Cibao,641632,Conner Greene,Leones del Escogido,Single,81.1,18.0,224.0,R,line_drive,23.2,25
+2026-12-16,851494,671277,Luis García Jr.,Gigantes del Cibao,641632,Conner Greene,Leones del Escogido,Flyout,91.7,22.0,332.0,L,fly_ball,3.4,26
+2026-12-16,851494,665804,Miguel Amaya,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Grounded Into DP,59.4,4.0,62.0,R,ground_ball,42.8,27
+2026-12-16,851494,665856,Jair Camargo,Gigantes del Cibao,641632,Conner Greene,Leones del Escogido,Triple,92.7,5.0,93.0,R,ground_ball,45.8,27
+2026-12-16,851494,544725,Leury García,Gigantes del Cibao,641632,Conner Greene,Leones del Escogido,Double,97.3,22.0,343.0,L,line_drive,-13.4,35
+2026-12-16,851494,679734,Julio Carreras,Gigantes del Cibao,641632,Conner Greene,Leones del Escogido,Groundout,56.4,17.0,124.0,R,ground_ball,12.7,26
+2026-12-16,851494,682622,Noelvi Marte,Gigantes del Cibao,691172,Yosver Zulueta,Leones del Escogido,Single,68.7,22.0,204.0,R,line_drive,-28.3,25
+2026-12-16,851494,542303,Marcell Ozuna,Gigantes del Cibao,691172,Yosver Zulueta,Leones del Escogido,Double,96.0,21.0,328.0,R,line_drive,13.7,36
+2026-12-16,851494,660644,Vidal Bruján,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Home Run,101.3,27.0,398.0,L,fly_ball,42.3,28
+2026-12-16,851494,570481,Erik González,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Groundout,99.6,3.0,107.0,R,ground_ball,-16.1,35
+2026-12-16,851494,570256,Gregory Polanco,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Double,97.5,3.0,135.0,L,line_drive,-41.2,35
+2026-12-16,851494,592530,José Marmolejos,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Single,102.9,-4.0,26.0,L,line_drive,17.8,33
+2026-12-16,851494,645302,Victor Robles,Leones del Escogido,503449,Wily Peralta,Gigantes del Cibao,Flyout,89.2,36.0,335.0,R,fly_ball,-17.6,29
+2026-12-16,851494,622569,Pablo Reyes,Gigantes del Cibao,684083,Jorge Gonzalez,Leones del Escogido,Field Error,97.2,-15.0,11.0,R,ground_ball,-45.6,33
+2026-12-16,851494,679734,Julio Carreras,Gigantes del Cibao,684083,Jorge Gonzalez,Leones del Escogido,Home Run,100.5,30.0,376.0,R,fly_ball,-43.1,26
+2026-12-16,851494,699115,Carlos Jorge,Gigantes del Cibao,691869,Brian McKenna,Leones del Escogido,Flyout,80.3,43.0,272.0,L,fly_ball,-24.0,23
+2026-12-16,851494,593647,Sócrates Brito,Leones del Escogido,570663,Hansel Robles,Gigantes del Cibao,Single,62.5,27.0,202.0,L,fly_ball,24.2,34
+2026-12-16,851494,666695,Jonathan Guzmán,Leones del Escogido,570663,Hansel Robles,Gigantes del Cibao,Forceout,82.0,-37.0,3.0,R,ground_ball,-19.3,27
+2026-12-16,851494,665804,Miguel Amaya,Leones del Escogido,570663,Hansel Robles,Gigantes del Cibao,Grounded Into DP,90.0,-5.0,26.0,R,ground_ball,-43.9,27
+2026-12-16,851494,682622,Noelvi Marte,Gigantes del Cibao,691869,Brian McKenna,Leones del Escogido,Groundout,59.9,-15.0,10.0,R,ground_ball,132.3,25
+2026-12-16,851494,542303,Marcell Ozuna,Gigantes del Cibao,691869,Brian McKenna,Leones del Escogido,Home Run,100.9,34.0,397.0,R,fly_ball,-30.6,36
+2026-12-16,851494,622569,Pablo Reyes,Gigantes del Cibao,691869,Brian McKenna,Leones del Escogido,Flyout,95.7,41.0,327.0,R,fly_ball,6.1,33
+2026-12-16,851494,660644,Vidal Bruján,Leones del Escogido,695001,Alimber Santa,Gigantes del Cibao,Flyout,83.8,36.0,315.0,L,fly_ball,19.8,28
+2026-12-16,851494,570481,Erik González,Leones del Escogido,695001,Alimber Santa,Gigantes del Cibao,Groundout,78.5,-1.0,43.0,R,ground_ball,13.4,35
+2026-12-16,851494,691277,Deyvison De Los Santos,Gigantes del Cibao,665625,Elvis Peguero,Leones del Escogido,Groundout,107.2,-2.0,41.0,R,ground_ball,-13.7,23
+2026-12-16,851494,665856,Jair Camargo,Gigantes del Cibao,665625,Elvis Peguero,Leones del Escogido,Lineout,103.0,17.0,339.0,R,line_drive,-0.1,27
+2026-12-16,851494,800305,Jesús  Báez,Leones del Escogido,668869,Tyler Thomas,Gigantes del Cibao,Single,71.4,8.0,92.0,R,line_drive,-0.7,21
+2026-12-16,851494,593647,Sócrates Brito,Leones del Escogido,668869,Tyler Thomas,Gigantes del Cibao,Double,95.1,18.0,325.0,L,line_drive,-11.5,34
+2026-12-16,851494,666695,Jonathan Guzmán,Leones del Escogido,666802,Joel Cesar,Gigantes del Cibao,Flyout,73.3,45.0,224.0,R,fly_ball,38.1,27
+2026-12-16,851494,678594,Randy Florentino,Leones del Escogido,666802,Joel Cesar,Gigantes del Cibao,Groundout,104.0,-19.0,5.0,L,ground_ball,38.1,26
+2026-12-16,851494,699115,Carlos Jorge,Gigantes del Cibao,663989,Nick Vespi,Leones del Escogido,Fielders Choice,72.1,1.0,43.0,L,ground_ball,43.8,23
+2026-12-16,851494,682622,Noelvi Marte,Gigantes del Cibao,663989,Nick Vespi,Leones del Escogido,Pop Out,71.4,84.0,,R,popup,22.9,25
+2026-12-16,851494,622569,Pablo Reyes,Gigantes del Cibao,663989,Nick Vespi,Leones del Escogido,Single,70.3,28.0,232.0,R,fly_ball,12.6,33
+2026-12-16,851494,691277,Deyvison De Los Santos,Gigantes del Cibao,663989,Nick Vespi,Leones del Escogido,Double,104.5,14.0,339.0,R,line_drive,-10.0,23
+2026-12-16,851494,642721,Kelvin Gutiérrez,Gigantes del Cibao,663989,Nick Vespi,Leones del Escogido,Groundout,93.0,-24.0,8.0,R,ground_ball,-19.9,32
+2026-12-16,851494,660644,Vidal Bruján,Leones del Escogido,666768,Anderson Pilar,Gigantes del Cibao,Single,92.2,15.0,235.0,L,line_drive,31.5,28
+2026-12-16,851494,665782,Luis De Los Santos,Leones del Escogido,666768,Anderson Pilar,Gigantes del Cibao,Groundout,92.3,-28.0,4.0,R,ground_ball,-20.3,28
+2026-12-16,851494,593523,Marco Hernández,Leones del Escogido,666768,Anderson Pilar,Gigantes del Cibao,Groundout,63.4,-38.0,6.0,L,ground_ball,151.8,34
+2026-12-16,851511,669289,Santiago Espinal,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Flyout,92.8,29.0,346.0,R,fly_ball,11.2,32
+2026-12-16,851511,677649,Ezequiel Duran,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Field Error,52.1,17.0,103.0,R,ground_ball,19.0,27
+2026-12-16,851511,573669,Aderlin Rodríguez,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Lineout,95.1,17.0,305.0,R,line_drive,28.3,35
+2026-12-16,851511,622761,Jorge Mateo,Estrellas Orientales,469134,Esmil Rogers,Aguilas Cibaenas,Single,94.3,7.0,122.0,R,ground_ball,-37.5,31
+2026-12-16,851511,606132,Raimel Tapia,Estrellas Orientales,469134,Esmil Rogers,Aguilas Cibaenas,Forceout,73.2,-18.0,10.0,L,ground_ball,28.7,32
+2026-12-16,851511,660757,Oscar Gonzalez,Estrellas Orientales,469134,Esmil Rogers,Aguilas Cibaenas,Grounded Into DP,94.2,1.0,56.0,R,ground_ball,20.6,28
+2026-12-16,851511,665750,Leody Taveras,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Flyout,101.1,24.0,376.0,R,fly_ball,-0.9,28
+2026-12-16,851511,593528,Jorge Bonifacio,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Flyout,87.2,38.0,307.0,R,fly_ball,-18.8,33
+2026-12-16,851511,691001,Robert Moore,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Flyout,93.3,51.0,,R,fly_ball,174.7,24
+2026-12-16,851511,429664,Robinson Canó,Estrellas Orientales,469134,Esmil Rogers,Aguilas Cibaenas,Single,102.1,-1.0,44.0,L,ground_ball,36.1,44
+2026-12-16,851511,623507,Josh Lester,Estrellas Orientales,469134,Esmil Rogers,Aguilas Cibaenas,Flyout,98.4,32.0,360.0,L,fly_ball,0.1,32
+2026-12-16,851511,699024,Leo Bernal,Estrellas Orientales,469134,Esmil Rogers,Aguilas Cibaenas,Single,74.2,31.0,226.0,L,fly_ball,-40.3,22
+2026-12-16,851511,665487,Fernando Tatis Jr.,Estrellas Orientales,469134,Esmil Rogers,Aguilas Cibaenas,Forceout,52.1,-45.0,5.0,R,ground_ball,-170.2,27
+2026-12-16,851511,593590,Webster Rivas,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Groundout,93.7,-9.0,21.0,R,ground_ball,-25.4,36
+2026-12-16,851511,691182,Adael Amador,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Pop Out,72.7,59.0,,R,popup,27.2,23
+2026-12-16,851511,606132,Raimel Tapia,Estrellas Orientales,469134,Esmil Rogers,Aguilas Cibaenas,Groundout,86.0,6.0,95.0,L,ground_ball,25.7,32
+2026-12-16,851511,501647,Wilin Rosario,Estrellas Orientales,469134,Esmil Rogers,Aguilas Cibaenas,Groundout,75.4,-12.0,12.0,R,ground_ball,-10.7,37
+2026-12-16,851511,660757,Oscar Gonzalez,Estrellas Orientales,469134,Esmil Rogers,Aguilas Cibaenas,Flyout,87.6,27.0,339.0,R,fly_ball,-18.8,28
+2026-12-16,851511,669289,Santiago Espinal,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Double,103.8,22.0,313.0,R,line_drive,-45.3,32
+2026-12-16,851511,665750,Leody Taveras,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Single,106.5,3.0,143.0,R,ground_ball,30.0,28
+2026-12-16,851511,429664,Robinson Canó,Estrellas Orientales,469134,Esmil Rogers,Aguilas Cibaenas,Flyout,87.3,40.0,285.0,L,fly_ball,-49.7,44
+2026-12-16,851511,691001,Robert Moore,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Single,94.6,14.0,242.0,R,line_drive,-15.6,24
+2026-12-16,851511,691182,Adael Amador,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Field Error,106.9,4.0,94.0,R,ground_ball,-41.0,23
+2026-12-16,851511,672642,Steward Berroa,Aguilas Cibaenas,544836,Enny Romero,Estrellas Orientales,Pop Out,79.7,65.0,,R,popup,65.8,27
+2026-12-16,851511,665487,Fernando Tatis Jr.,Estrellas Orientales,669993,Raul Brito,Aguilas Cibaenas,Groundout,94.0,-17.0,8.0,R,ground_ball,26.4,27
+2026-12-16,851511,660757,Oscar Gonzalez,Estrellas Orientales,669993,Raul Brito,Aguilas Cibaenas,Groundout,64.1,-45.0,4.0,R,ground_ball,-175.2,28
+2026-12-16,851511,677649,Ezequiel Duran,Aguilas Cibaenas,501697,Jhan Mariñez,Estrellas Orientales,Flyout,101.0,33.0,372.0,R,fly_ball,-13.1,27
+2026-12-16,851511,573669,Aderlin Rodríguez,Aguilas Cibaenas,501697,Jhan Mariñez,Estrellas Orientales,Groundout,63.9,-37.0,4.0,R,ground_ball,171.9,35
+2026-12-16,851511,429664,Robinson Canó,Estrellas Orientales,669993,Raul Brito,Aguilas Cibaenas,Groundout,80.4,-23.0,6.0,L,ground_ball,46.6,44
+2026-12-16,851511,665750,Leody Taveras,Aguilas Cibaenas,678868,Eddy Yean,Estrellas Orientales,Flyout,79.4,70.0,,L,fly_ball,-76.8,28
+2026-12-16,851511,624415,Cavan Biggio,Aguilas Cibaenas,678868,Eddy Yean,Estrellas Orientales,Field Error,92.9,5.0,93.0,L,ground_ball,-16.7,31
+2026-12-16,851511,593590,Webster Rivas,Aguilas Cibaenas,678868,Eddy Yean,Estrellas Orientales,Single,89.7,-12.0,10.0,R,ground_ball,-31.6,36
+2026-12-16,851511,622761,Jorge Mateo,Estrellas Orientales,699214,Leandro Lopez,Aguilas Cibaenas,Flyout,96.0,33.0,353.0,R,fly_ball,5.7,31
+2026-12-16,851511,669289,Santiago Espinal,Aguilas Cibaenas,682825,Luis Mey,Estrellas Orientales,Lineout,87.2,25.0,301.0,R,line_drive,-38.7,32
+2026-12-16,851511,573669,Aderlin Rodríguez,Aguilas Cibaenas,682825,Luis Mey,Estrellas Orientales,Groundout,32.6,-37.0,4.0,R,ground_ball,175.1,35
+2026-12-16,851511,660757,Oscar Gonzalez,Estrellas Orientales,658551,Junior Fernández,Aguilas Cibaenas,Single,69.9,20.0,212.0,R,fly_ball,8.3,28
+2026-12-16,851511,429664,Robinson Canó,Estrellas Orientales,658551,Junior Fernández,Aguilas Cibaenas,Single,104.4,3.0,91.0,L,ground_ball,11.9,44
+2026-12-16,851511,666801,Rodolfo Castro,Estrellas Orientales,672767,Deury Carrasco,Aguilas Cibaenas,Sac Fly,82.4,27.0,297.0,R,line_drive,-20.3,27
+2026-12-16,851511,623507,Josh Lester,Estrellas Orientales,672767,Deury Carrasco,Aguilas Cibaenas,Lineout,81.5,6.0,121.0,L,line_drive,41.5,32
+2026-12-16,851511,699024,Leo Bernal,Estrellas Orientales,672767,Deury Carrasco,Aguilas Cibaenas,Groundout,85.1,-54.0,2.0,L,ground_ball,49.4,22
+2026-12-16,851511,665750,Leody Taveras,Aguilas Cibaenas,666619,Gregory Santos,Estrellas Orientales,Home Run,104.4,29.0,407.0,L,fly_ball,31.9,28
+2026-12-16,851511,624415,Cavan Biggio,Aguilas Cibaenas,666619,Gregory Santos,Estrellas Orientales,Flyout,93.0,37.0,335.0,L,fly_ball,-3.3,31
+2026-12-16,851511,691001,Robert Moore,Aguilas Cibaenas,666619,Gregory Santos,Estrellas Orientales,Flyout,92.8,34.0,354.0,L,fly_ball,32.2,24
+2026-12-16,851511,642451,Luis Liberato,Aguilas Cibaenas,666619,Gregory Santos,Estrellas Orientales,Lineout,80.3,27.0,269.0,L,line_drive,-24.1,30
+2026-12-16,851443,682927,Ronny Simon,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Groundout,88.3,-15.0,10.0,L,ground_ball,33.9,26
+2026-12-16,851443,665482,Gilberto Celestino,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Pop Out,67.7,70.0,110.0,R,popup,67.6,27
+2026-12-16,851443,694025,Felix Reyes,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Single,80.1,1.0,44.0,R,ground_ball,0.0,25
+2026-12-16,851443,687597,Jordan Beck,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Double,100.5,24.0,382.0,R,fly_ball,18.1,25
+2026-12-16,851443,594694,Wilmer Difo,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Flyout,89.9,40.0,301.0,L,fly_ball,-26.6,34
+2026-12-16,851443,516631,Gustavo Nunez,Tigres del Licey,688896,Justin Courtney,Toros del Este,Groundout,92.3,3.0,74.0,L,ground_ball,-22.4,38
+2026-12-16,851443,542436,Cristhian Adames,Tigres del Licey,688896,Justin Courtney,Toros del Este,Single,72.7,21.0,209.0,L,line_drive,44.2,35
+2026-12-16,851443,666971,Lourdes Gurriel Jr.,Tigres del Licey,688896,Justin Courtney,Toros del Este,Flyout,97.0,53.0,,R,fly_ball,174.7,33
+2026-12-16,851443,609274,Elier Hernandez,Tigres del Licey,688896,Justin Courtney,Toros del Este,Single,67.9,31.0,223.0,R,fly_ball,3.8,32
+2026-12-16,851443,681526,Bryan Lavastida,Tigres del Licey,688896,Justin Courtney,Toros del Este,Lineout,78.5,23.0,269.0,R,line_drive,-36.8,28
+2026-12-16,851443,690924,Braxton Fulford,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Flyout,98.8,42.0,334.0,R,fly_ball,0.8,28
+2026-12-16,851443,688005,Francisco Urbaez,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Groundout,101.3,-9.0,16.0,R,ground_ball,-2.0,29
+2026-12-16,851443,691292,Angel Ortiz,Tigres del Licey,688896,Justin Courtney,Toros del Este,Double,101.4,18.0,357.0,L,line_drive,-17.0,24
+2026-12-16,851443,516631,Gustavo Nunez,Tigres del Licey,688896,Justin Courtney,Toros del Este,Single,88.7,3.0,83.0,L,line_drive,26.2,38
+2026-12-16,851443,682927,Ronny Simon,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Lineout,82.9,23.0,282.0,L,line_drive,-42.5,26
+2026-12-16,851443,665482,Gilberto Celestino,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Groundout,71.6,-36.0,4.0,R,ground_ball,-4.7,27
+2026-12-16,851443,694025,Felix Reyes,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Single,76.8,22.0,257.0,R,line_drive,3.2,25
+2026-12-16,851443,665839,Enmanuel Valdez,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Lineout,92.4,25.0,351.0,L,line_drive,8.9,27
+2026-12-16,851443,666971,Lourdes Gurriel Jr.,Tigres del Licey,688896,Justin Courtney,Toros del Este,Single,109.7,16.0,229.0,R,line_drive,-34.9,33
+2026-12-16,851443,671213,Triston Casas,Tigres del Licey,688896,Justin Courtney,Toros del Este,Groundout,94.1,-12.0,10.0,L,ground_ball,8.1,26
+2026-12-16,851443,609274,Elier Hernandez,Tigres del Licey,688896,Justin Courtney,Toros del Este,Single,104.8,10.0,164.0,R,line_drive,-37.5,32
+2026-12-16,851443,681526,Bryan Lavastida,Tigres del Licey,688896,Justin Courtney,Toros del Este,Single,101.1,12.0,255.0,R,line_drive,-25.9,28
+2026-12-16,851443,691292,Angel Ortiz,Tigres del Licey,663535,Juan Hillman,Toros del Este,Double Play,68.8,9.0,107.0,L,line_drive,-10.7,24
+2026-12-16,851443,687597,Jordan Beck,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Double,84.8,-17.0,10.0,R,ground_ball,-41.2,25
+2026-12-16,851443,690924,Braxton Fulford,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Groundout,100.8,0.0,84.0,R,ground_ball,-40.0,28
+2026-12-16,851443,688005,Francisco Urbaez,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Groundout,64.8,-22.0,7.0,R,ground_ball,155.5,29
+2026-12-16,851443,664314,Estevan Florial,Tigres del Licey,666007,Deyni Olivero,Toros del Este,Double,72.7,32.0,245.0,L,fly_ball,-4.7,29
+2026-12-16,851443,516631,Gustavo Nunez,Tigres del Licey,666007,Deyni Olivero,Toros del Este,Groundout,69.7,-39.0,4.0,L,ground_ball,43.7,38
+2026-12-16,851443,542436,Cristhian Adames,Tigres del Licey,666007,Deyni Olivero,Toros del Este,Groundout,71.1,-20.0,8.0,L,ground_ball,-9.0,35
+2026-12-16,851443,691408,Maick Collado,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Single,84.9,18.0,280.0,L,line_drive,-16.0,23
+2026-12-16,851443,682927,Ronny Simon,Toros del Este,661269,Vladimir Gutierrez,Tigres del Licey,Single,105.4,11.0,274.0,L,line_drive,24.3,26
+2026-12-16,851443,665482,Gilberto Celestino,Toros del Este,679922,Carlos Duran,Tigres del Licey,Forceout,85.8,-46.0,3.0,R,ground_ball,-20.9,27
+2026-12-16,851443,694025,Felix Reyes,Toros del Este,679922,Carlos Duran,Tigres del Licey,Double Play,79.2,23.0,259.0,R,line_drive,-26.8,25
+2026-12-16,851443,609274,Elier Hernandez,Tigres del Licey,664307,Ricardo Smith,Toros del Este,Lineout,84.5,26.0,318.0,R,line_drive,-5.4,32
+2026-12-16,851443,681526,Bryan Lavastida,Tigres del Licey,664307,Ricardo Smith,Toros del Este,Single,84.6,16.0,246.0,R,line_drive,9.8,28
+2026-12-16,851443,665839,Enmanuel Valdez,Toros del Este,660853,Enyel De Los Santos,Tigres del Licey,Flyout,97.3,27.0,369.0,L,fly_ball,2.1,27
+2026-12-16,851443,687597,Jordan Beck,Toros del Este,660853,Enyel De Los Santos,Tigres del Licey,Double,103.4,11.0,181.0,R,line_drive,-39.2,25
+2026-12-16,851443,594694,Wilmer Difo,Toros del Este,660853,Enyel De Los Santos,Tigres del Licey,Groundout,95.9,-1.0,36.0,L,ground_ball,-1.5,34
+2026-12-16,851443,690924,Braxton Fulford,Toros del Este,660853,Enyel De Los Santos,Tigres del Licey,Groundout,67.9,8.0,85.0,R,ground_ball,19.4,28
+2026-12-16,851443,671213,Triston Casas,Tigres del Licey,703655,Dan Kubiuk,Toros del Este,Single,87.6,-9.0,15.0,L,ground_ball,5.2,26
+2026-12-16,851443,609274,Elier Hernandez,Tigres del Licey,703655,Dan Kubiuk,Toros del Este,Single,98.9,13.0,247.0,R,line_drive,22.0,32
+2026-12-16,851443,681526,Bryan Lavastida,Tigres del Licey,693781,Wilian Bormie,Toros del Este,Single,66.4,28.0,218.0,R,fly_ball,-1.3,28
+2026-12-16,851443,501660,Zoilo Almonte,Toros del Este,683522,Michael Arias,Tigres del Licey,Single,99.9,7.0,131.0,L,line_drive,2.4,37
+2026-12-16,851443,691408,Maick Collado,Toros del Este,683522,Michael Arias,Tigres del Licey,Groundout,72.2,-28.0,6.0,L,ground_ball,43.9,23
+2026-12-16,851443,682927,Ronny Simon,Toros del Este,683522,Michael Arias,Tigres del Licey,Triple,103.9,8.0,238.0,L,line_drive,-16.3,26
+2026-12-16,851443,665482,Gilberto Celestino,Toros del Este,683522,Michael Arias,Tigres del Licey,Single,98.1,-1.0,38.0,R,line_drive,-27.9,27
+2026-12-16,851443,694025,Felix Reyes,Toros del Este,683522,Michael Arias,Tigres del Licey,Forceout,75.1,-23.0,6.0,R,ground_ball,-17.1,25
+2026-12-16,851443,664314,Estevan Florial,Tigres del Licey,682274,Yaramil Hiraldo,Toros del Este,Groundout,63.4,-51.0,3.0,L,ground_ball,174.5,29
+2026-12-16,851443,516631,Gustavo Nunez,Tigres del Licey,682274,Yaramil Hiraldo,Toros del Este,Single,73.4,9.0,134.0,L,line_drive,-43.7,38
+2026-12-16,851443,542436,Cristhian Adames,Tigres del Licey,682274,Yaramil Hiraldo,Toros del Este,Groundout,87.0,5.0,106.0,L,ground_ball,30.9,35
+2026-12-16,851443,665839,Enmanuel Valdez,Toros del Este,666818,Luis Frías,Tigres del Licey,Groundout,76.6,-7.0,14.0,L,ground_ball,-23.9,27
+2026-12-16,851443,687597,Jordan Beck,Toros del Este,666818,Luis Frías,Tigres del Licey,Groundout,83.4,6.0,77.0,R,ground_ball,-28.1,25
+2026-12-16,851443,681526,Bryan Lavastida,Tigres del Licey,670990,Yohan Ramírez,Toros del Este,Grounded Into DP,79.7,-19.0,10.0,R,ground_ball,-10.4,28
+2026-12-16,851443,691292,Angel Ortiz,Tigres del Licey,670990,Yohan Ramírez,Toros del Este,Lineout,95.8,23.0,349.0,L,line_drive,29.6,24
+2026-12-16,851443,672463,Rafael Lantigua,Toros del Este,650496,J.C. Mejía,Tigres del Licey,Flyout,98.8,35.0,353.0,R,fly_ball,0.3,28
+2026-12-16,851443,691408,Maick Collado,Toros del Este,650496,J.C. Mejía,Tigres del Licey,Field Error,100.7,8.0,147.0,L,line_drive,41.5,23
+2026-12-16,851443,665482,Gilberto Celestino,Toros del Este,650496,J.C. Mejía,Tigres del Licey,Single,68.8,26.0,213.0,R,fly_ball,33.0,27
+2026-12-16,851443,694025,Felix Reyes,Toros del Este,650496,J.C. Mejía,Tigres del Licey,Flyout,83.2,47.0,236.0,R,fly_ball,0.4,25
+2026-12-16,851443,665839,Enmanuel Valdez,Toros del Este,650496,J.C. Mejía,Tigres del Licey,Groundout,67.9,-25.0,5.0,L,ground_ball,24.5,27
